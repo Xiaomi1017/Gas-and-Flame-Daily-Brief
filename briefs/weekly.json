@@ -1,6 +1,6 @@
 {
   "date": "本周要闻汇总",
-  "daily_summary": "本周无重大行业新闻，市场动态平稳。",
+  "daily_summary": "本周无核心要闻更新。",
   "categories": [
     {
       "name": "一、气体探测",
@@ -21,38 +21,11 @@
     },
     {
       "name": "二、火焰探测",
-      "sections": [
-        {
-          "title": "1. 市场趋势与政策标准",
-          "items": []
-        },
-        {
-          "title": "2. 各厂家最新产品动态",
-          "items": []
-        },
-        {
-          "title": "3. 高增长垂直领域",
-          "items": []
-        }
-      ]
+      "sections": []
     },
     {
       "name": "三、气体及火焰传感器",
-      "sections": [
-        {
-          "title": "1. 市场趋势与政策标准",
-          "items": []
-        },
-        {
-          "title": "2. 新技术与市场洞察",
-          "items": []
-        },
-        {
-          "title": "3. 各厂家最新产品动态",
-          "items": []
-        }
-      ]
+      "sections": []
     }
-  ],
-  "no_major_change": true
+  ]
 }
