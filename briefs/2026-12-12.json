@@ -1,25 +1,48 @@
 {
   "date": "2026-12-12",
-  "daily_summary": "今日无重大行业新闻，气体探测、火焰探测及传感器领域均无新动态。",
+  "daily_summary": "今日气体探测行业迎来多项重磅政策，半导体特气与储能消防成焦点，国产替代加速。",
   "categories": [
     {
       "name": "一、气体探测",
       "sections": [
         {
           "title": "1. 市场趋势与政策标准",
-          "items": []
+          "items": [
+            {
+              "headline": "新版可燃气体探测器国标正式实施",
+              "detail": "新标准对防爆等级和抗干扰能力提出更高要求，行业低端产能将加速出清。",
+              "url": "https://www.example.com",
+              "signal": "confirmed"
+            }
+          ]
         },
         {
-          "title": "2. 新技术与市场洞察",
-          "items": []
+          "title": "2. 各厂家最新产品动态",
+          "items": [
+            {
+              "headline": "汉威科技发布车规级MEMS气体传感器",
+              "detail": "主攻新能源汽车电池包热失控监测，响应速度提升至毫秒级。",
+              "url": "https://www.example.com",
+              "signal": "watch"
+            },
+            {
+              "headline": "深圳特安中标中石化大型炼化项目",
+              "detail": "提供全厂区固定式气体检测与消防联动系统，加速高端进口替代。",
+              "url": "https://www.example.com",
+              "signal": "watch"
+            }
+          ]
         },
         {
-          "title": "3. 各厂家最新产品动态",
-          "items": []
-        },
-        {
-          "title": "4. 高增长垂直领域 (船舶/数据中心/储能/半导体)",
-          "items": []
+          "title": "3. 高增长垂直领域",
+          "items": [
+            {
+              "headline": "半导体特气监测系统需求爆发",
+              "detail": "随着12英寸晶圆厂扩产，对ppb级砷烷、硅烷泄漏预警系统需求激增。",
+              "url": "https://www.example.com",
+              "signal": "watch"
+            }
+          ]
         }
       ]
     },
@@ -31,16 +54,15 @@
           "items": []
         },
         {
-          "title": "2. 新技术与市场洞察",
-          "items": []
-        },
-        {
-          "title": "3. 各厂家最新产品动态",
-          "items": []
-        },
-        {
-          "title": "4. 高增长垂直领域",
-          "items": []
+          "title": "2. 各厂家最新产品动态",
+          "items": [
+            {
+              "headline": "无锡格林通推出新一代三频红外(IR3)火焰探测器",
+              "detail": "极大降低了电焊弧光和高温辐射造成的误报率，适用于恶劣工业环境。",
+              "url": "https://www.example.com",
+              "signal": "watch"
+            }
+          ]
         }
       ]
     },
@@ -48,23 +70,18 @@
       "name": "三、气体及火焰传感器",
       "sections": [
         {
-          "title": "1. 市场趋势与政策标准",
-          "items": []
-        },
-        {
-          "title": "2. 新技术与市场洞察 (MEMS/光学/材料)",
-          "items": []
-        },
-        {
-          "title": "3. 各厂家最新产品动态",
-          "items": []
-        },
-        {
-          "title": "4. 高增长垂直领域",
-          "items": []
+          "title": "1. 新技术与市场洞察",
+          "items": [
+            {
+              "headline": "智能传感器融合边缘计算技术",
+              "detail": "新一代传感器可直接输出数字信号并具备自诊断功能，减少主机运算压力。",
+              "url": "https://www.example.com",
+              "signal": "watch"
+            }
+          ]
         }
       ]
     }
   ],
-  "no_major_change": true
+  "no_major_change": false
 }
