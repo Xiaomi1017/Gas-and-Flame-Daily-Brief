@@ -4,17 +4,28 @@ import urllib.request, urllib.parse
 TIANAPI_KEY = os.environ.get("TIANAPI_KEY","")
 DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY","")
 
+# 精简了搜索词，统一使用“上海翼捷”
 QUERIES = [
-    "MSA ALTAIR gas detector new product 2026",
-    "Dräger X-am gas detector 2026",
-    "特安 气体探测器 新品 2026",
-    "汉威 气体传感器 2026",
-    "气体探测器 市场 2026",
-    "可燃气体探测器 新国标 2026",
+    "气体探测器 市场 趋势 2026",
+    "可燃气体探测器 标准 政策 新国标 2026",
+    "气体传感器 新技术 市场洞察 2026",
+    "Honeywell 霍尼韦尔 气体检测 新品 2026",
+    "MSA 梅思安 气体检测 新品 2026",
+    "德尔格 Dräger 气体检测 2026",
+    "Teledyne 气体检测 火焰探测 2026",
+    "英思科 Detcon 气体检测 2026",
+    "深圳特安 气体探测器 新品 2026",
+    "无锡格林通 气体探测器 2026",
+    "汉威科技 气体传感器 2026",
+    "上海翼捷 气体探测器 2026",
+    "上海盟莆安 气体检测 2026",
+    "杭州聚光科技 气体监测 2026",
+    "船舶 海运 气体检测 政策 2026",
+    "数据中心 消防 气体探测 2026",
+    "储能 电池 热失控 气体传感器 政策 2026"
 ]
 
 def tianapi_search(q):
-    # 调用天行数据综合新闻接口
     url = "https://apis.tianapi.com/generalnews/index?" + urllib.parse.urlencode({
         "key": TIANAPI_KEY, "word": q, "num": 5
     })
@@ -22,26 +33,43 @@ def tianapi_search(q):
         with urllib.request.urlopen(url, timeout=30) as r:
             data = json.loads(r.read())
             if data.get("code") != 200:
-                print(f"天行数据接口报错: {data}")
                 return []
             news_list = data.get("result", {}).get("list", [])
             return [{"title": n.get("title",""), "link": n.get("url",""), "snippet": n.get("description","")} for n in news_list]
-    except Exception as e:
-        print("天行数据请求异常:", q, e)
+    except Exception:
         return []
 
 def deepseek_summarize(raw):
-    prompt = """你是气体探测行业情报分析员。根据下面的新闻列表，输出严格JSON，不要输出任何JSON以外的文字：
+    prompt = """你是气体探测行业资深情报分析师。根据新闻列表输出严格JSON，不要输出任何JSON以外的文字。
+格式要求：
 {
 "date":"YYYY-MM-DD",
-"market":[{"headline":"","detail":"","url":"","signal":"new|watch|confirmed"}],
-"technology":[...],
-"competitors":{
-"MSA":[...],"Dräger":[...],"特安":[...],"汉威":[...]
-},
+"sections": [
+  {
+    "title": "一、市场趋势与政策标准",
+    "items": [{"headline":"","detail":"","url":"","signal":"new|watch|confirmed"}]
+  },
+  {
+    "title": "二、新技术与市场洞察 (Marketing Insights)",
+    "items": [{"headline":"","detail":"","url":"","signal":"new|watch|confirmed"}]
+  },
+  {
+    "title": "三、各厂家最新产品动态",
+    "items": [{"headline":"","detail":"","url":"","signal":"new|watch|confirmed"}]
+  },
+  {
+    "title": "四、高增长垂直领域动态 (船舶海运/数据中心/储能)",
+    "items": [{"headline":"","detail":"","url":"","signal":"new|watch|confirmed"}]
+  }
+],
 "no_major_change": false
 }
-规则：每个分区最多4条；没有实质内容留空数组；signal首次new、第二次watch、第三次及以上confirmed；只保留有具体动作（新品/合同/认证/财报）的条目。"""
+规则：
+1. 板块三（厂家动态）必须严格区分并点名以下企业：国外（霍尼韦尔、德尔格、梅思安、Teledyne、英思科等）；国内（深圳特安、汉威、无锡格林通、上海翼捷、上海盟莆安、杭州聚光等）。
+2. 板块四（垂直领域）必须重点分析：该领域的核心玩家是谁、新产品应用、市场趋势、以及各国相关政策法律法规标准的变化。
+3. 每个板块最多保留4条最重要的信息；如果某板块没有实质内容，items留空数组[]。
+4. signal：首次出现标"new"，持续跟踪标"watch"。"""
+
     body = json.dumps({
         "model": "deepseek-chat",
         "messages": [
@@ -62,11 +90,9 @@ def main():
     today = datetime.date.today().isoformat()
     raw = []
     for q in QUERIES:
-        print(f"正在搜索: {q}")
         raw += tianapi_search(q)
         time.sleep(1)
         
-    print(f"共抓取到 {len(raw)} 条新闻，开始让 AI 总结...")
     brief = deepseek_summarize(raw)
     brief["date"] = today
     os.makedirs("briefs", exist_ok=True)
