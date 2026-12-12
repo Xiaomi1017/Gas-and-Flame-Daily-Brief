@@ -4,7 +4,6 @@ import urllib.request, urllib.parse
 TIANAPI_KEY = os.environ.get("TIANAPI_KEY","")
 DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY","")
 
-# 包含大厂、垂直领域、半导体、光学以及招投标的全面搜索词
 QUERIES = [
     "气体探测器 招标 中标 采购 2026", "火焰探测器 招标 采购 项目 2026", 
     "光学 激光 气体传感器 采购 招标 2026", "储能 数据中心 消防 气体探测 采购 2026",
@@ -32,17 +31,39 @@ def tianapi_search(q):
 
 def ask_deepseek(raw_data, is_weekly):
     if is_weekly:
+        # 修复了周报的 JSON 格式，强制 AI 输出完整字段
         prompt = """你是资深行业分析师。提炼“近一周核心要闻”。输出严格JSON：
 {
 "date": "本周要闻汇总", 
 "daily_summary": "一句话总结本周核心", 
 "categories": [
-  {"name": "一、气体探测", "sections": [{"title": "1. 市场趋势与政策标准", "items": []}, {"title": "2. 各厂家最新产品动态", "items": []}, {"title": "3. 高增长垂直领域", "items": []}]}, 
-  {"name": "二、火焰探测", "sections": [{"title": "1. 市场趋势与政策标准", "items": []}, {"title": "2. 各厂家最新产品动态", "items": []}, {"title": "3. 高增长垂直领域", "items": []}]}, 
-  {"name": "三、气体及火焰传感器", "sections": [{"title": "1. 市场趋势与政策标准", "items": []}, {"title": "2. 新技术与市场洞察", "items": []}, {"title": "3. 各厂家最新产品动态", "items": []}]}
+  {
+    "name": "一、气体探测", 
+    "sections": [
+      {"title": "1. 市场趋势与政策标准", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]}, 
+      {"title": "2. 各厂家最新产品动态", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]}, 
+      {"title": "3. 高增长垂直领域", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]}
+    ]
+  }, 
+  {
+    "name": "二、火焰探测", 
+    "sections": [
+      {"title": "1. 市场趋势与政策标准", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]}, 
+      {"title": "2. 各厂家最新产品动态", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]}, 
+      {"title": "3. 高增长垂直领域", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]}
+    ]
+  }, 
+  {
+    "name": "三、气体及火焰传感器", 
+    "sections": [
+      {"title": "1. 市场趋势与政策标准", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]}, 
+      {"title": "2. 新技术与市场洞察", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]}, 
+      {"title": "3. 各厂家最新产品动态", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]}
+    ]
+  }
 ]
 }
-规则：总结宏观趋势，无内容的留空数组[]。"""
+规则：总结宏观趋势。如果没有内容的子模块，items 留空数组 []。"""
     else:
         prompt = """你是资深行业分析师。根据新闻输出严格JSON：
 {
@@ -146,20 +167,17 @@ def main():
         except:
             pass
             
-    # 合并去重
     all_tenders_dict = {t["title"]: t for t in existing_tenders if isinstance(t, dict) and "title" in t}
     for t in new_tenders:
         if isinstance(t, dict) and "title" in t:
             all_tenders_dict[t["title"]] = t
             
-    # 过滤3个月，并按日期倒序排列
     three_months_ago = (datetime.date.today() - datetime.timedelta(days=90)).isoformat()
     valid_tenders = [t for t in all_tenders_dict.values() if t.get("date", today) >= three_months_ago]
     valid_tenders.sort(key=lambda x: x.get("date", ""), reverse=True)
     
-    # 【防清空补丁】：如果搜出来的最新数据是空的，且历史数据里有东西，就保留历史数据
+    # 防清空补丁
     if len(valid_tenders) == 0 and len(existing_tenders) > 0:
-        print("未发现新标讯，保留历史数据。")
         valid_tenders = existing_tenders
 
     with open(tenders_path, "w", encoding="utf-8") as f:
