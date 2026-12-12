@@ -1,0 +1,81 @@
+ <!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f172a">
+<title>气体探测简报</title>
+<style>
+  body{font-family:-apple-system,"PingFang SC",sans-serif;background:#f5f5f5;margin:0;padding:16px;color:#1a1a1a}
+  .header{background:#0f172a;color:#fff;padding:20px 16px;border-radius:14px;margin-bottom:16px}
+  .header h1{margin:0;font-size:20px}
+  .header p{margin:6px 0 0;font-size:13px;opacity:.7}
+  .section{background:#fff;border-radius:12px;margin-bottom:12px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  .section-title{padding:14px 16px;font-size:15px;font-weight:700;border-bottom:1px solid #f0f0f0;display:flex;justify-content:space-between;align-items:center}
+  .item{padding:12px 16px;border-bottom:1px solid #f7f7f7;font-size:14px;line-height:1.55}
+  .item:last-child{border-bottom:none}
+  .item a{color:#0f172a;text-decoration:none}
+  .item a:hover{text-decoration:underline}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;flex-shrink:0}
+  .new{background:#94a3b8}.watch{background:#f59e0b}.confirmed{background:#22c55e}
+  .empty{padding:16px;color:#999;font-size:13px}
+  .date-picker{padding:12px 16px;background:#fff;border-radius:12px;margin-bottom:16px;display:flex;align-items:center;gap:10px;font-size:14px}
+  .date-picker input{flex:1;padding:8px;border:1px solid #ddd;border-radius:8px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>气体探测行业简报</h1>
+  <p>市场 · 技术 · 竞品动态</p>
+</div>
+<div class="date-picker">
+  <label>日期</label>
+  <input type="date" id="datePicker">
+</div>
+<div id="content"></div>
+<script>
+const API = './briefs/';
+async function load(date){
+  const content = document.getElementById('content');
+  content.innerHTML = '<div class="empty">加载中...</div>';
+  try{
+    const r = await fetch(API + date + '.json');
+    if(!r.ok){ content.innerHTML = '<div class="empty">这一天还没有简报，或数据尚未生成。</div>'; return; }
+    const d = await r.json();
+    render(d);
+  }catch(e){
+    content.innerHTML = '<div class="empty">读取失败，请检查网络。</div>';
+  }
+}
+function render(d){
+  const content = document.getElementById('content');
+  let html = '';
+  html += section('市场变化', d.market);
+  html += section('技术变化', d.technology);
+  if(d.competitors){
+    for(const [name, items] of Object.entries(d.competitors)){
+      html += section(name, items);
+    }
+  }
+  if(d.no_major_change) html += '<div class="empty">今日无实质变化。</div>';
+  content.innerHTML = html || '<div class="empty">今日无内容。</div>';
+}
+function section(title, items){
+  if(!items || items.length===0) return '';
+  let h = '<div class="section"><div class="section-title">'+title+'</div>';
+  items.forEach(it=>{
+    h += '<div class="item"><span class="dot '+(it.signal||'new')+'"></span>';
+    h += '<a href="'+(it.url||'#')+'" target="_blank">'+(it.headline||'')+'</a>';
+    if(it.detail) h += '<div style="margin-top:4px;color:#555;font-size:13px">'+it.detail+'</div>';
+    h += '</div>';
+  });
+  return h + '</div>';
+}
+const today = new Date().toISOString().slice(0,10);
+const picker = document.getElementById('datePicker');
+picker.value = today;
+picker.addEventListener('change', ()=> load(picker.value));
+load(today);
+</script>
+</body>
+</html>
