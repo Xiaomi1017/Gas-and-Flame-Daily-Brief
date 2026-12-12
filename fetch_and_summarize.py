@@ -29,9 +29,7 @@ def tianapi_search(q):
 
 def ask_deepseek(raw_data, is_weekly):
     if not raw_data:
-        print("警告：未抓取到任何新闻，启用 AI 兜底生成。")
-        # 兜底提示词：明确告诉 AI 如何生成
-        raw_data = [{"title": "系统提示：今日无新动态，请基于行业常识生成趋势洞察，url字段请使用百度搜索链接(如: https://www.baidu.com/s?wd=关键词)。", "link": "", "snippet": ""}]
+        raw_data = [{"title": "系统提示：今日无新动态，请基于行业常识生成趋势洞察。", "link": "", "snippet": ""}]
 
     if is_weekly:
         prompt = """你是资深行业分析师。提炼“近一周核心要闻”。输出严格JSON：
@@ -56,9 +54,7 @@ def ask_deepseek(raw_data, is_weekly):
   ]}
 ]
 }
-规则：
-1. 如果用户输入中提示无新闻，请基于知识库为每个小项生成1条行业回顾，并且把 url 字段填入类似 "https://www.baidu.com/s?wd=该标题" 的搜索链接。
-2. 如果有新闻，必须提取真实新闻的 link 填入 url。绝对不要留空。"""
+规则：每个小项必须生成内容，url字段若没有真实链接，请填 ""。"""
     else:
         prompt = """你是资深行业分析师。根据新闻输出严格JSON：
 {
@@ -82,10 +78,7 @@ def ask_deepseek(raw_data, is_weekly):
 ],
 "no_major_change": false
 }
-规则：
-1. 如果用户输入提示无新闻，请基于知识库生成行业洞察，并将 url 设为百度搜索链接（例如: https://www.baidu.com/s?wd=行业趋势关键词）。
-2. 如果用户输入有新闻，提取 headline 和 link 填入 url。
-3. 绝对不要留空数组。"""
+规则：如果用户输入有新闻，提取真实 link 填入 url；若是系统生成的洞察，url 可以留空 ""。"""
 
     body = json.dumps({
         "model": "deepseek-chat",
@@ -99,6 +92,18 @@ def ask_deepseek(raw_data, is_weekly):
     txt = re.sub(r"^```(json)?","",txt.strip())
     txt = re.sub(r"```$","",txt).strip()
     return json.loads(txt)
+
+# 【终极防线】：强制补齐所有缺失的 URL
+def force_urls(brief):
+    if "categories" in brief:
+        for cat in brief["categories"]:
+            for sec in cat["sections"]:
+                for item in sec["items"]:
+                    if not item.get("url"):
+                        # 如果 AI 忘了给链接，自动用标题生成一个百度搜索链接
+                        kw = urllib.parse.quote(item.get("headline", "气体探测"))
+                        item["url"] = f"https://www.baidu.com/s?wd={kw}"
+    return brief
 
 def extract_tenders(raw_data):
     if not raw_data or "系统提示" in raw_data[0].get("title", ""):
@@ -131,15 +136,20 @@ def main():
     
     os.makedirs("briefs", exist_ok=True)
 
+    # 1. 生成当日简报，并强制补链
     daily_brief = ask_deepseek(raw, is_weekly=False)
+    daily_brief = force_urls(daily_brief)  # <--- 强制补链
     daily_brief["date"] = today
     with open(f"briefs/{today}.json","w",encoding="utf-8") as f:
         json.dump(daily_brief, f, ensure_ascii=False, indent=2)
 
+    # 2. 生成一周汇总，并强制补链
     weekly_brief = ask_deepseek(raw, is_weekly=True)
+    weekly_brief = force_urls(weekly_brief) # <--- 强制补链
     with open("briefs/weekly.json","w",encoding="utf-8") as f:
         json.dump(weekly_brief, f, ensure_ascii=False, indent=2)
         
+    # 3. 提取并合并招投标信息
     new_tenders = extract_tenders(raw)
     existing_tenders = []
     tenders_path = "briefs/tenders.json"
@@ -162,6 +172,7 @@ def main():
     with open(tenders_path, "w", encoding="utf-8") as f:
         json.dump(valid_tenders, f, ensure_ascii=False, indent=2)
 
+    # 4. 更新日期索引
     idx_path = "briefs/index.json"
     dates = []
     if os.path.exists(idx_path):
