@@ -12,7 +12,7 @@
   .header p{margin:6px 0 0;font-size:13px;opacity:.7}
   
   .tabs{display:flex;background:#e2e8f0;padding:4px;border-radius:10px;margin-bottom:16px}
-  .tab{flex:1;text-align:center;padding:10px;font-size:14px;font-weight:600;color:#64748b;border-radius:8px;cursor:pointer;transition:0.2s}
+  .tab{flex:1;text-align:center;padding:10px;font-size:13px;font-weight:600;color:#64748b;border-radius:8px;cursor:pointer;transition:0.2s}
   .tab.active{background:#fff;color:#0f172a;box-shadow:0 1px 3px rgba(0,0,0,.1)}
 
   .section{background:#fff;border-radius:12px;margin-bottom:12px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.06)}
@@ -20,7 +20,6 @@
   .item{padding:12px 16px;border-bottom:1px solid #f7f7f7;font-size:14px;line-height:1.55}
   .item:last-child{border-bottom:none}
   
-  /* 优化了链接的样式 */
   .item a{color:#2563eb;text-decoration:none;font-weight:600}
   .item a:hover{text-decoration:underline}
   .item a::after{content:" ↗";font-size:12px;color:#94a3b8}
@@ -39,8 +38,9 @@
 </div>
 
 <div class="tabs">
-  <div class="tab active" id="tab-daily" onclick="switchTab('daily')">📅 当日实时简报</div>
-  <div class="tab" id="tab-trends" onclick="switchTab('trends')">📊 近三月深度洞察</div>
+  <div class="tab active" id="tab-daily" onclick="switchTab('daily')">📅 当日实时</div>
+  <div class="tab" id="tab-weekly" onclick="switchTab('weekly')">📈 本周要闻</div>
+  <div class="tab" id="tab-trends" onclick="switchTab('trends')">📊 深度洞察</div>
 </div>
 
 <div class="date-picker" id="datePickerContainer">
@@ -52,43 +52,35 @@
 
 <script>
 const API = './briefs/';
-let currentTab = 'daily';
 
 function switchTab(tab){
-  currentTab = tab;
+  // 切换按钮高亮
   document.getElementById('tab-daily').classList.toggle('active', tab === 'daily');
+  document.getElementById('tab-weekly').classList.toggle('active', tab === 'weekly');
   document.getElementById('tab-trends').classList.toggle('active', tab === 'trends');
+  
+  // 只有“当日实时”才显示日期选择器
   document.getElementById('datePickerContainer').style.display = tab === 'daily' ? 'flex' : 'none';
   
   if(tab === 'daily'){
-    load(document.getElementById('datePicker').value);
-  }else{
-    loadTrends();
+    loadFile(document.getElementById('datePicker').value);
+  } else if(tab === 'weekly'){
+    loadFile('weekly');
+  } else {
+    loadFile('trends');
   }
 }
 
-async function load(date){
+async function loadFile(filename){
   const content = document.getElementById('content');
   content.innerHTML = '<div class="empty">加载中...</div>';
   try{
-    const r = await fetch(API + date + '.json');
-    if(!r.ok){ content.innerHTML = '<div class="empty">这一天还没有简报，或数据尚未生成。</div>'; return; }
+    const r = await fetch(API + filename + '.json');
+    if(!r.ok) throw new Error();
     const d = await r.json();
     render(d);
   }catch(e){
-    content.innerHTML = '<div class="empty">读取失败，请检查网络。</div>';
-  }
-}
-
-async function loadTrends(){
-  const content = document.getElementById('content');
-  content.innerHTML = '<div class="empty">正在加载深度洞察数据...</div>';
-  try{
-    const r = await fetch(API + 'trends.json');
-    const d = await r.json();
-    render(d);
-  }catch(e){
-    content.innerHTML = '<div class="empty">读取深度报告失败。</div>';
+    content.innerHTML = '<div class="empty">没有找到数据。如果是历史日期，可能系统当时还没上线。</div>';
   }
 }
 
@@ -96,9 +88,7 @@ function render(d){
   const content = document.getElementById('content');
   let html = '';
   if(d.sections && d.sections.length > 0){
-    d.sections.forEach(sec => {
-      html += section(sec.title, sec.items);
-    });
+    d.sections.forEach(sec => { html += section(sec.title, sec.items); });
   }
   if(d.no_major_change) html += '<div class="empty">今日无实质变化。</div>';
   content.innerHTML = html || '<div class="empty">暂无内容。</div>';
@@ -109,26 +99,22 @@ function section(title, items){
   let h = '<div class="section"><div class="section-title">'+title+'</div>';
   items.forEach(it=>{
     h += '<div class="item"><span class="dot '+(it.signal||'new')+'"></span>';
-    
-    // 如果有 url，标题变成超链接，并在新窗口打开
     if(it.url && it.url !== ""){
        h += '<a href="'+it.url+'" target="_blank" rel="noopener noreferrer">'+(it.headline||'')+'</a>';
     } else {
        h += '<span style="font-weight:600">'+(it.headline||'')+'</span>';
     }
-    
     if(it.detail) h += '<div style="margin-top:4px;color:#555;font-size:13px">'+it.detail+'</div>';
     h += '</div>';
   });
   return h + '</div>';
 }
 
-// 初始化
 const today = new Date().toISOString().slice(0,10);
 const picker = document.getElementById('datePicker');
 picker.value = today;
-picker.addEventListener('change', ()=> load(picker.value));
-load(today);
+picker.addEventListener('change', ()=> loadFile(picker.value));
+loadFile(today); // 默认加载今天
 </script>
 </body>
 </html>
