@@ -1,17 +1,57 @@
 {
-  "daily_summary": "本周气体探测行业无重大动态，各领域保持平稳。",
+  "date": "本周要闻汇总",
+  "daily_summary": "本周无重大行业新闻，市场动态平稳。",
   "sections": [
     {
-      "title": "🔬 传感器与新技术动态",
-      "items": []
+      "title": "📈 市场政策与行业趋势",
+      "subsections": [
+        {
+          "subtitle": "气体探测",
+          "items": []
+        },
+        {
+          "subtitle": "火焰探测",
+          "items": []
+        },
+        {
+          "subtitle": "传感器",
+          "items": []
+        }
+      ]
     },
     {
-      "title": "📈 市场政策与大厂动向",
-      "items": []
+      "title": "🏢 核心大厂动态",
+      "subsections": [
+        {
+          "subtitle": "气体探测",
+          "items": []
+        },
+        {
+          "subtitle": "火焰探测",
+          "items": []
+        },
+        {
+          "subtitle": "传感器",
+          "items": []
+        }
+      ]
     },
     {
-      "title": "🚢 垂直领域进展",
-      "items": []
+      "title": "🚢 垂直领域进展 (船舶/数据中心/储能/半导体)",
+      "subsections": [
+        {
+          "subtitle": "气体探测",
+          "items": []
+        },
+        {
+          "subtitle": "火焰探测",
+          "items": []
+        },
+        {
+          "subtitle": "传感器",
+          "items": []
+        }
+      ]
     }
   ],
   "no_major_change": true
