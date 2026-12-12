@@ -1,54 +1,66 @@
 {
   "date": "2026-12-12",
-  "daily_summary": "今日无重大行业新闻，气体探测市场动态平稳",
-  "sections": [
+  "daily_summary": "今日无重大行业新闻，各细分领域动态平稳。",
+  "categories": [
     {
-      "title": "一、市场趋势与政策标准",
-      "subsections": [
+      "name": "一、气体探测",
+      "sections": [
         {
-          "subtitle": "气体探测",
+          "title": "1. 市场趋势与政策标准",
           "items": []
         },
         {
-          "subtitle": "火焰探测",
+          "title": "2. 新技术与市场洞察",
           "items": []
         },
         {
-          "subtitle": "传感器",
+          "title": "3. 各厂家最新产品动态",
+          "items": []
+        },
+        {
+          "title": "4. 高增长垂直领域 (船舶/数据中心/储能/半导体)",
           "items": []
         }
       ]
     },
     {
-      "title": "二、各厂家最新产品动态",
-      "subsections": [
+      "name": "二、火焰探测",
+      "sections": [
         {
-          "subtitle": "气体探测",
+          "title": "1. 市场趋势与政策标准",
           "items": []
         },
         {
-          "subtitle": "火焰探测",
+          "title": "2. 新技术与市场洞察",
           "items": []
         },
         {
-          "subtitle": "传感器",
+          "title": "3. 各厂家最新产品动态",
+          "items": []
+        },
+        {
+          "title": "4. 高增长垂直领域 (船舶/数据中心/储能/半导体)",
           "items": []
         }
       ]
     },
     {
-      "title": "三、高增长垂直领域 (船舶/数据中心/储能/半导体)",
-      "subsections": [
+      "name": "三、气体及火焰传感器",
+      "sections": [
         {
-          "subtitle": "气体探测",
+          "title": "1. 市场趋势与政策标准",
           "items": []
         },
         {
-          "subtitle": "火焰探测",
+          "title": "2. 新技术与市场洞察 (MEMS/材料等)",
           "items": []
         },
         {
-          "subtitle": "传感器",
+          "title": "3. 各厂家最新产品动态",
+          "items": []
+        },
+        {
+          "title": "4. 高增长垂直领域",
           "items": []
         }
       ]
