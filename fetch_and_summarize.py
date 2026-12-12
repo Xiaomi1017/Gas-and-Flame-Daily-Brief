@@ -4,19 +4,18 @@ import urllib.request, urllib.parse
 TIANAPI_KEY = os.environ.get("TIANAPI_KEY","")
 DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY","")
 
-# 增加传感器、新宇宙、理研、谱育的搜索词
 QUERIES = [
     "气体传感器 火焰探测器 市场 新品 2026",
     "气体探测器 市场 趋势 2026", "可燃气体探测器 标准 政策 新国标 2026",
     "Honeywell 霍尼韦尔 气体检测 2026", "MSA 梅思安 气体检测 2026",
     "德尔格 Dräger 气体检测 2026", "Teledyne 气体检测 2026",
     "英思科 Detcon 气体检测 2026", "New Cosmos 新宇宙 气体检测 2026",
-    "RIKEN 理研 气体检测 2026", "深圳特安 气体探测器 2026",
-    "无锡格林通 气体探测器 2026", "汉威科技 气体传感器 2026",
-    "聚光科技 谱育科技 气体监测 2026", "上海翼捷 气体探测器 2026",
-    "上海盟莆安 气体检测 2026", "船舶 海运 气体检测 政策 2026", 
-    "数据中心 消防 气体探测 2026", "储能 电池 热失控 气体传感器 2026",
-    "半导体 特气 气体检测 泄漏监测 2026"
+    "RIKEN 理研 气体检测 2026", "Crowcon 科尔康 气体检测 2026",
+    "深圳特安 气体探测器 2026", "无锡格林通 气体探测器 2026",
+    "汉威科技 气体传感器 2026", "聚光科技 谱育科技 气体监测 2026", 
+    "上海翼捷 气体探测器 2026", "上海盟莆安 气体检测 2026",
+    "船舶 海运 气体检测 政策 2026", "数据中心 消防 气体探测 2026", 
+    "储能 电池 热失控 气体传感器 2026", "半导体 特气 气体检测 泄漏监测 2026"
 ]
 
 def tianapi_search(q):
@@ -33,13 +32,13 @@ def tianapi_search(q):
 
 def ask_deepseek(raw_data, is_weekly):
     if is_weekly:
-        prompt = """你是气体探测行业资深情报分析师。请根据提供的新闻列表，提炼出“近一周行业核心要闻”。
+        prompt = """你是气体探测行业资深情报分析师。请根据新闻列表，提炼“近一周行业核心要闻”。
 输出严格JSON，格式：
 {
 "date": "本周要闻汇总",
 "sections": [
   {"title": "🔬 传感器与新技术动态", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]},
-  {"title": "📈 市场政策与核心大厂", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]},
+  {"title": "📈 市场政策与大厂动向", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]},
   {"title": "🚢 垂直领域进展 (船舶/数据中心/储能/半导体)", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]}
 ],
 "no_major_change": false
@@ -53,14 +52,16 @@ def ask_deepseek(raw_data, is_weekly):
   {"title": "一、市场趋势与政策标准", "items": [{"headline":"","detail":"","url":"","signal":"new|watch"}]},
   {"title": "二、新技术与市场洞察", "items": [{"headline":"","detail":"","url":"","signal":"new|watch"}]},
   {"title": "三、传感器核心动态 (气体与火焰)", "items": [{"headline":"","detail":"","url":"","signal":"new|watch"}]},
-  {"title": "四、各厂家最新产品动态", "items": [{"headline":"","detail":"","url":"","signal":"new|watch"}]},
+  {"title": "四、各厂家最新产品动态 (指定大厂与其他)", "items": [{"headline":"","detail":"","url":"","signal":"new|watch"}]},
   {"title": "五、高增长垂直领域动态 (船舶/数据中心/储能/半导体)", "items": [{"headline":"","detail":"","url":"","signal":"new|watch"}]}
 ],
 "no_major_change": false
 }
 规则：
-1. 板块三重点提炼气体传感器、火焰探测器的材料、芯片、技术演进等上游动态。
-2. 板块四区分并点名大厂：国外（霍尼韦尔、德尔格、梅思安、Teledyne、英思科、新宇宙、理研等）；国内（深圳特安、汉威、无锡格林通、上海翼捷、上海盟莆安、杭州聚光、谱育科技等）。
+1. 板块三重点提炼气体传感器、火焰探测器的上游动态。
+2. 板块四必须包含两部分内容：
+   - 第一：重点提及指定大厂（国外：霍尼韦尔、德尔格、梅思安、Teledyne、英思科、新宇宙、理研、科尔康等；国内：深圳特安、汉威、无锡格林通、上海翼捷、上海盟莆安、聚光、谱育等）。
+   - 第二：**绝对不能遗漏新闻中出现的其他任何未提及的厂家、黑马或跨界玩家**，需提取其最新动态并展示，确保信息无死角。
 3. 板块五重点分析船舶、数据中心、储能及半导体领域的政策、玩家与技术变化。
 每部分最多4条。"""
 
