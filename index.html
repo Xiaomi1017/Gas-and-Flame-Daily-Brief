@@ -11,7 +11,6 @@
   .header h1{margin:0;font-size:20px}
   .header p{margin:6px 0 0;font-size:13px;opacity:.7}
   
-  /* 新增：顶部切换按钮样式 */
   .tabs{display:flex;background:#e2e8f0;padding:4px;border-radius:10px;margin-bottom:16px}
   .tab{flex:1;text-align:center;padding:10px;font-size:14px;font-weight:600;color:#64748b;border-radius:8px;cursor:pointer;transition:0.2s}
   .tab.active{background:#fff;color:#0f172a;box-shadow:0 1px 3px rgba(0,0,0,.1)}
@@ -20,8 +19,12 @@
   .section-title{padding:14px 16px;font-size:15px;font-weight:700;border-bottom:1px solid #f0f0f0;background:#fafafa}
   .item{padding:12px 16px;border-bottom:1px solid #f7f7f7;font-size:14px;line-height:1.55}
   .item:last-child{border-bottom:none}
-  .item a{color:#0f172a;text-decoration:none;font-weight:600}
+  
+  /* 优化了链接的样式 */
+  .item a{color:#2563eb;text-decoration:none;font-weight:600}
   .item a:hover{text-decoration:underline}
+  .item a::after{content:" ↗";font-size:12px;color:#94a3b8}
+  
   .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;flex-shrink:0}
   .new{background:#94a3b8}.watch{background:#f59e0b}.confirmed{background:#22c55e}
   .empty{padding:16px;color:#999;font-size:13px}
@@ -35,13 +38,11 @@
   <p>市场政策 · 竞品 · 垂直领域</p>
 </div>
 
-<!-- 切换按钮区 -->
 <div class="tabs">
   <div class="tab active" id="tab-daily" onclick="switchTab('daily')">📅 当日实时简报</div>
   <div class="tab" id="tab-trends" onclick="switchTab('trends')">📊 近三月深度洞察</div>
 </div>
 
-<!-- 仅在当日简报时显示日期选择器 -->
 <div class="date-picker" id="datePickerContainer">
   <label>选择日期</label>
   <input type="date" id="datePicker">
@@ -79,7 +80,6 @@ async function load(date){
   }
 }
 
-// 加载固定的近三月深度洞察
 async function loadTrends(){
   const content = document.getElementById('content');
   content.innerHTML = '<div class="empty">正在加载深度洞察数据...</div>';
@@ -109,12 +109,14 @@ function section(title, items){
   let h = '<div class="section"><div class="section-title">'+title+'</div>';
   items.forEach(it=>{
     h += '<div class="item"><span class="dot '+(it.signal||'new')+'"></span>';
-    // 如果标题有链接就变链接，没有就是纯文本
-    if(it.url){
-       h += '<a href="'+it.url+'" target="_blank">'+(it.headline||'')+'</a>';
+    
+    // 如果有 url，标题变成超链接，并在新窗口打开
+    if(it.url && it.url !== ""){
+       h += '<a href="'+it.url+'" target="_blank" rel="noopener noreferrer">'+(it.headline||'')+'</a>';
     } else {
        h += '<span style="font-weight:600">'+(it.headline||'')+'</span>';
     }
+    
     if(it.detail) h += '<div style="margin-top:4px;color:#555;font-size:13px">'+it.detail+'</div>';
     h += '</div>';
   });
@@ -126,7 +128,7 @@ const today = new Date().toISOString().slice(0,10);
 const picker = document.getElementById('datePicker');
 picker.value = today;
 picker.addEventListener('change', ()=> load(picker.value));
-load(today); // 默认加载今日
+load(today);
 </script>
 </body>
 </html>
