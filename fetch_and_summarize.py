@@ -4,7 +4,6 @@ import urllib.request, urllib.parse
 TIANAPI_KEY = os.environ.get("TIANAPI_KEY","")
 DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY","")
 
-# 稍微精简了搜索词，提高命中率
 QUERIES = [
     "气体探测器 采购", "气体检测 中标", "火焰探测器 采购", "激光 气体传感器 招标",
     "储能 气体探测", "数据中心 消防 气体", "半导体 特气 监测",
@@ -29,10 +28,10 @@ def tianapi_search(q):
         return []
 
 def ask_deepseek(raw_data, is_weekly):
-    # 如果是空数据，塞入一个系统提示词，强制 AI 写一份“基于行业常识的今日回顾”
     if not raw_data:
         print("警告：未抓取到任何新闻，启用 AI 兜底生成。")
-        raw_data = [{"title": "系统提示：今日公开新闻源无新动态，请根据你对该行业的了解，生成一份常规的行业趋势和洞察。", "link": "", "snippet": "请确保各分类都有一定内容，不要留空。"}]
+        # 兜底提示词：明确告诉 AI 如何生成
+        raw_data = [{"title": "系统提示：今日无新动态，请基于行业常识生成趋势洞察，url字段请使用百度搜索链接(如: https://www.baidu.com/s?wd=关键词)。", "link": "", "snippet": ""}]
 
     if is_weekly:
         prompt = """你是资深行业分析师。提炼“近一周核心要闻”。输出严格JSON：
@@ -58,8 +57,8 @@ def ask_deepseek(raw_data, is_weekly):
 ]
 }
 规则：
-1. 如果用户输入中提示无新闻，请务必基于你的行业知识库，为每个小项生成1条专业的行业回顾。
-2. 不要留空数组。"""
+1. 如果用户输入中提示无新闻，请基于知识库为每个小项生成1条行业回顾，并且把 url 字段填入类似 "https://www.baidu.com/s?wd=该标题" 的搜索链接。
+2. 如果有新闻，必须提取真实新闻的 link 填入 url。绝对不要留空。"""
     else:
         prompt = """你是资深行业分析师。根据新闻输出严格JSON：
 {
@@ -84,14 +83,14 @@ def ask_deepseek(raw_data, is_weekly):
 "no_major_change": false
 }
 规则：
-1. 如果用户输入中提示无新闻，请务必基于你的行业知识库，为每个小项生成1条专业的行业洞察（自行编造合理的行业趋势），绝对不要留空数组[]。
-2. 如果用户输入有新闻，则按正常逻辑提取。
-3. url 字段如果没链接可以留空 ""。"""
+1. 如果用户输入提示无新闻，请基于知识库生成行业洞察，并将 url 设为百度搜索链接（例如: https://www.baidu.com/s?wd=行业趋势关键词）。
+2. 如果用户输入有新闻，提取 headline 和 link 填入 url。
+3. 绝对不要留空数组。"""
 
     body = json.dumps({
         "model": "deepseek-chat",
         "messages": [{"role":"system","content":prompt}, {"role":"user","content":json.dumps(raw_data, ensure_ascii=False)[:15000]}],
-        "temperature": 0.4
+        "temperature": 0.3
     }).encode()
     req = urllib.request.Request("https://api.deepseek.com/v1/chat/completions",
         data=body, headers={"Authorization":"Bearer "+DEEPSEEK_KEY, "Content-Type":"application/json"})
@@ -103,8 +102,7 @@ def ask_deepseek(raw_data, is_weekly):
 
 def extract_tenders(raw_data):
     if not raw_data or "系统提示" in raw_data[0].get("title", ""):
-        return [] # 没数据就不抓招投标了
-
+        return []
     prompt = """你是招投标情报专家。请从新闻中提取相关招标或采购意向。
 输出严格JSON数组：[ {"date": "YYYY-MM-DD", "title": "", "detail": "", "url": ""} ]
 如果没有，输出 []。"""
@@ -133,18 +131,15 @@ def main():
     
     os.makedirs("briefs", exist_ok=True)
 
-    # 1. 生成当日简报
     daily_brief = ask_deepseek(raw, is_weekly=False)
     daily_brief["date"] = today
     with open(f"briefs/{today}.json","w",encoding="utf-8") as f:
         json.dump(daily_brief, f, ensure_ascii=False, indent=2)
 
-    # 2. 生成一周汇总
     weekly_brief = ask_deepseek(raw, is_weekly=True)
     with open("briefs/weekly.json","w",encoding="utf-8") as f:
         json.dump(weekly_brief, f, ensure_ascii=False, indent=2)
         
-    # 3. 提取并合并招投标信息
     new_tenders = extract_tenders(raw)
     existing_tenders = []
     tenders_path = "briefs/tenders.json"
@@ -167,7 +162,6 @@ def main():
     with open(tenders_path, "w", encoding="utf-8") as f:
         json.dump(valid_tenders, f, ensure_ascii=False, indent=2)
 
-    # 4. 更新日期索引
     idx_path = "briefs/index.json"
     dates = []
     if os.path.exists(idx_path):
