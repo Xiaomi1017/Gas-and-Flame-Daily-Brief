@@ -33,73 +33,77 @@ def ask_deepseek(raw_data, is_weekly):
 输出严格JSON，格式：
 {
 "date": "本周要闻汇总",
-"daily_summary": "用一句话总结本周最核心的行业动向（不超过50字）",
-"sections": [
+"daily_summary": "一句话总结本周核心",
+"categories": [
   {
-    "title": "📈 市场政策与行业趋势",
-    "subsections": [
-      {"subtitle": "气体探测", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]},
-      {"subtitle": "火焰探测", "items": []},
-      {"subtitle": "传感器", "items": []}
+    "name": "一、气体探测",
+    "sections": [
+      {"title": "1. 市场趋势与政策标准", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]},
+      {"title": "2. 各厂家最新产品动态", "items": []},
+      {"title": "3. 高增长垂直领域", "items": []}
     ]
   },
   {
-    "title": "🏢 核心大厂动态",
-    "subsections": [
-      {"subtitle": "气体探测", "items": []},
-      {"subtitle": "火焰探测", "items": []},
-      {"subtitle": "传感器", "items": []}
+    "name": "二、火焰探测",
+    "sections": [
+      {"title": "1. 市场趋势与政策标准", "items": []},
+      {"title": "2. 各厂家最新产品动态", "items": []},
+      {"title": "3. 高增长垂直领域", "items": []}
     ]
   },
   {
-    "title": "🚢 垂直领域进展 (船舶/数据中心/储能/半导体)",
-    "subsections": [
-      {"subtitle": "气体探测", "items": []},
-      {"subtitle": "火焰探测", "items": []},
-      {"subtitle": "传感器", "items": []}
+    "name": "三、气体及火焰传感器",
+    "sections": [
+      {"title": "1. 市场趋势与政策标准", "items": []},
+      {"title": "2. 新技术与市场洞察", "items": []},
+      {"title": "3. 各厂家最新产品动态", "items": []}
     ]
   }
 ],
 "no_major_change": false
 }
-规则：必须严格分类，没有内容的子模块 items 为空数组[]。"""
+规则：必须严格按大类归类。没内容的留空数组。"""
     else:
         prompt = """你是气体探测行业资深情报分析师。根据新闻列表输出严格JSON：
 {
 "date":"YYYY-MM-DD",
-"daily_summary": "用一句话总结今日最核心的行业动向（不超过50字，适合做PPT标题）",
-"sections": [
+"daily_summary": "用一句话总结今日最核心的行业动向（不超过50字）",
+"categories": [
   {
-    "title": "一、市场趋势与政策标准",
-    "subsections": [
-      {"subtitle": "气体探测", "items": [{"headline":"","detail":"","url":"","signal":"new|watch"}]},
-      {"subtitle": "火焰探测", "items": []},
-      {"subtitle": "传感器", "items": []}
+    "name": "一、气体探测",
+    "sections": [
+      {"title": "1. 市场趋势与政策标准", "items": [{"headline":"","detail":"","url":"","signal":"new|watch"}]},
+      {"title": "2. 新技术与市场洞察", "items": []},
+      {"title": "3. 各厂家最新产品动态", "items": []},
+      {"title": "4. 高增长垂直领域 (船舶/数据中心/储能/半导体)", "items": []}
     ]
   },
   {
-    "title": "二、各厂家最新产品动态",
-    "subsections": [
-      {"subtitle": "气体探测", "items": []},
-      {"subtitle": "火焰探测", "items": []},
-      {"subtitle": "传感器", "items": []}
+    "name": "二、火焰探测",
+    "sections": [
+      {"title": "1. 市场趋势与政策标准", "items": []},
+      {"title": "2. 新技术与市场洞察", "items": []},
+      {"title": "3. 各厂家最新产品动态", "items": []},
+      {"title": "4. 高增长垂直领域 (船舶/数据中心/储能/半导体)", "items": []}
     ]
   },
   {
-    "title": "三、高增长垂直领域 (船舶/数据中心/储能/半导体)",
-    "subsections": [
-      {"subtitle": "气体探测", "items": []},
-      {"subtitle": "火焰探测", "items": []},
-      {"subtitle": "传感器", "items": []}
+    "name": "三、气体及火焰传感器",
+    "sections": [
+      {"title": "1. 市场趋势与政策标准", "items": []},
+      {"title": "2. 新技术与市场洞察 (MEMS/材料等)", "items": []},
+      {"title": "3. 各厂家最新产品动态", "items": []},
+      {"title": "4. 高增长垂直领域", "items": []}
     ]
   }
 ],
 "no_major_change": false
 }
 规则：
-1. 必须严格把信息归类到这三个子模块中，找不到对应新闻的留空数组[]。
-2. 板块二（厂家动态）需提及指定大厂（霍尼韦尔、德尔格、梅思安、Teledyne、英思科、新宇宙、理研、科尔康、特安、汉威、格林通、翼捷、盟莆安、聚光、谱育等），并挖掘其他黑马。
-3. 每个子模块最多保留3条信息。"""
+1. 必须严格把信息归类到上述三个大类（气体探测、火焰探测、传感器）下的对应小项中。
+2. 如果某大类或小项在新闻中没有体现，items 必须留空数组 []，绝对不要硬凑。
+3. 厂家动态需包含国内外重点企业及跨界黑马。
+4. 每个小项最多保留3条信息。"""
 
     body = json.dumps({
         "model": "deepseek-chat",
