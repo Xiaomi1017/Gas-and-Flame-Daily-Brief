@@ -27,8 +27,10 @@
   
   .item{padding:12px 16px;border-bottom:1px dashed #f1f5f9;font-size:14px;line-height:1.55}
   .item:last-child{border-bottom:none}
-  .item a{color:#2563eb;text-decoration:none;font-weight:600}
-  .item a::after{content:" ↗";font-size:12px;color:#94a3b8}
+  
+  /* 修改了样式，让链接更明显 */
+  .item a{color:#2563eb;text-decoration:none;font-weight:700}
+  .item a::after{content:" ↗";font-size:12px;color:#2563eb}
   
   .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;flex-shrink:0}
   .new{background:#94a3b8}.watch{background:#f59e0b}.confirmed{background:#22c55e}
@@ -36,28 +38,23 @@
   .date-picker{padding:12px 16px;background:#fff;border-radius:12px;margin-bottom:16px;display:flex;align-items:center;gap:10px;font-size:14px}
   .date-picker input{flex:1;padding:8px;border:1px solid #ddd;border-radius:8px;font-size:14px}
 
-  /* 招投标列表专属样式 */
   .tender-item{background:#fff;padding:16px;border-radius:10px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.06);border-left:4px solid #f59e0b;}
   .tender-date{font-size:12px;color:#f59e0b;font-weight:700;margin-bottom:4px;}
   .tender-title{font-size:15px;font-weight:700;color:#0f172a;margin-bottom:6px;line-height:1.4}
   .tender-detail{font-size:13px;color:#555;line-height:1.5}
 
-  /* 打印模式 */
   @media print {
     @page { size: A4 landscape; margin: 8mm; }
     body { background: #fff; padding: 0; font-size: 10px; }
     .header { background: #fff !important; color: #000 !important; padding: 0 0 6px 0; border-bottom: 2px solid #000; border-radius: 0; margin-bottom: 8px; }
     .btn-export, .tabs, .date-picker { display: none !important; }
     .summary-box { background: #f8f9fa !important; border: 1px solid #000 !important; color: #000 !important; font-size: 12px; padding: 6px; margin-bottom: 8px; }
-    
     #content { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; align-items: start; }
-    /* 如果是招投标页面，打印排版调整为单列或双列，更易读 */
     #content.tenders-print { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .tender-item { box-shadow: none; border: 1px solid #ccc; margin-bottom: 0; padding: 8px; border-left: 2px solid #000;}
     .tender-date { font-size: 10px; color: #000;}
     .tender-title { font-size: 12px;}
     .tender-detail { font-size: 10px;}
-    
     .category-wrap { margin-bottom: 0; }
     .category-title { font-size: 14px; margin: 6px 0; border-left-width: 3px; }
     .section { box-shadow: none; border: 1px solid #ccc; border-radius: 2px; margin-bottom: 6px; }
@@ -115,11 +112,12 @@ function switchTab(tab){
 
 async function loadFile(filename){
   const content = document.getElementById('content');
-  content.className = ""; // 重置打印类
+  content.className = ""; 
   content.innerHTML = '<div class="empty">加载中...</div>';
 
   try{
-    const r = await fetch(API + filename + '.json');
+    // 加一个时间戳，强制浏览器不要用缓存，必须去服务器拿最新的数据
+    const r = await fetch(API + filename + '.json?t=' + new Date().getTime());
     if(!r.ok) throw new Error();
     const d = await r.json();
     
@@ -135,11 +133,11 @@ async function loadFile(filename){
 
 async function loadTenders(){
   const content = document.getElementById('content');
-  content.className = "tenders-print"; // 招投标打印排版
+  content.className = "tenders-print"; 
   content.innerHTML = '<div class="empty">加载招投标数据中...</div>';
 
   try{
-    const r = await fetch(API + 'tenders.json');
+    const r = await fetch(API + 'tenders.json?t=' + new Date().getTime());
     if(!r.ok) throw new Error();
     const tenders = await r.json();
     
@@ -192,18 +190,23 @@ function renderItems(items) {
   if(!items || items.length===0) return '<div class="empty">无相关动态</div>';
   let h = '';
   items.forEach(it=>{
-    h += '<div class="item"><span class="dot '+(it.signal||'new')+'"></span>';
-    if(it.url && it.url !== ""){
-       h += '<a href="'+it.url+'" target="_blank" rel="noopener noreferrer">'+(it.headline||'')+'</a>';
-    } else {
-       h += '<span style="font-weight:600">'+(it.headline||'')+'</span>';
+    // 【前端终极兜底】：如果没有 url 或者 url 是空的，立刻生成一个百度搜索链接
+    let finalUrl = it.url;
+    if (!finalUrl || finalUrl.trim() === "") {
+        finalUrl = "https://www.baidu.com/s?wd=" + encodeURIComponent(it.headline || '气体探测行业');
     }
+
+    h += '<div class="item"><span class="dot '+(it.signal||'new')+'"></span>';
+    // 既然都有了最终的链接，那就全部渲染成可以点击的 <a> 标签
+    h += '<a href="'+finalUrl+'" target="_blank" rel="noopener noreferrer">'+(it.headline||'')+'</a>';
+    
     if(it.detail) h += '<div style="margin-top:4px;color:#555;font-size:13px">'+it.detail+'</div>';
     h += '</div>';
   });
   return h;
 }
 
+// 强制在 URL 上不加缓存，保证你每次打开都是最新的 HTML
 const today = new Date().toISOString().slice(0,10);
 const picker = document.getElementById('datePicker');
 picker.value = today;
