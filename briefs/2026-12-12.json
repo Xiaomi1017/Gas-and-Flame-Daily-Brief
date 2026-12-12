@@ -1,12 +1,22 @@
 {
   "date": "2026-12-12",
-  "market": [],
-  "technology": [],
-  "competitors": {
-    "MSA": [],
-    "Dräger": [],
-    "特安": [],
-    "汉威": []
-  },
+  "sections": [
+    {
+      "title": "一、市场趋势与政策标准",
+      "items": []
+    },
+    {
+      "title": "二、新技术与市场洞察",
+      "items": []
+    },
+    {
+      "title": "三、各厂家最新产品动态",
+      "items": []
+    },
+    {
+      "title": "四、高增长垂直领域动态",
+      "items": []
+    }
+  ],
   "no_major_change": true
 }

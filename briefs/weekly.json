@@ -1,0 +1,21 @@
+{
+  "date": "本周要闻汇总",
+  "sections": [
+    {
+      "title": "📈 市场与政策风向",
+      "items": [],
+      "signal": "watch"
+    },
+    {
+      "title": "🏢 核心大厂动态",
+      "items": [],
+      "signal": "watch"
+    },
+    {
+      "title": "🚢 垂直领域进展 (船舶/数据中心/储能)",
+      "items": [],
+      "signal": "watch"
+    }
+  ],
+  "no_major_change": true
+}
