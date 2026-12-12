@@ -4,24 +4,15 @@ import urllib.request, urllib.parse
 TIANAPI_KEY = os.environ.get("TIANAPI_KEY","")
 DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY","")
 
-# 精简了搜索词，统一使用“上海翼捷”
 QUERIES = [
-    "气体探测器 市场 趋势 2026",
-    "可燃气体探测器 标准 政策 新国标 2026",
-    "气体传感器 新技术 市场洞察 2026",
-    "Honeywell 霍尼韦尔 气体检测 新品 2026",
-    "MSA 梅思安 气体检测 新品 2026",
-    "德尔格 Dräger 气体检测 2026",
-    "Teledyne 气体检测 火焰探测 2026",
-    "英思科 Detcon 气体检测 2026",
-    "深圳特安 气体探测器 新品 2026",
-    "无锡格林通 气体探测器 2026",
-    "汉威科技 气体传感器 2026",
-    "上海翼捷 气体探测器 2026",
-    "上海盟莆安 气体检测 2026",
-    "杭州聚光科技 气体监测 2026",
-    "船舶 海运 气体检测 政策 2026",
-    "数据中心 消防 气体探测 2026",
+    "气体探测器 市场 趋势 2026", "可燃气体探测器 标准 政策 新国标 2026",
+    "气体传感器 新技术 市场洞察 2026", "Honeywell 霍尼韦尔 气体检测 新品 2026",
+    "MSA 梅思安 气体检测 新品 2026", "德尔格 Dräger 气体检测 2026",
+    "Teledyne 气体检测 火焰探测 2026", "英思科 Detcon 气体检测 2026",
+    "深圳特安 气体探测器 新品 2026", "无锡格林通 气体探测器 2026",
+    "汉威科技 气体传感器 2026", "上海翼捷 气体探测器 2026",
+    "上海盟莆安 气体检测 2026", "杭州聚光科技 气体监测 2026",
+    "船舶 海运 气体检测 政策 2026", "数据中心 消防 气体探测 2026",
     "储能 电池 热失控 气体传感器 政策 2026"
 ]
 
@@ -32,50 +23,42 @@ def tianapi_search(q):
     try:
         with urllib.request.urlopen(url, timeout=30) as r:
             data = json.loads(r.read())
-            if data.get("code") != 200:
-                return []
-            news_list = data.get("result", {}).get("list", [])
-            return [{"title": n.get("title",""), "link": n.get("url",""), "snippet": n.get("description","")} for n in news_list]
+            if data.get("code") != 200: return []
+            return [{"title": n.get("title",""), "link": n.get("url",""), "snippet": n.get("description","")} for n in data.get("result", {}).get("list", [])]
     except Exception:
         return []
 
-def deepseek_summarize(raw):
-    prompt = """你是气体探测行业资深情报分析师。根据新闻列表输出严格JSON，不要输出任何JSON以外的文字。
-格式要求：
+def ask_deepseek(raw_data, is_weekly):
+    if is_weekly:
+        prompt = """你是气体探测行业资深情报分析师。请根据提供的新闻列表，提炼出“近一周行业核心要闻”。
+输出严格JSON，格式：
 {
-"date":"YYYY-MM-DD",
+"date": "本周要闻汇总",
 "sections": [
-  {
-    "title": "一、市场趋势与政策标准",
-    "items": [{"headline":"","detail":"","url":"","signal":"new|watch|confirmed"}]
-  },
-  {
-    "title": "二、新技术与市场洞察 (Marketing Insights)",
-    "items": [{"headline":"","detail":"","url":"","signal":"new|watch|confirmed"}]
-  },
-  {
-    "title": "三、各厂家最新产品动态",
-    "items": [{"headline":"","detail":"","url":"","signal":"new|watch|confirmed"}]
-  },
-  {
-    "title": "四、高增长垂直领域动态 (船舶海运/数据中心/储能)",
-    "items": [{"headline":"","detail":"","url":"","signal":"new|watch|confirmed"}]
-  }
+  {"title": "📈 市场与政策风向", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]},
+  {"title": "🏢 核心大厂动态", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]},
+  {"title": "🚢 垂直领域进展 (船舶/数据中心/储能)", "items": [{"headline":"","detail":"","url":"","signal":"watch"}]}
 ],
 "no_major_change": false
 }
-规则：
-1. 板块三（厂家动态）必须严格区分并点名以下企业：国外（霍尼韦尔、德尔格、梅思安、Teledyne、英思科等）；国内（深圳特安、汉威、无锡格林通、上海翼捷、上海盟莆安、杭州聚光等）。
-2. 板块四（垂直领域）必须重点分析：该领域的核心玩家是谁、新产品应用、市场趋势、以及各国相关政策法律法规标准的变化。
-3. 每个板块最多保留4条最重要的信息；如果某板块没有实质内容，items留空数组[]。
-4. signal：首次出现标"new"，持续跟踪标"watch"。"""
+规则：总结宏观趋势，每部分最多4条，保留url。"""
+    else:
+        prompt = """你是气体探测行业资深情报分析师。根据新闻列表输出严格JSON：
+{
+"date":"YYYY-MM-DD",
+"sections": [
+  {"title": "一、市场趋势与政策标准", "items": [{"headline":"","detail":"","url":"","signal":"new|watch"}]},
+  {"title": "二、新技术与市场洞察", "items": [{"headline":"","detail":"","url":"","signal":"new|watch"}]},
+  {"title": "三、各厂家最新产品动态", "items": [{"headline":"","detail":"","url":"","signal":"new|watch"}]},
+  {"title": "四、高增长垂直领域动态", "items": [{"headline":"","detail":"","url":"","signal":"new|watch"}]}
+],
+"no_major_change": false
+}
+规则：板块三区分国内外大厂；板块四分析政策与玩家。每部分最多4条。"""
 
     body = json.dumps({
         "model": "deepseek-chat",
-        "messages": [
-            {"role":"system","content":prompt},
-            {"role":"user","content":json.dumps(raw, ensure_ascii=False)[:12000]}
-        ],
+        "messages": [{"role":"system","content":prompt}, {"role":"user","content":json.dumps(raw_data, ensure_ascii=False)[:12000]}],
         "temperature": 0.2
     }).encode()
     req = urllib.request.Request("https://api.deepseek.com/v1/chat/completions",
@@ -92,22 +75,30 @@ def main():
     for q in QUERIES:
         raw += tianapi_search(q)
         time.sleep(1)
-        
-    brief = deepseek_summarize(raw)
-    brief["date"] = today
+    
     os.makedirs("briefs", exist_ok=True)
+
+    # 1. 生成当日简报
+    print("正在生成当日简报...")
+    daily_brief = ask_deepseek(raw, is_weekly=False)
+    daily_brief["date"] = today
     with open(f"briefs/{today}.json","w",encoding="utf-8") as f:
-        json.dump(brief, f, ensure_ascii=False, indent=2)
+        json.dump(daily_brief, f, ensure_ascii=False, indent=2)
+
+    # 2. 生成近一周汇总
+    print("正在生成一周要闻汇总...")
+    weekly_brief = ask_deepseek(raw, is_weekly=True)
+    with open("briefs/weekly.json","w",encoding="utf-8") as f:
+        json.dump(weekly_brief, f, ensure_ascii=False, indent=2)
         
+    # 3. 更新日期索引
     idx_path = "briefs/index.json"
     dates = []
     if os.path.exists(idx_path):
-        with open(idx_path, "r") as f:
-            dates = json.load(f)
+        with open(idx_path, "r") as f: dates = json.load(f)
     if today not in dates: dates.append(today)
     dates = sorted(set(dates), reverse=True)
-    with open(idx_path,"w") as f:
-        json.dump(dates, f, ensure_ascii=False)
+    with open(idx_path,"w") as f: json.dump(dates, f, ensure_ascii=False)
 
 if __name__ == "__main__":
     main()
