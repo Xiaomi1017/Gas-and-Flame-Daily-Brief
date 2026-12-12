@@ -15,15 +15,13 @@
   .summary-box{background:#fffbeb;border:1px solid #fde68a;color:#92400e;padding:12px 16px;border-radius:10px;margin-bottom:16px;font-size:14px;font-weight:600}
   .summary-title{font-size:12px;color:#b45309;margin-bottom:4px;font-weight:bold}
 
-  .tabs{display:flex;background:#e2e8f0;padding:4px;border-radius:10px;margin-bottom:16px}
-  .tab{flex:1;text-align:center;padding:10px;font-size:13px;font-weight:600;color:#64748b;border-radius:8px;cursor:pointer;transition:0.2s}
+  .tabs{display:flex;background:#e2e8f0;padding:4px;border-radius:10px;margin-bottom:16px; overflow-x:auto;}
+  .tab{flex:1;text-align:center;padding:10px 6px;font-size:13px;font-weight:600;color:#64748b;border-radius:8px;cursor:pointer;transition:0.2s;white-space:nowrap;}
   .tab.active{background:#fff;color:#0f172a;box-shadow:0 1px 3px rgba(0,0,0,.1)}
 
-  /* 大类（气体/火焰/传感器） */
   .category-wrap{margin-bottom:24px}
   .category-title{font-size:18px;font-weight:800;color:#1e293b;margin:10px 0;padding-left:8px;border-left:5px solid #2563eb}
   
-  /* 小项（市场/技术等） */
   .section{background:#fff;border-radius:12px;margin-bottom:12px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.06)}
   .section-title{padding:12px 16px;font-size:14px;font-weight:700;border-bottom:1px solid #f0f0f0;background:#fafafa;color:#475569}
   
@@ -38,35 +36,43 @@
   .date-picker{padding:12px 16px;background:#fff;border-radius:12px;margin-bottom:16px;display:flex;align-items:center;gap:10px;font-size:14px}
   .date-picker input{flex:1;padding:8px;border:1px solid #ddd;border-radius:8px;font-size:14px}
 
-  /* 打印模式：一页横向 PPT */
+  /* 招投标列表专属样式 */
+  .tender-item{background:#fff;padding:16px;border-radius:10px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.06);border-left:4px solid #f59e0b;}
+  .tender-date{font-size:12px;color:#f59e0b;font-weight:700;margin-bottom:4px;}
+  .tender-title{font-size:15px;font-weight:700;color:#0f172a;margin-bottom:6px;line-height:1.4}
+  .tender-detail{font-size:13px;color:#555;line-height:1.5}
+
+  /* 打印模式 */
   @media print {
     @page { size: A4 landscape; margin: 8mm; }
     body { background: #fff; padding: 0; font-size: 10px; }
     .header { background: #fff !important; color: #000 !important; padding: 0 0 6px 0; border-bottom: 2px solid #000; border-radius: 0; margin-bottom: 8px; }
-    .header h1 { font-size: 20px; }
     .btn-export, .tabs, .date-picker { display: none !important; }
-    
     .summary-box { background: #f8f9fa !important; border: 1px solid #000 !important; color: #000 !important; font-size: 12px; padding: 6px; margin-bottom: 8px; }
     
-    /* 整体按三列排版 */
     #content { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; align-items: start; }
+    /* 如果是招投标页面，打印排版调整为单列或双列，更易读 */
+    #content.tenders-print { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .tender-item { box-shadow: none; border: 1px solid #ccc; margin-bottom: 0; padding: 8px; border-left: 2px solid #000;}
+    .tender-date { font-size: 10px; color: #000;}
+    .tender-title { font-size: 12px;}
+    .tender-detail { font-size: 10px;}
+    
     .category-wrap { margin-bottom: 0; }
     .category-title { font-size: 14px; margin: 6px 0; border-left-width: 3px; }
-    
     .section { box-shadow: none; border: 1px solid #ccc; border-radius: 2px; margin-bottom: 6px; }
     .section-title { font-size: 12px; padding: 6px; background: #eee !important; border-bottom: 1px solid #ccc; }
     .item { padding: 6px; font-size: 10px; line-height: 1.3; }
     .item a { color: #000 !important; text-decoration: none; }
     .item a::after { content: ""; }
     .item div { font-size: 9px !important; color: #333 !important; margin-top: 2px !important; }
-    .empty { padding: 6px; font-size: 10px; }
   }
 </style>
 </head>
 <body>
 <div class="header">
   <h1>气体探测行业简报</h1>
-  <p>气体 · 火焰 · 传感器全产业链</p>
+  <p>垂直领域 · 厂商动态 · 招投标商机</p>
   <button class="btn-export" onclick="window.print()">📥 导出 PPT/PDF</button>
 </div>
 
@@ -76,8 +82,9 @@
 </div>
 
 <div class="tabs">
-  <div class="tab active" id="tab-daily" onclick="switchTab('daily')">📅 当日实时</div>
+  <div class="tab active" id="tab-daily" onclick="switchTab('daily')">📅 实时日报</div>
   <div class="tab" id="tab-weekly" onclick="switchTab('weekly')">📈 本周要闻</div>
+  <div class="tab" id="tab-tenders" onclick="switchTab('tenders')">📋 招投标</div>
   <div class="tab" id="tab-trends" onclick="switchTab('trends')">📊 深度洞察</div>
 </div>
 
@@ -94,21 +101,22 @@ const API = './briefs/';
 function switchTab(tab){
   document.getElementById('tab-daily').classList.toggle('active', tab === 'daily');
   document.getElementById('tab-weekly').classList.toggle('active', tab === 'weekly');
+  document.getElementById('tab-tenders').classList.toggle('active', tab === 'tenders');
   document.getElementById('tab-trends').classList.toggle('active', tab === 'trends');
+  
   document.getElementById('datePickerContainer').style.display = tab === 'daily' ? 'flex' : 'none';
+  document.getElementById('summaryBox').style.display = 'none';
   
   if(tab === 'daily'){ loadFile(document.getElementById('datePicker').value); } 
   else if(tab === 'weekly'){ loadFile('weekly'); } 
+  else if(tab === 'tenders'){ loadTenders(); }
   else { loadFile('trends'); }
 }
 
 async function loadFile(filename){
   const content = document.getElementById('content');
-  const summaryBox = document.getElementById('summaryBox');
-  const summaryText = document.getElementById('summaryText');
-  
+  content.className = ""; // 重置打印类
   content.innerHTML = '<div class="empty">加载中...</div>';
-  summaryBox.style.display = 'none';
 
   try{
     const r = await fetch(API + filename + '.json');
@@ -116,16 +124,46 @@ async function loadFile(filename){
     const d = await r.json();
     
     if(d.daily_summary) {
-      summaryText.innerText = d.daily_summary;
-      summaryBox.style.display = 'block';
+      document.getElementById('summaryText').innerText = d.daily_summary;
+      document.getElementById('summaryBox').style.display = 'block';
     }
-    render(d);
+    renderCategories(d);
   }catch(e){
     content.innerHTML = '<div class="empty">没有找到数据。</div>';
   }
 }
 
-function render(d){
+async function loadTenders(){
+  const content = document.getElementById('content');
+  content.className = "tenders-print"; // 招投标打印排版
+  content.innerHTML = '<div class="empty">加载招投标数据中...</div>';
+
+  try{
+    const r = await fetch(API + 'tenders.json');
+    if(!r.ok) throw new Error();
+    const tenders = await r.json();
+    
+    if(!tenders || tenders.length === 0) {
+      content.innerHTML = '<div class="empty">近三个月暂无相关招投标信息。</div>';
+      return;
+    }
+    
+    let html = '';
+    tenders.forEach(t => {
+      html += '<div class="tender-item">';
+      html += '<div class="tender-date">📅 发布日期：' + (t.date || '未知') + '</div>';
+      html += '<div class="tender-title">' + (t.title || '') + '</div>';
+      if(t.detail) html += '<div class="tender-detail">' + t.detail + '</div>';
+      if(t.url) html += '<div style="margin-top:6px"><a href="'+t.url+'" target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;">查看原文公告 ↗</a></div>';
+      html += '</div>';
+    });
+    content.innerHTML = html;
+  }catch(e){
+    content.innerHTML = '<div class="empty">读取招投标数据失败。</div>';
+  }
+}
+
+function renderCategories(d){
   const content = document.getElementById('content');
   let html = '';
   
@@ -147,7 +185,6 @@ function render(d){
   } else {
      html = '<div class="empty">数据结构不匹配，请重新运行后台任务。</div>';
   }
-  
   content.innerHTML = html;
 }
 
