@@ -8,6 +8,7 @@ DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY","")
 def get_bj_time():
     return datetime.datetime.utcnow() + datetime.timedelta(hours=8)
 
+# 增加了半导体相关搜索词
 CORE_COMPANIES = [
     "霍尼韦尔 气体检测", "汉威科技 气体传感器", "特安 气体探测器", 
     "理研 RIKEN 气体检测", "梅思安 MSA 气体检测", "德尔格 Dräger 气体检测",
@@ -16,7 +17,8 @@ CORE_COMPANIES = [
     "翼捷 气体探测器", "盟莆安 气体检测", "气体探测 政策 标准", 
     "火焰探测 新品 认证", "气体传感器 MEMS",
     "Citytech 气体传感器", "Alphasense 气体传感器", 
-    "Membrane 气体传感器", "盛密科技 气体传感器"
+    "Membrane 气体传感器", "盛密科技 气体传感器",
+    "半导体 特气 监测", "半导体 气体检测"
 ]
 
 TARGET_ACCOUNTS = [
@@ -30,7 +32,7 @@ TARGET_ACCOUNTS = [
 ]
 
 WECHAT_QUERIES = [f"{account} 气体 传感器 安全" for account in TARGET_ACCOUNTS]
-TENDER_QUERIES = ["气体探测器 招标", "气体检测 中标", "火焰探测器 招标", "储能 气体探测 招标", "汉威 气体检测 中标", "特安 气体探测器 中标"]
+TENDER_QUERIES = ["气体探测器 招标", "气体检测 中标", "火焰探测器 招标", "储能 气体探测 招标", "汉威 气体检测 中标", "特安 气体探测器 中标", "半导体 气体检测 招标"]
 
 def google_news_search(q):
     url = f"https://news.google.com/rss/search?q={urllib.parse.quote(q + ' when:7d')}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
@@ -84,7 +86,6 @@ def tender_baidu_search(q):
             return items
     except Exception: return []
 
-# 修复了空指针异常的防弹补链
 def force_urls(brief):
     if "categories" in brief and isinstance(brief["categories"], list):
         for cat in brief["categories"]:
@@ -139,16 +140,23 @@ def sanitize_brief(brief):
 def ask_deepseek_daily(raw_data):
     today_str = get_bj_time().date().isoformat()
     if not raw_data: raw_data = [{"title": "今日暂无最新动态。", "link": "", "snippet": ""}]
+    
+    # 【核心修改】在 segments 里增加半导体行业
     prompt = f"""你是顶级行业分析师。从下方真实新闻素材中提取内容，构建“今日研报”。绝对禁止编造虚假新闻。
 严格分为四大类：“气体探测”、“火焰探测”、“垂直领域”、“气体及火焰传感器”。
-【特别指令】：在“气体及火焰传感器”大类中，必须提取 Citytech, Alphasense, Membrane, 盛密科技, 汉威科技 的动态。如果当天没有它们的新闻，请提炼它们各自的核心技术产品作为补充。
+【特别指令】：在“气体及火焰传感器”大类中，必须提取 Citytech, Alphasense, Membrane, 盛密科技, 汉威科技 的动态。
 JSON结构（纯JSON，不要注释）：
 {{
 "date":"{today_str}", "daily_summary": "一句话总结",
 "categories": [
   {{"name": "气体探测", "market_overview": "...", "policies": [], "market_data": [], "products": []}},
   {{"name": "火焰探测", "market_overview": "...", "policies": [], "market_data": [], "products": []}},
-  {{"name": "垂直领域", "segments": [{{"title": "储能行业", "icon": "🔋", "color": "green", "points": []}}, {{"title": "数据中心", "icon": "🖥️", "color": "orange", "points": []}}, {{"title": "船舶行业", "icon": "🚢", "color": "blue", "points": []}}]}},
+  {{"name": "垂直领域", "segments": [
+      {{"title": "储能行业", "icon": "🔋", "color": "green", "points": []}}, 
+      {{"title": "数据中心", "icon": "🖥️", "color": "orange", "points": []}}, 
+      {{"title": "船舶行业", "icon": "🚢", "color": "blue", "points": []}},
+      {{"title": "半导体行业", "icon": "💻", "color": "purple", "points": []}}
+  ]}},
   {{"name": "气体及火焰传感器", "market_overview": "...", "policies": [], "market_data": [], "products": []}}
 ]
 }}"""
