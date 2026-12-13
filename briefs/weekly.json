@@ -1,6 +1,6 @@
 {
   "date": "本周要闻汇总",
-  "daily_summary": "2026传感器大会在郑州开幕，传感器产业冲刺万亿级市场，AI与感算一体成为趋势；气体监测与检测配件市场受安全合规与物联网驱动增长；汉威科技在半导体、激光气体探测、加氢站及家用燃气报警等领域推出多款安全产品。",
+  "daily_summary": "本周气体探测领域受安全合规与物联网驱动，气体监测仪及配件市场展望乐观；传感器产业冲刺万亿级市场，郑州传感产业与AI融合成为热点。",
   "categories": [
     {
       "name": "一、气体探测",
@@ -9,20 +9,20 @@
           "title": "1. 市场趋势与政策标准",
           "items": [
             {
-              "headline": "气体监测仪市场展望2035：安全合规与物联网驱动增长",
-              "detail": "IndexBox发布气体监测仪市场展望报告，指出安全合规要求与物联网技术应用是市场增长的主要驱动力，预计至2035年市场将持续扩张。",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSGUxampBR2pvcTQ3cTNOWFgyNmFOZ1ZLUzd5UWpGZFBCOEVMSzVvNTY3RGRYaFAxc0k5MWhjYVR6cjVDamJEOVdMcTRmOU83Vm5zbzM4eXBjU24xVlB0cFkxdWc0NWR5eUtndHd1UDdYVFJ3UDdteksxc3BPWjlIVUpXcWxGamJsczk0Ty0wUnhuWEdfVDNBX3ZzR1J6UXNXSXFrbWVSOHdFNnNyQkQyVlBuUkJUY2xRTHA1VHhuSXdiUmloOXNLWUlTQmszNzJ3TjBJWTVMNA?oc=5",
-              "signal": "watch"
-            },
-            {
               "headline": "气体检测配件市场展望2035：合规要求与更换需求支撑扩张",
-              "detail": "IndexBox报告显示，气体检测配件市场受合规要求与定期更换需求支撑，预计至2035年将保持扩张态势。",
+              "detail": "IndexBox发布气体检测配件市场展望，指出合规要求和更换需求是市场扩张的主要驱动力。",
               "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZXZBVUx3TDFSajRxdEVCdVlvT243aUZBM2NsOVNNLVhpT3ROSXRqZEtQOEh5SjdQeENIUkpnaU5DbjFmc0N4TlN4YndEOGN6VnZlZ1VuRkFtbUtVRGFIRjJWakdHdkdqdXJ6MS1PcG0xV1JLVU84ZzRGV0pfTVNoVjFuOGg4TDVyUEpyWlpSWEdJaEZYeTlZaFlOczdBTlNPTWpoQU5hN05IRG9OdlduNExJdnBHa3JoTlVEU1hlSF93bWs1YXhmaC1JWUs1R2RjSGdnNG81VzNJT2sxUHh0UGdSSGI4V3gzVm11RTlCSVU?oc=5",
               "signal": "watch"
             },
             {
+              "headline": "气体监测仪市场展望2035：安全合规与物联网驱动增长",
+              "detail": "IndexBox报告指出，安全合规和物联网技术是气体监测仪市场增长的关键因素。",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSGUxampBR2pvcTQ3cTNOWFgyNmFOZ1ZLUzd5UWpGZFBCOEVMSzVvNTY3RGRYaFAxc0k5MWhjYVR6cjVDamJEOVdMcTRmOU83Vm5zbzM4eXBjU24xVlB0cFkxdWc0NWR5eUtndHd1UDdYVFJ3UDdteksxc3BPWjlIVUpXcWxGamJsczk0Ty0wUnhuWEdfVDNBX3ZzR1J6UXNXSXFrbWVSOHdFNnNyQkQyVlBuUkJUY2xRTHA1VHhuSXdiUmloOXNLWUlTQmszNzJ3TjBJWTVMNA?oc=5",
+              "signal": "watch"
+            },
+            {
               "headline": "红外检漏仪市场展望2035：制冷剂法规与安全强制要求推动扩张",
-              "detail": "IndexBox指出，制冷剂法规与安全强制要求将推动红外检漏仪市场在2035年前持续扩张。",
+              "detail": "制冷剂法规和安全强制要求推动红外检漏仪市场扩张。",
               "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONTFOU25kRVNZaTdGeHpDckRhS1hac19EdFhPMjB6TEdkc2lOQ2p3N0pReTNJNXc4SjVZYTVLcmF2aE9zQWcxS2RsWDNSZEtoMmh1MTFxemZQM2M5WkxERWx5bDcwcWo4MnBQNFRIbWNZVGlFcW9PbVAyQnR5T2poQUFMeWswZnhLZS1JejVmbWJoTXg5dE5VWWs5MC1TS2cyZEthajFjVHhGUEJVRmg1QXJtQk1KU0FqSVpCLUhsdGNEbmJ4X3ZlRW5aZ0ZmQkFjaTY5S0VxZDhRUmE1UGpWeFpNRjE1dEtwTDFkbHZB?oc=5",
               "signal": "watch"
             }
@@ -30,83 +30,17 @@
         },
         {
           "title": "2. 各厂家最新产品动态",
-          "items": [
-            {
-              "headline": "“揪出”气体泄漏！汉威科技打造半导体行业“安全卫士”",
-              "detail": "汉威科技推出针对半导体行业的气体泄漏检测解决方案，助力行业安全生产。",
-              "url": "http://www.baidu.com/link?url=mgtcPxEVzQKUWhvMYg8XZqabolWLYmeshNO4bdaOxyFrx_khoG2VB_HBaeKLQ1hCFw9c8A0PprDJ9-5HP3wZ1nFHajDenCVTuY2wjKXK3ehXHQ9PCl37nbF-aghHJwyuKV4l7RyPyEGCddpLzngAkxafkJZP_2iSiORdqjy_GXnsq--cP1s0gfa-DAl9cq_TUflLcS7Q3PHKDeBXuGkIixN7hdV-Sv8InqK9B9A0IN2dtCkB8BMUiOI-MYiqmoqfPRt26nXOD77QuR7b34_k-q",
-              "signal": "act"
-            },
-            {
-              "headline": "激光传感识破“绝命毒师”，汉威科技激光气体探测器护航安全生产",
-              "detail": "汉威科技推出激光气体探测器，可精准检测有毒有害气体，保障工业生产安全。",
-              "url": "http://www.baidu.com/link?url=mgtcPxEVzQKUWhvMYg8XZqabolWLYmeshNO4bdaOxyFrx_khoG2VB_HBaeKLQ1hCFw9c8A0PprDJ9-5HP3wZ1i17Mh18_KXMdETC-7p9G2FmmbVlXj9s0YSExh3N7L1vrfLyPor07dIxyNHWrPJjChaws2MydpaRfH65f8L56os8FCjx649Aqr6B-O34HnngiwziqjMuUFPVhuMo1XJ4QTdwooxn8PpwzJqsfi_D0vrrRy8L-BdVScsc2jRCsdWL7-XrH5gUnG4YkBzuDio3va",
-              "signal": "act"
-            },
-            {
-              "headline": "感知为基，汉威科技气体探测器守护加氢站安全",
-              "detail": "汉威科技气体探测器应用于加氢站，提供氢气泄漏监测，保障加氢站安全运营。",
-              "url": "http://www.baidu.com/link?url=mgtcPxEVzQKUWhvMYg8XZqabolWLYmeshNO4bdaOxyFrx_khoG2VB_HBaeKLQ1hCFw9c8A0PprDJ9-5HP3wZ1d4ITPk9UwnPaOJJ_yXuL6XIfXYveBCv0z8ne9pNvOwmat8PB4uEsPnwwUllPe9EYKiD4mkUqit9mqAg0d4a88FrbK4aKLQT5cmcjFgUxipWiiitNLg2YeP0ydIqSEfGQJ7bqhImURj2cLn9EOoyYOA45zSPs59DzP9FaafcsdAAs8JOUzyc47oDKFvRYXE1AK",
-              "signal": "act"
-            },
-            {
-              "headline": "自主可控，国产替代，汉威科技激光家用燃气报警器，守护家庭用气安全",
-              "detail": "汉威科技推出激光家用燃气报警器，实现国产替代，提升家庭燃气安全水平。",
-              "url": "http://www.baidu.com/link?url=mgtcPxEVzQKUWhvMYg8XZqabolWLYmeshNO4bdaOxyFrx_khoG2VB_HBaeKLQ1hCFw9c8A0PprDJ9-5HP3wZ1c7mq6BXvBKrPuiwvi9HMubxml9PhxKgs7S6Am5sbkmNGDUWZw4seWOHp2qIiZuN8r1bNHtpzKX_rz3Ys5uHiNLsrMWtllw2MG93VXEPOhUV77vhdfxl3qLPRHe7cUKPq8RylHKGA0PCJ5EzWQUfYP_AIGYJWdzr8nAgQ9K6vcsUcBGdVfwIqiLs6_4ODR1sGK",
-              "signal": "act"
-            }
-          ]
+          "items": []
         },
         {
           "title": "3. 高增长垂直领域",
-          "items": [
-            {
-              "headline": "感知灵敏、远程操控！嘉定企业护航锂离子电池储能安全",
-              "detail": "嘉定企业推出用于锂离子电池储能安全的气体检测产品，具备感知灵敏和远程操控功能，助力储能行业安全发展。",
-              "url": "http://www.baidu.com/link?url=IxFcn0cP5UAtEtH_8eRdc2UlT1PcYklqOTit7oFJJ29qztLojFe2PeFsHFsG_Swm-7TkbklrI-JbKWwknKotUm_i5bW_oHUd14tmfUx_pfRXQBJzMqLaQ3ReqL_I8gvwCIzCN9yIlSDhCbdlI73aG2AVzWAo70_ogHJUnz898DjF2ZCSWH6sv1AkleldxXGke_uT5aZfI-Yya5I7ryZL80SagBIkQ-eMsP5b_d_iJKiqaZP7keAiogkY04x6LwtyaIFuqOyYJPJxbgvYgpGDpa",
-              "signal": "act"
-            }
-          ]
+          "items": []
         }
       ]
     },
     {
       "name": "二、火焰探测",
-      "sections": [
-        {
-          "title": "1. 市场趋势与政策标准",
-          "items": [
-            {
-              "headline": "增强型消防系统市场展望2035：数据中心与高层建筑需求驱动增长",
-              "detail": "IndexBox报告指出，数据中心与高层建筑的需求将驱动增强型消防系统市场增长，火焰探测作为关键组件有望受益。",
-              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQczdOYTF1cG5IbTVjOWpXc1ZjaUhDNUFpalVwNW05T2tPZW54T3pQMjFXdFJLRkR5UmhCM3ZkVVRGQnFaZUZHYmFra29RZFN3c1hUUlFfZy1KN2drSlA4RTAwUTNTYkt4T1RIX1dOYUFNM2RDa1IwcW5mVWFIeW9SenFOZTU0U21NcFp4bVdYMUdBWFQzOUFtNDNwc3N2RUZmRGMyMGlVRnZEVlFjTm0tYVV6eFlsYmo2ZWx3X0lGcDVmM3BBTmlIOVVCbVJzOGh4VTl1eDNhWV9Wa2JI?oc=5",
-              "signal": "watch"
-            }
-          ]
-        },
-        {
-          "title": "2. 各厂家最新产品动态",
-          "items": [
-            {
-              "headline": "青鸟资讯 | 青鸟消防集团荣获国内首张全氟己酮灭火系统、灭火控制器UL认证证书，亮相UL第三届新能源产业链大会",
-              "detail": "青鸟消防集团获得国内首张全氟己酮灭火系统及灭火控制器UL认证证书，并在UL第三届新能源产业链大会上展示，体现其在消防领域的技术实力。",
-              "url": "http://www.baidu.com/link?url=IxFcn0cP5UAtEtH_8eRdc2UlT1PcYklqOTit7oFJJ27lzlr4a89rUxsGPrVxsO18VYi-s6lE6F8Z1ClCh9rGAkMzTAyYOo3BeAY06WgAiSa6BM9A21-_8hyfNGqqwK4jx__BF6H6uDjQEIHmJte3R8KtyEhxic6AeFIQwGH-r9oqaflesCV6K8QYcLHsAY6rB_cmPv4WmJvnf3zgdIBqDsoFu7M3jekle_0QNvRMFVpeNtnfwLp9SBpZfki-3KSVh53pZq7snDP2l6QlfZHwaq",
-              "signal": "act"
-            }
-          ]
-        },
-        {
-          "title": "3. 高增长垂直领域",
-          "items": [
-            {
-              "headline": "储能设备行业深度研究报告：储能前景广阔，热管理、消防需求高涨",
-              "detail": "报告指出储能行业前景广阔，热管理和消防需求高涨，火焰探测作为消防系统的重要组成部分，将在储能领域获得增长机会。",
-              "url": "http://www.baidu.com/link?url=IxFcn0cP5UAtEtH_8eRdc2UlT1PcYklqOTit7oFJJ28rHUkk3SZ7cLoW4_wA3WdkpkqlOvEFLqTb35TZdZI04Hl2k0IGbZyfsub1PT",
-              "signal": "watch"
-            }
-          ]
-        }
-      ]
+      "sections": []
     },
     {
       "name": "三、气体及火焰传感器",
@@ -115,21 +49,9 @@
           "title": "1. 市场趋势与政策标准",
           "items": [
             {
-              "headline": "2026传感器大会在郑州开幕",
-              "detail": "2026传感器大会在郑州开幕，院士专家和龙头企业共话“感知世界 智创未来”，探讨传感器技术发展趋势。",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JMmxrNnNfZGp3X2MtbUxNMXJBQmJGTkYyZ3RZZ3BTbWxvN1JLMWN3a2syREVsYUtXQXc1QXNONHNFZ00tbG1YTlFVSVJ5ZnRBZkRDdzZjSnJzRzdtMHpRdXFGNy1kQ0xHX0lNZUFR?oc=5",
-              "signal": "watch"
-            },
-            {
-              "headline": "从“单一感知”到“感算一体” 中国智能传感器加速链接AI新赛道",
-              "detail": "中国智能传感器产业正从单一感知向感算一体演进，加速与AI技术融合，开辟新赛道。",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hQ21UZkN0OHc1Y1k0Y0hZN2tOQmlUZEFnOUREcjhxRTQxZHo2UzRFT0owUnFZV3ZGaE5neFBDMkE2LVdMdmwzMTExWTNBMTRJM3oyREhUWHZzdGtPbUp1LXVvUkQwZDJp?oc=5",
-              "signal": "watch"
-            },
-            {
-              "headline": "赛迪报告重磅发布！传感器产业冲刺万亿级市场，郑州实力出圈",
-              "detail": "赛迪报告显示传感器产业正冲刺万亿级市场，郑州在传感器产业领域表现突出。",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQmtsRXpFajNmelRGak1NcHc5dTVEbzVzemU3YlczRUEyM3otVDVqaUxkRmtBUlNCamV1Q2MyRVJqYnBJLUZsRl9GV21NRDNNdjE4dUNsN01VTm9DTndYMGNSbFF6QzJnbXEyRkRCU0k5WU9Da1daM0NmN01xdmROMy1kS2UxRHRvSHRjSA?oc=5",
+              "headline": "赛迪报告发布！传感器产业冲刺万亿级市场，郑州实力出圈",
+              "detail": "赛迪报告显示传感器产业正冲刺万亿级市场，郑州表现突出。",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PN0lIWmpZOVg3LTN6LVcycnN1QmxoU3lJZWVmcFgzazNMYzdnaGJmSkVObzlWbGU4aTloZTViSjFheW81aDBhal9NQWRpQmt2Z0E?oc=5",
               "signal": "watch"
             }
           ]
@@ -140,7 +62,26 @@
         },
         {
           "title": "3. 高增长垂直领域",
-          "items": []
+          "items": [
+            {
+              "headline": "郑州传感器，正在“长出大脑”",
+              "detail": "郑州传感器产业向智能化发展，与人工智能融合。",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tdEdBS3BlVXJGWnA1RG94VUZvZ0pBLTZPTDlzR1U2YkZfNlFnamc1c1YxbW5ZejExMDd3dFVtTF90aWNvTmlwQ3dTSjc?oc=5",
+              "signal": "watch"
+            },
+            {
+              "headline": "郑州传感产业向“新”而行，链接人工智能新赛道",
+              "detail": "郑州传感产业链接人工智能新赛道，推动产业创新。",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sMHBfRDJSa2xxeGRyYTZ2WTJQdmJsSTZaX2FGMTBuWHBMOGQ0a0FXSGxFLTdpNlk1bVQyeDhUSXJReGVQejRoeTFaekthWUJDcmtV?oc=5",
+              "signal": "watch"
+            },
+            {
+              "headline": "2026传感器大会开幕，院士专家和龙头企业共话“感知世界 智创未来”",
+              "detail": "2026传感器大会开幕，聚焦感知世界与智能未来。",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZa0xGV0R4MjNubzAyYTNBdXZRV25mc216aU5HaHJzVVNYd1NkanhqOFlxNGE0LVE5ZU5IUUlOWlRpb0VjaXI3NmFrLTY3MGhRVzM0?oc=5",
+              "signal": "watch"
+            }
+          ]
         }
       ]
     }
