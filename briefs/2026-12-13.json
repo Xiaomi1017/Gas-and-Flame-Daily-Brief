@@ -1,17 +1,22 @@
 {
   "date": "2026-12-13",
-  "daily_summary": "2026传感器大会聚焦智能传感与AI融合，传感器产业冲刺万亿级市场；MEMS湿度传感器受电动化与空气质量法规推动，预计7%-9%复合增长。",
+  "daily_summary": "今日传感器产业动态聚焦郑州传感器大会与万亿级市场展望，气体探测领域关注IMO新规对船舶气体检测的影响，火焰探测暂无重大新闻。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "气体探测领域受益于传感器产业整体升级，AI与嗅觉识别技术融合成为新趋势，河南造机器人可识别上百种气味，展示气体传感在机器人领域的应用潜力。",
+      "market_overview": "全球气体探测市场持续增长，受工业安全法规和新兴应用驱动。法国气体检测数据记录仪市场、加拿大有毒气体检测仪市场以及巴西替换传感器滤芯市场均展现出至2035年的增长潜力。同时，国际海事组织（IMO）新规对船舶气体检测提出更高要求，推动行业技术升级。",
       "policies": [],
       "market_data": [],
       "products": [
         {
-          "brand": "",
-          "region": "",
-          "items": []
+          "brand": "Uniphos Envirotronic",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Uniphos Envirotronic Earns Forbes India DGEMS 2026 Recognition for Safety Innovation",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnZHMThpb1NhQzhhdjdxZVQzcmV6a2dwTXBadUtJRTFhTXlJejJhdFkwMlgwdU9QZF96VXV4T0k1QmFkeG5JVXV2ZzlMNGRmT1VMdmlmdVBoOUw0WFZ3MjNBbUNGTWx3RUY4Z2RCV0Vub3AyYWpFa1RrZVFxek9pU3dfa0VKNk00R3BvRTAyZ1pUSXMzN2l4emhoVWRqOFRYYzhWZXgwaW82cnhQcHI4MUpLZ1U5LXc5RkhqUlROYVVWZw?oc=5"
+            }
+          ]
         }
       ],
       "segments": [],
@@ -19,7 +24,7 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "火焰探测领域暂无直接相关新闻，但传感器产业整体向智能化、多感官融合方向发展，为火焰探测技术升级提供生态支持。",
+      "market_overview": "今日无重大火焰探测相关新闻，市场保持平稳。",
       "policies": [],
       "market_data": [],
       "products": [],
@@ -37,7 +42,10 @@
           "title": "储能行业",
           "icon": "🔋",
           "color": "green",
-          "points": []
+          "points": [
+            "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
+            "India's First Hydrogen-Powered Train: Advancing Green Rail Mobility"
+          ]
         },
         {
           "title": "数据中心",
@@ -49,7 +57,10 @@
           "title": "船舶行业",
           "icon": "🚢",
           "color": "blue",
-          "points": []
+          "points": [
+            "What changing IMO requirements mean for marine gas detection",
+            "Op-ed: The real cost of offshore safety equipment beyond the purchase price"
+          ]
         },
         {
           "title": "半导体行业",
@@ -62,33 +73,19 @@
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "传感器产业冲刺万亿级市场，郑州传感产业链接人工智能新赛道；MEMS湿度传感器市场受电动化与空气质量法规推动，预计2035年前复合增长7%-9%。",
+      "market_overview": "传感器产业迎来重大发展机遇，赛迪报告指出传感器产业正冲刺万亿级市场。2026传感器大会在郑州开幕，聚焦人工智能与传感技术融合。MEMS湿度传感器市场预计在电动化与空气质量法规推动下实现7%-9%的复合增长。河南造机器人已具备“嗅觉”能力，可识别上百种气味，显示气体传感器技术取得新突破。",
       "policies": [],
-      "market_data": [
-        {
-          "value": "",
-          "label": ""
-        },
-        {
-          "value": "",
-          "label": ""
-        }
-      ],
+      "market_data": [],
       "products": [
         {
-          "brand": "",
-          "region": "",
-          "items": []
-        },
-        {
-          "brand": "",
-          "region": "",
-          "items": []
-        },
-        {
-          "brand": "",
-          "region": "",
-          "items": []
+          "brand": "河南造机器人",
+          "region": "国内",
+          "items": [
+            {
+              "text": "探馆传感器大会｜河南造机器人长 “嗅觉”，可识别上百种气味",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HTktkSGVqSkJPZFNyNXAyeFBEdjhlSnlyWVVwM1hqWFV1THZ0amJtWDk1Mk9qZ2Z3NlZfYlRLbEg4Z2VubmVEX09OM1dFbUhaYlNOdm5FMV8?oc=5"
+            }
+          ]
         }
       ],
       "segments": [],
