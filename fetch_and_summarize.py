@@ -8,17 +8,22 @@ DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY","")
 def get_bj_time():
     return datetime.datetime.utcnow() + datetime.timedelta(hours=8)
 
-# 增加了半导体相关搜索词
-CORE_COMPANIES = [
-    "霍尼韦尔 气体检测", "汉威科技 气体传感器", "特安 气体探测器", 
-    "理研 RIKEN 气体检测", "梅思安 MSA 气体检测", "德尔格 Dräger 气体检测",
-    "科尔康 Crowcon 储能", "可感可知 Kesensor", "Teledyne 气体检测",
-    "英思科 气体检测", "新宇宙 气体检测", "聚光科技 气体监测",
-    "翼捷 气体探测器", "盟莆安 气体检测", "气体探测 政策 标准", 
-    "火焰探测 新品 认证", "气体传感器 MEMS",
-    "Citytech 气体传感器", "Alphasense 气体传感器", 
-    "Membrane 气体传感器", "盛密科技 气体传感器",
-    "半导体 特气 监测", "半导体 气体检测"
+# 国内中文搜索
+CN_QUERIES = [
+    "气体探测器 招标", "气体检测 中标", "火焰探测器 招标", "储能 气体探测 招标", "半导体 特气 监测",
+    "汉威科技 气体传感器", "特安 气体探测器", "聚光科技 气体监测", "翼捷 气体探测器", "盟莆安 气体检测",
+    "气体探测 政策 标准", "气体传感器 MEMS", "Citytech 气体传感器", "Alphasense 气体传感器", "盛密科技 气体传感器"
+]
+
+# 🌟【新增】国外顶流媒体与官方新闻源的直连 RSS
+GLOBAL_RSS_FEEDS = [
+    # 行业顶级媒体
+    "https://www.gasworld.com/rss/", 
+    "https://www.ishn.com/rss/topic/1234-gas-detection", 
+    # 大厂官方新闻源
+    "https://www.honeywell.com/us/en/news/rss",
+    "https://us.msasafety.com/rss/news",
+    "https://www.draeger.com/en-us/News/rss"
 ]
 
 TARGET_ACCOUNTS = [
@@ -45,6 +50,26 @@ def google_news_search(q):
                      "snippet": re.sub('<[^<]+>', '', item.find('description').text if item.find('description') is not None else "")[:200]} 
                     for item in root.findall('.//item')[:5]]
     except Exception: return []
+
+# 🌟【新增】直连外媒 RSS 抓取函数
+def fetch_global_rss(url):
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            root = ET.fromstring(r.read())
+            items = []
+            for item in root.findall('.//item')[:5]:
+                title = item.find('title').text if item.find('title') is not None else ""
+                link = item.find('link').text if item.find('link') is not None else ""
+                desc = item.find('description').text if item.find('description') is not None else ""
+                if desc: desc = re.sub('<[^<]+>', '', desc)[:200]
+                # 过滤掉没有链接的废数据
+                if link: 
+                    items.append({"title": title, "link": link, "snippet": desc})
+            return items
+    except Exception as e:
+        print(f"外媒 RSS 抓取失败: {url}, 错误: {e}")
+        return []
 
 def tianapi_search(q):
     url = "https://apis.tianapi.com/generalnews/index?" + urllib.parse.urlencode({"key": TIANAPI_KEY, "word": q, "num": 5})
@@ -141,10 +166,10 @@ def ask_deepseek_daily(raw_data):
     today_str = get_bj_time().date().isoformat()
     if not raw_data: raw_data = [{"title": "今日暂无最新动态。", "link": "", "snippet": ""}]
     
-    # 【核心修改】在 segments 里增加半导体行业
-    prompt = f"""你是顶级行业分析师。从下方真实新闻素材中提取内容，构建“今日研报”。绝对禁止编造虚假新闻。
+    # 【核心修改】明确指令：必须把外媒的【原始URL】原封不动地填入url字段，不要用任何百度搜索替代！
+    prompt = f"""你是顶级行业分析师。从下方真实新闻素材中提取内容，构建“今日研报”。
+**如果有英文外媒新闻，请保留纯正英文原貌，不要翻译。同时，【必须使用原始提供的英文原文链接（link），绝不能自己编造或使用百度搜索链接替代】，让用户可以直接点击跳转到国外原网页。**
 严格分为四大类：“气体探测”、“火焰探测”、“垂直领域”、“气体及火焰传感器”。
-【特别指令】：在“气体及火焰传感器”大类中，必须提取 Citytech, Alphasense, Membrane, 盛密科技, 汉威科技 的动态。
 JSON结构（纯JSON，不要注释）：
 {{
 "date":"{today_str}", "daily_summary": "一句话总结",
@@ -223,11 +248,21 @@ def main():
     today = get_bj_time().date().isoformat()
     news_raw, tenders_raw = [], []
     
-    for q in CORE_COMPANIES:
+    print("1. 抓取国内新闻...")
+    for q in CN_QUERIES:
         res = google_news_search(q)
         if not res: res = tianapi_search(q)
         news_raw += res
         time.sleep(1)
+        
+    print("2. 直接抓取国外原厂与外媒英文官网 RSS...")
+    for feed_url in GLOBAL_RSS_FEEDS:
+        res = fetch_global_rss(feed_url)
+        news_raw += res
+        print(f" - {feed_url} 抓取到 {len(res)} 条外网原文")
+        time.sleep(1)
+
+    print("3. 抓取公众号与招投标...")
     for q in WECHAT_QUERIES:
         news_raw += sogou_wechat_search(q)
         time.sleep(3)
@@ -237,6 +272,7 @@ def main():
     
     os.makedirs("briefs", exist_ok=True)
 
+    print("4. 生成今日研报...")
     daily_brief = ask_deepseek_daily(news_raw)
     daily_brief = force_urls(daily_brief) 
     daily_brief["date"] = today
