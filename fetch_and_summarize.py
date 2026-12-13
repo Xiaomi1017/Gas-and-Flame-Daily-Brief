@@ -5,22 +5,36 @@ import xml.etree.ElementTree as ET
 TIANAPI_KEY = os.environ.get("TIANAPI_KEY","")
 DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY","")
 
-# 【重点强化】新增了储能出口、可感可知、科尔康的专属搜索词
-TENDER_QUERIES = [
-    "气体探测器 招标", "气体检测 中标", "可燃气体报警器 采购", 
-    "火焰探测器 招标", "储能 气体探测 招标", "储能 出口 气体检测",
-    "汉威 气体检测 中标", "特安 气体探测器 中标", "翼捷 气体探测器 中标"
+# 1. 微信公众号定向搜索池 (核心重点)
+WECHAT_QUERIES = [
+    "霍尼韦尔 气体检测 site:mp.weixin.qq.com",
+    "科尔康 Crowcon 气体检测 site:mp.weixin.qq.com",
+    "可感可知 Kesensor 储能 site:mp.weixin.qq.com",
+    "汉威科技 气体传感器 site:mp.weixin.qq.com",
+    "特安 气体探测器 site:mp.weixin.qq.com",
+    "翼捷 气体探测器 site:mp.weixin.qq.com",
+    "储能 气体探测 出口 site:mp.weixin.qq.com",
+    "半导体 特气 监测 site:mp.weixin.qq.com"
 ]
 
+# 2. 日常通用新闻搜索池
 NEWS_QUERIES = [
     "气体探测器 市场", "可燃气体探测器 政策", "气体传感器 新品",
     "霍尼韦尔 气体检测", "梅思安 气体检测", "德尔格 气体检测", 
     "Teledyne 气体检测", "英思科 气体检测", "新宇宙 气体检测", 
-    "理研 气体检测", "科尔康 Crowcon 储能", "可感可知 Kesensor 储能", 
+    "理研 气体检测", "科尔康 Crowcon 储能", "可感可知 Kesensor", 
     "特安 气体探测器", "汉威 气体传感器", "聚光科技 气体监测", 
     "储能 消防 气体探测 出口", "半导体 特气 监测", "数据中心 消防"
 ]
 
+# 3. 招投标定向搜索池
+TENDER_QUERIES = [
+    "气体探测器 招标", "气体检测 中标", "可燃气体报警器 采购", 
+    "火焰探测器 招标", "储能 气体探测 招标", 
+    "汉威 气体检测 中标", "特安 气体探测器 中标"
+]
+
+# 抓取 Google News
 def google_news_search(q):
     url = f"https://news.google.com/rss/search?q={urllib.parse.quote(q + ' when:7d')}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
@@ -38,6 +52,7 @@ def google_news_search(q):
     except Exception:
         return []
 
+# 抓取天行数据兜底
 def tianapi_search(q):
     url = "https://apis.tianapi.com/generalnews/index?" + urllib.parse.urlencode({
         "key": TIANAPI_KEY, "word": q, "num": 5
@@ -50,27 +65,48 @@ def tianapi_search(q):
     except Exception:
         return []
 
-def tender_baidu_search(q):
-    search_kw = f"{q} site:ccgp.gov.cn OR site:chinabidding.com OR site:chinabiding.cn"
-    url = f"https://www.baidu.com/s?wd={urllib.parse.quote(search_kw)}&rn=10"
+# 【新增】百度定向抓取微信公众号文章
+def wechat_baidu_search(q):
+    url = f"https://www.baidu.com/s?wd={urllib.parse.quote(q)}&rn=10"
     req = urllib.request.Request(url, headers={
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
         'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8',
         'Accept-Language': 'zh-CN,zh;q=0.9'
     })
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
             html = r.read().decode('utf-8', errors='ignore')
-            pattern = re.compile(r'<h3[^>]*>.*?<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>.*?</h3>.*?<span[^>]*class="content-right_[^"]*"[^>]*>(.*?)</span>', re.S)
+            # 提取标题和链接
+            pattern = re.compile(r'<h3[^>]*>.*?<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>.*?</h3>', re.S)
             matches = pattern.findall(html)
             items = []
-            for link, title, snippet in matches[:8]:
+            for link, title in matches[:5]:
                 clean_title = re.sub(r'<[^>]+>', '', title).strip()
-                clean_snippet = re.sub(r'<[^>]+>', '', snippet).strip()
-                if any(kw in clean_title for kw in ['招标', '中标', '采购', '成交', '候选人', '结果公告']):
-                    items.append({"title": clean_title, "link": link, "snippet": clean_snippet})
+                if clean_title:
+                    items.append({"title": clean_title, "link": link, "snippet": ""})
             return items
     except Exception as e:
+        return []
+
+# 百度定向抓取招投标
+def tender_baidu_search(q):
+    search_kw = f"{q} site:ccgp.gov.cn OR site:chinabidding.com OR site:chinabiding.cn"
+    url = f"https://www.baidu.com/s?wd={urllib.parse.quote(search_kw)}&rn=10"
+    req = urllib.request.Request(url, headers={
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            html = r.read().decode('utf-8', errors='ignore')
+            pattern = re.compile(r'<h3[^>]*>.*?<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>.*?</h3>', re.S)
+            matches = pattern.findall(html)
+            items = []
+            for link, title in matches[:8]:
+                clean_title = re.sub(r'<[^>]+>', '', title).strip()
+                if any(kw in clean_title for kw in ['招标', '中标', '采购', '成交', '候选人', '结果公告']):
+                    items.append({"title": clean_title, "link": link, "snippet": ""})
+            return items
+    except Exception:
         return []
 
 def ask_deepseek(raw_data, is_weekly):
@@ -107,6 +143,7 @@ def force_urls(brief):
 
 def extract_tenders(tender_raw_data, news_raw_data):
     if not tender_raw_data:
+        print("未抓到真实标讯，AI 将基于今日新闻推演潜在商机...")
         tender_raw_data = news_raw_data
         infer_mode = True
     else:
@@ -130,26 +167,43 @@ def extract_tenders(tender_raw_data, news_raw_data):
         txt = re.sub(r"^```(json)?","",txt.strip())
         txt = re.sub(r"```$","",txt.strip())
         return json.loads(txt)
-    except Exception:
+    except Exception as e:
+        print("AI推演/提取失败:", e)
         return []
 
 def main():
     today = datetime.date.today().isoformat()
     news_raw = []
+    
+    # 1. 抓常规新闻 (Google 优先)
+    print("开始抓取常规新闻...")
     for q in NEWS_QUERIES:
         res = google_news_search(q)
         if not res: res = tianapi_search(q)
         news_raw += res
         time.sleep(1)
         
+    # 2. 【新增】抓取微信公众号文章 (定向百度搜索)
+    print("开始通过百度定向抓取微信公众号首发资讯...")
+    for q in WECHAT_QUERIES:
+        res = wechat_baidu_search(q)
+        news_raw += res
+        print(f" - 公众号词 '{q}' 抓取到 {len(res)} 条线索")
+        time.sleep(2)
+        
+    # 3. 抓取真实招投标
     tenders_raw = []
+    print("开始通过百度直搜招投标线索...")
     for q in TENDER_QUERIES:
         res = tender_baidu_search(q)
         tenders_raw += res
+        print(f" - 招投标词 '{q}' 抓取到 {len(res)} 条真实线索")
         time.sleep(2)
     
     os.makedirs("briefs", exist_ok=True)
 
+    # 4. 生成日报与周报
+    print("正在让 AI 整合生成日报与周报...")
     daily_brief = ask_deepseek(news_raw, is_weekly=False)
     daily_brief = force_urls(daily_brief)
     daily_brief["date"] = today
@@ -161,6 +215,7 @@ def main():
     with open("briefs/weekly.json","w",encoding="utf-8") as f:
         json.dump(weekly_brief, f, ensure_ascii=False, indent=2)
         
+    # 5. 提取并合并招投标
     new_tenders = extract_tenders(tenders_raw, news_raw)
     
     existing_tenders = []
