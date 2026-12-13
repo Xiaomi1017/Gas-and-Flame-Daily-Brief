@@ -85,38 +85,36 @@ def tender_baidu_search(q):
             return items
     except Exception: return []
 
-# ================= 核心升级：生成4大板块的高级数据结构 =================
+# ================= 核心：强制真实抓取的 AI 指令 =================
 def generate_brief(raw_data):
     if not raw_data:
-        raw_data = [{"title": "今日暂无最新动态，请基于行业常识生成深度研报。", "link": "", "snippet": ""}]
+        raw_data = [{"title": "今日全网暂无相关新闻动态。", "link": "", "snippet": ""}]
 
-    prompt = """你是顶级的行业咨询分析师。请根据提供的近期新闻素材，输出极其专业、包含丰富细节的 JSON 数据。
-必须严格分为四大类：“气体探测”、“火焰探测”、“垂直领域”、“气体及火焰传感器”。
+    # 注意：这里的 Prompt 已经删除了所有像 GB 15322 这样的具体示例，强迫 AI 自己去新闻里找
+    prompt = """你是顶级的行业咨询分析师。你的任务是从我提供的今天抓取的真实新闻素材中，提取信息并构建一份研报。
+**严禁使用你自己的记忆凭空捏造数据！所有的表格、数据卡片、产品动态，必须 100% 来源于下方提供的新闻素材。如果素材中没有提到具体数据，请写“暂无最新数据”，绝对不许编造！**
+
+请严格分为四大类：“气体探测”、“火焰探测”、“垂直领域”、“气体及火焰传感器”。
 其中“垂直领域”仅输出 segments；其余三大类必须包含：market_overview（市场概况）、policies（政策标准表格）、market_data（市场数据卡片）、products（产品更新动态）。
 
 JSON结构要求如下：
 {
 "date":"YYYY-MM-DD",
-"daily_summary": "一句话总结今日核心洞察",
+"daily_summary": "用一句话总结今日新闻素材里最核心的洞察",
 "categories": [
   {
     "name": "气体探测",
-    "market_overview": "一段200字左右的市场概况（包含规模、增速、下游拓展等）",
+    "market_overview": "从素材中提取一段关于气体探测市场的现状描述，如果没有就写暂无",
     "policies": [
-      {"standard": "GB 15322.1-2026", "status": "2027.8.1实施", "content": "工业商用点型，新增盐雾/腐蚀"}
+      {"standard": "从素材里找出的标准号，没有就写暂无", "status": "实施时间或状态", "content": "核心内容"}
     ],
     "market_data": [
-      {"value": "152.8亿", "label": "2026中国市场规模", "trend": "up"},
-      {"value": "+12.3%", "label": "同比增长", "trend": "up"}
+      {"value": "从素材里找出的数字", "label": "代表什么指标", "trend": "up"}
     ],
     "products": [
       {
-        "brand": "汉威科技", "region": "国内", 
-        "items": ["国内首款自校准型激光家用可燃气体探测器", "五合一E410/E410P适配IMO新规"]
-      },
-      {
-        "brand": "MSA 梅思安", "region": "国外", 
-        "items": ["Ultima X5000, TruCal技术", "天鹰4XR四合一"]
+        "brand": "从素材里找出的公司名", "region": "国内或国外", 
+        "items": ["从素材里找出的该公司的具体产品动态"]
       }
     ]
   },
@@ -132,30 +130,30 @@ JSON结构要求如下：
     "segments": [
       {
         "title": "储能行业", "icon": "🔋", "color": "green",
-        "points": ["GB/T 46261—2025：2026.9.1强制执行", "储能舱可燃气体：早期CO/CO2/烯烃，中后期H2/CH4"]
+        "points": ["从素材里找出的储能行业动态"]
       },
       {
         "title": "数据中心", "icon": "🖥️", "color": "orange",
-        "points": ["UPS铅酸电池过充析氢，需催化燃烧式H2检测仪", "极早期烟气探测+气体灭火+火焰探测"]
+        "points": ["从素材里找出的数据中心动态"]
+      },
+      {
+        "title": "船舶行业", "icon": "🚢", "color": "blue",
+        "points": ["从素材里找出的船舶行业动态"]
       }
     ]
   },
   {
     "name": "气体及火焰传感器",
-    "market_overview": "传感器市场概况...",
+    "market_overview": "...",
     "policies": [],
     "market_data": [],
     "products": []
   }
 ]
 }
-规则：
-1. 必须包含这四大类。如果某类新闻少，请根据你的行业知识库补全有洞察力的内容。
-2. policies 的 status 必须简洁（如：已发布、2026.9.1实施）。market_data 提供3-4个核心数据。
-3. 产品动态中，必须准确区分国内厂商（region填"国内"）和国外厂商（region填"国外"）。
-4. 尽量保留原文链接，如果不确定链接，留空即可。"""
+请按此结构输出严格JSON，不要输出其他多余的文字。"""
 
-    body = json.dumps({"model": "deepseek-chat", "messages": [{"role":"system","content":prompt}, {"role":"user","content":json.dumps(raw_data, ensure_ascii=False)[:15000]}], "temperature": 0.3}).encode()
+    body = json.dumps({"model": "deepseek-chat", "messages": [{"role":"system","content":prompt}, {"role":"user","content":json.dumps(raw_data, ensure_ascii=False)[:20000]}], "temperature": 0.2}).encode()
     req = urllib.request.Request("https://api.deepseek.com/v1/chat/completions", data=body, headers={"Authorization":"Bearer "+DEEPSEEK_KEY, "Content-Type":"application/json"})
     with urllib.request.urlopen(req, timeout=120) as r:
         txt = json.loads(r.read())["choices"][0]["message"]["content"]
@@ -180,19 +178,19 @@ def main():
     today = datetime.date.today().isoformat()
     news_raw = []
     
-    print("1. 抓取新闻与公众号...")
+    print("1. 正在从全网（Google、百度、微信）抓取真实新闻...")
     for q in CORE_COMPANIES:
         res = google_news_search(q)
         if not res: res = tianapi_search(q)
         news_raw += res
         time.sleep(1)
         
-    for q in WECHAT_QUERIES[:10]: # 控制数量防封号，可以自行增加
+    for q in WECHAT_QUERIES[:15]: # 公众号抓取
         res = sogou_wechat_search(q)
         news_raw += res
         time.sleep(3)
         
-    print("2. 抓取招投标...")
+    print(f"2. 共抓到 {len(news_raw)} 条真实新闻，正在抓取招投标...")
     tenders_raw = []
     for q in TENDER_QUERIES:
         res = tender_baidu_search(q)
@@ -201,13 +199,12 @@ def main():
     
     os.makedirs("briefs", exist_ok=True)
 
-    print("3. AI 正在生成高级研报结构...")
+    print("3. AI 正在严格根据抓取到的真实内容生成研报...")
     brief = generate_brief(news_raw)
     brief["date"] = today
     with open(f"briefs/{today}.json","w",encoding="utf-8") as f:
         json.dump(brief, f, ensure_ascii=False, indent=2)
 
-    # 周报暂略，用当天的顶替，防止崩溃
     with open("briefs/weekly.json","w",encoding="utf-8") as f:
         json.dump(brief, f, ensure_ascii=False, indent=2)
 
