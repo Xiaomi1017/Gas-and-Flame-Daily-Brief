@@ -11,8 +11,8 @@
   .header h1 { margin: 0; font-size: 22px; font-weight: 800; }
   .header p { margin: 8px 0 0; font-size: 12px; background: rgba(255,255,255,0.2); display: inline-block; padding: 4px 12px; border-radius: 20px; }
   
-  .tabs-wrap { background: #fff; margin: 0 12px; border-radius: 12px; margin-top: -15px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); overflow: hidden; position: relative; z-index: 10; }
-  .tabs { display: flex; padding: 10px 8px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .tabs-wrap { background: #fff; margin: 0 12px; border-radius: 12px; margin-top: -15px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); position: relative; z-index: 10; }
+  .tabs { display: flex; padding: 10px 8px; overflow-x: auto; touch-action: pan-x; scrollbar-width: none; }
   .tabs::-webkit-scrollbar { display: none; }
   .tab { font-size: 14px; font-weight: 600; color: var(--muted); padding: 8px 12px; border-radius: 8px; cursor: pointer; white-space: nowrap; border-bottom: 3px solid transparent; user-select: none; -webkit-tap-highlight-color: transparent; }
   .tab.active { color: var(--primary); border-bottom-color: var(--primary); }
@@ -42,6 +42,10 @@
   .tag { font-size: 11px; padding: 2px 6px; border-radius: 4px; margin-left: 8px; font-weight: normal; }
   .tag.cn { background: #fee2e2; color: #b91c1c; } .tag.global { background: #e0f2fe; color: #0369a1; }
   .brand-items { margin: 0; padding-left: 18px; font-size: 13px; color: #475569; line-height: 1.6; }
+  
+  .brand-items a { color: #475569; text-decoration: none; transition: color 0.2s; }
+  .brand-items a:hover { color: var(--primary); text-decoration: underline; }
+  .ext-icon { font-size: 11px; color: #94a3b8; margin-left: 2px; }
 
   .v-segment { border-radius: 12px; overflow: hidden; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
   .v-header { padding: 12px 16px; font-weight: 700; color: #fff; font-size: 15px; display: flex; align-items: center; gap: 8px; }
@@ -103,12 +107,18 @@ async function init() {
 
   try {
     const rDaily = await fetch(`./briefs/${today}.json?t=` + new Date().getTime());
-    if(rDaily.ok) globalDaily = await rDaily.json();
+    if(rDaily.ok) {
+        let d = await rDaily.json();
+        if(d && d.categories) globalDaily = d;
+    }
   } catch(e) { }
 
   try {
     const rWeekly = await fetch(`./briefs/weekly.json?t=` + new Date().getTime());
-    if(rWeekly.ok) globalWeekly = await rWeekly.json();
+    if(rWeekly.ok) {
+        let d = await rWeekly.json();
+        if(d && d.categories) globalWeekly = d;
+    }
   } catch(e) { }
 
   try {
@@ -178,6 +188,7 @@ function renderTenders() {
   }
   let html = '<div class="section-title"><span class="icon orange">📋</span> 招投标商机（近3个月）</div>';
   globalTenders.forEach(t => {
+    if (!t || typeof t !== 'object') return;
     html += `<div class="tender-item">
       <div class="tender-date">📅 发布日期：${t.date || '未知'}</div>
       <div class="tender-title">${t.title || '无标题'}</div>
@@ -193,16 +204,22 @@ function renderFullWeekly() {
   let html = '';
   if(globalWeekly.categories && Array.isArray(globalWeekly.categories)) {
     globalWeekly.categories.forEach(cat => {
-      html += `<div class="section-title" style="color:#1e3a8a; font-size:18px; border-bottom:2px solid #e2e8f0; padding-bottom:8px; margin-top:30px;">${cat.name}</div>`;
+      if (!cat || typeof cat !== 'object') return;
+      html += `<div class="section-title" style="color:#1e3a8a; font-size:18px; border-bottom:2px solid #e2e8f0; padding-bottom:8px; margin-top:30px;">${cat.name || '未命名板块'}</div>`;
       if (cat.sections && Array.isArray(cat.sections)) {
         cat.sections.forEach(sec => {
+          if (!sec || typeof sec !== 'object') return;
           if (sec.items && Array.isArray(sec.items) && sec.items.length > 0) {
             html += `<div class="card" style="padding-bottom:0;">`;
-            html += `<h4 style="margin:0 0 12px 0; color:#3b82f6; font-size:15px;">▎${sec.title}</h4>`;
+            html += `<h4 style="margin:0 0 12px 0; color:#3b82f6; font-size:15px;">▎${sec.title || '未命名'}</h4>`;
             sec.items.forEach(it => {
+              if (!it || typeof it !== 'object') return;
+              let safeHeadline = String(it.headline || '无标题');
+              let safeDetail = String(it.detail || '');
+              let finalUrl = it.url || `https://www.baidu.com/s?wd=${encodeURIComponent(safeHeadline)}`;
               html += `<div style="margin-bottom:12px; border-bottom:1px dashed #f1f5f9; padding-bottom:10px;">
-                <b style="font-size:14px; color:#1e293b;">${it.headline || ''}</b><br>
-                <span style="color:#475569; font-size:13px; line-height:1.6; display:inline-block; margin-top:4px;">${it.detail || ''}</span>
+                <a href="${finalUrl}" target="_blank" style="font-size:14px; color:#1e293b; font-weight:bold; text-decoration:none;">${safeHeadline} ↗</a><br>
+                <span style="color:#475569; font-size:13px; line-height:1.6; display:inline-block; margin-top:4px;">${safeDetail}</span>
               </div>`;
             });
             html += `</div>`;
@@ -221,16 +238,18 @@ function renderCategoryData(dataObj, catIndex) {
     return;
   }
   const cat = dataObj.categories[catIndex];
+  if (typeof cat !== 'object' || cat === null) return;
   let html = '';
 
   if(cat.name === "垂直领域" && cat.segments && Array.isArray(cat.segments)) {
     cat.segments.forEach(seg => {
+      if (!seg || typeof seg !== 'object') return;
       let colorHex = seg.color === 'green' ? '#10b981' : (seg.color === 'orange' ? '#f59e0b' : '#3b82f6');
       html += `<div class="v-segment">
-        <div class="v-header" style="background:${colorHex}">${seg.icon || '📌'} ${seg.title}</div>
+        <div class="v-header" style="background:${colorHex}">${seg.icon || '📌'} ${seg.title || '未命名'}</div>
         <div class="v-body"><ul>`;
       if(seg.points && Array.isArray(seg.points)) {
-        seg.points.forEach(pt => { html += `<li>${pt}</li>`; });
+        seg.points.forEach(pt => { html += `<li>${String(pt)}</li>`; });
       }
       html += `</ul></div></div>`;
     });
@@ -239,25 +258,40 @@ function renderCategoryData(dataObj, catIndex) {
   }
 
   if(cat.market_overview) {
-    html += `<div class="section-title"><span class="icon green">📊</span> 市场概况</div><div class="card">${cat.market_overview}</div>`;
+    html += `<div class="section-title"><span class="icon green">📊</span> 市场概况</div><div class="card">${String(cat.market_overview)}</div>`;
   }
+  
   if(cat.policies && Array.isArray(cat.policies) && cat.policies.length > 0) {
     html += `<div class="section-title"><span class="icon orange">📜</span> 政策标准</div><div class="card table-wrap"><table><tr><th>标准</th><th>状态</th><th>内容</th></tr>`;
-    cat.policies.forEach(p => { html += `<tr><td><b>${p.standard || ''}</b></td><td>${p.status || ''}</td><td>${p.content || ''}</td></tr>`; });
+    cat.policies.forEach(p => { 
+        if (!p || typeof p !== 'object') return;
+        html += `<tr><td><b>${p.standard || ''}</b></td><td>${p.status || ''}</td><td>${p.content || ''}</td></tr>`; 
+    });
     html += `</table></div>`;
   }
+  
   if(cat.market_data && Array.isArray(cat.market_data) && cat.market_data.length > 0) {
     html += `<div class="section-title"><span class="icon blue">📈</span> 市场数据</div><div class="card"><div class="data-grid">`;
-    cat.market_data.forEach(d => { html += `<div class="data-box"><div class="val">${d.value || ''}</div><div class="lbl">${d.label || ''}</div></div>`; });
+    cat.market_data.forEach(d => { 
+        if (!d || typeof d !== 'object') return;
+        html += `<div class="data-box"><div class="val">${d.value || ''}</div><div class="lbl">${d.label || ''}</div></div>`; 
+    });
     html += `</div></div>`;
   }
+  
   if(cat.products && Array.isArray(cat.products) && cat.products.length > 0) {
     html += `<div class="section-title"><span class="icon purple">📦</span> 产品更新动态</div>`;
     cat.products.forEach(prod => {
+      if (!prod || typeof prod !== 'object') return;
       const tagClass = prod.region === '国内' ? 'cn' : 'global';
       html += `<div class="brand-group"><div class="brand-header">${prod.brand || '未知品牌'} <span class="tag ${tagClass}">${prod.region || ''}</span></div><ul class="brand-items">`;
       if(prod.items && Array.isArray(prod.items)) {
-          prod.items.forEach(item => { html += `<li>${item}</li>`; });
+          prod.items.forEach(item => { 
+              if (item === null || item === undefined) return;
+              let safeItem = String(item); 
+              let kw = encodeURIComponent(safeItem);
+              html += `<li><a href="https://www.baidu.com/s?wd=${kw}" target="_blank">${safeItem} <span class="ext-icon">↗</span></a></li>`; 
+          });
       }
       html += `</ul></div>`;
     });
