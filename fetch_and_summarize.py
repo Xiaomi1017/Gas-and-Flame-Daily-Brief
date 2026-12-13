@@ -87,7 +87,6 @@ def tender_baidu_search(q):
             return items
     except Exception: return []
 
-# 【修复隐患】给日报也强制补链接
 def force_urls(brief):
     if "categories" in brief:
         for cat in brief["categories"]:
@@ -214,7 +213,7 @@ def main():
 
     print("3. 生成今日实时研报...")
     daily_brief = ask_deepseek_daily(news_raw)
-    daily_brief = force_urls(daily_brief) # <--- 修复隐患，日报也强补链接了
+    daily_brief = force_urls(daily_brief) 
     daily_brief["date"] = today
     with open(f"briefs/{today}.json","w",encoding="utf-8") as f:
         json.dump(daily_brief, f, ensure_ascii=False, indent=2)
