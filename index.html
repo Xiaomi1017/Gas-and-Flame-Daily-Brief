@@ -7,20 +7,32 @@
 <style>
   :root { --primary: #2563eb; --bg: #f4f6f8; --text: #1e293b; --muted: #64748b; }
   body { font-family: -apple-system, "PingFang SC", sans-serif; background: var(--bg); margin: 0; padding: 0; color: var(--text); }
-  .header { background: linear-gradient(135deg, #1e3a8a, #3b82f6); color: #fff; padding: 20px 16px; text-align: center; border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; }
+  
+  .header { background: linear-gradient(135deg, #1e3a8a, #3b82f6); color: #fff; padding: 20px 16px 30px; text-align: center; border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; }
   .header h1 { margin: 0; font-size: 22px; font-weight: 800; }
   .header p { margin: 8px 0 0; font-size: 12px; background: rgba(255,255,255,0.2); display: inline-block; padding: 4px 12px; border-radius: 20px; }
   
-  .tabs-wrap { background: #fff; margin: 0 12px; border-radius: 12px; margin-top: -15px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); position: relative; z-index: 10; }
+  /* 【核心修复1】让标签栏吸顶，无论怎么滑都在最上面 */
+  .tabs-wrap { 
+    background: #fff; 
+    margin: -15px 12px 16px; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08); 
+    position: sticky; 
+    top: 10px; /* 距离屏幕顶部留一点点缝隙更好看 */
+    z-index: 100; 
+  }
+  
   .tabs { display: flex; padding: 10px 8px; overflow-x: auto; touch-action: pan-x; scrollbar-width: none; }
   .tabs::-webkit-scrollbar { display: none; }
   .tab { font-size: 14px; font-weight: 600; color: var(--muted); padding: 8px 12px; border-radius: 8px; cursor: pointer; white-space: nowrap; border-bottom: 3px solid transparent; user-select: none; -webkit-tap-highlight-color: transparent; }
-  .tab.active { color: var(--primary); border-bottom-color: var(--primary); }
+  .tab.active { color: var(--primary); border-bottom-color: var(--primary); background: #f0f9ff; }
 
-  #content { padding: 16px; max-width: 800px; margin: 0 auto; position: relative; z-index: 1; }
+  #content { padding: 0 16px 16px; max-width: 800px; margin: 0 auto; position: relative; z-index: 1; }
+  
   .summary-card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 16px; border-left: 4px solid var(--primary); box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
   .summary-card h3 { margin: 0 0 8px; font-size: 15px; color: var(--primary); }
-  .summary-card p { margin: 0; font-size: 14px; line-height: 1.6; }
+  .summary-card p { margin: 0; font-size: 14px; line-height: 1.6; color: #334155; }
 
   .section-title { display: flex; align-items: center; font-size: 16px; font-weight: 800; margin: 24px 0 12px; }
   .section-title .icon { width: 24px; height: 24px; border-radius: 6px; display: inline-flex; justify-content: center; align-items: center; margin-right: 8px; font-size: 14px; color: #fff; }
@@ -67,7 +79,7 @@
 
 <div class="tabs-wrap">
   <div class="tabs" id="tabsContainer">
-    <div class="tab active" onclick="switchTab(0)">气体探测</div>
+    <div class="tab" onclick="switchTab(0)">气体探测</div>
     <div class="tab" onclick="switchTab(1)">火焰探测</div>
     <div class="tab" onclick="switchTab(2)">垂直领域</div>
     <div class="tab" onclick="switchTab(3)">气体及火焰传感器</div>
@@ -142,6 +154,9 @@ async function init() {
 function switchTab(index) {
   try { localStorage.setItem('currentTabIndex', index); } catch(e) {}
   
+  // 【核心修复2】切换标签时，强制让页面瞬间回到最顶部，解决“标题在屏幕外”的问题
+  window.scrollTo({ top: 0, behavior: 'instant' });
+
   const tabs = document.querySelectorAll('.tab');
   tabs.forEach((t, i) => {
     if(i === index) t.classList.add('active');
