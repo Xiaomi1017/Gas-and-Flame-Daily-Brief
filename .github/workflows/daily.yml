@@ -1,7 +1,7 @@
 name: daily-brief
 on:
   schedule:
-    - cron: '0 1 * * *'
+    - cron: '30 23 * * *'   # 每天 UTC 23:30 (北京时间早上 7:30) 自动运行
   workflow_dispatch: {}
 
 permissions:
@@ -17,7 +17,7 @@ jobs:
           python-version: '3.11'
       - run: python fetch_and_summarize.py
         env:
-          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+          TIANAPI_KEY: ${{ secrets.TIANAPI_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
       - run: |
           git config user.name "brief-bot"
