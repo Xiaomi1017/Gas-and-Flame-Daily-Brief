@@ -116,14 +116,12 @@ function switchTab(index) {
 
   const summaryCard = document.getElementById('summaryCard');
   
-  // 【招投标页】
   if(index === 4) {
     summaryCard.style.display = 'none';
     renderTenders();
     return;
   }
   
-  // 【战略复盘周报页】（全新修复）
   if(index === 5) {
     summaryCard.style.display = 'block';
     document.getElementById('summaryTitle').innerText = "📈 本周核心战略洞察";
@@ -138,7 +136,6 @@ function switchTab(index) {
     return;
   }
 
-  // 【日报的4个板块】
   summaryCard.style.display = 'block';
   document.getElementById('summaryTitle').innerText = "📰 今日要闻";
   if(globalDaily && globalDaily.daily_summary) {
@@ -165,7 +162,6 @@ function renderTenders() {
   content.innerHTML = html;
 }
 
-// 【新增函数】专门平铺渲染周报的所有大块
 function renderFullWeekly() {
   const content = document.getElementById('categoryContent');
   let html = '';
@@ -194,7 +190,6 @@ function renderFullWeekly() {
   content.innerHTML = html;
 }
 
-// 渲染日报的子板块
 function renderCategoryData(dataObj, catIndex) {
   if(!dataObj || !dataObj.categories || !dataObj.categories[catIndex]) {
     document.getElementById('categoryContent').innerHTML = '<div class="card">该板块暂无数据</div>';
