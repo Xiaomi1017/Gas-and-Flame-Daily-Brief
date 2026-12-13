@@ -5,11 +5,8 @@ import xml.etree.ElementTree as ET
 TIANAPI_KEY = os.environ.get("TIANAPI_KEY","")
 DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY","")
 
-# 【修复时区】强制使用东八区北京时间
 def get_bj_time():
-    utc_now = datetime.datetime.utcnow()
-    bj_now = utc_now + datetime.timedelta(hours=8)
-    return bj_now
+    return datetime.datetime.utcnow() + datetime.timedelta(hours=8)
 
 CORE_COMPANIES = [
     "霍尼韦尔 气体检测", "汉威科技 气体传感器", "特安 气体探测器", 
@@ -41,14 +38,10 @@ def google_news_search(q):
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
             root = ET.fromstring(r.read())
-            items = []
-            for item in root.findall('.//item')[:5]:
-                title = item.find('title').text if item.find('title') is not None else ""
-                link = item.find('link').text if item.find('link') is not None else ""
-                desc = item.find('description').text if item.find('description') is not None else ""
-                if desc: desc = re.sub('<[^<]+>', '', desc)[:200]
-                items.append({"title": title, "link": link, "snippet": desc})
-            return items
+            return [{"title": item.find('title').text if item.find('title') is not None else "", 
+                     "link": item.find('link').text if item.find('link') is not None else "", 
+                     "snippet": re.sub('<[^<]+>', '', item.find('description').text if item.find('description') is not None else "")[:200]} 
+                    for item in root.findall('.//item')[:5]]
     except Exception: return []
 
 def tianapi_search(q):
@@ -67,9 +60,8 @@ def sogou_wechat_search(q):
         with urllib.request.urlopen(req, timeout=20) as r:
             html = r.read().decode('utf-8', errors='ignore')
             pattern = re.compile(r'<h3>\s*<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>\s*</h3>', re.S)
-            matches = pattern.findall(html)
             items = []
-            for link, title in matches[:2]: 
+            for link, title in pattern.findall(html)[:2]: 
                 clean_title = re.sub(r'<[^>]+>', '', title).strip()
                 if link.startswith('/'): link = "https://weixin.sogou.com" + link
                 items.append({"title": clean_title, "link": link, "snippet": "微信公众号文章"})
@@ -84,79 +76,100 @@ def tender_baidu_search(q):
         with urllib.request.urlopen(req, timeout=20) as r:
             html = r.read().decode('utf-8', errors='ignore')
             pattern = re.compile(r'<h3[^>]*>.*?<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>.*?</h3>', re.S)
-            matches = pattern.findall(html)
             items = []
-            for link, title in matches[:5]:
+            for link, title in pattern.findall(html)[:5]:
                 clean_title = re.sub(r'<[^>]+>', '', title).strip()
-                # 过滤掉纯广告和代理机构
                 if any(kw in clean_title for kw in ['招标', '中标', '采购', '成交']) and '代理' not in clean_title and '政策' not in clean_title:
                     items.append({"title": clean_title, "link": link, "snippet": ""})
             return items
     except Exception: return []
 
+# 【核心修复】全局补链，处理所有可能的数据结构
 def force_urls(brief):
-    if "categories" in brief:
+    if "categories" in brief and isinstance(brief["categories"], list):
         for cat in brief["categories"]:
+            # 处理 sections (周报)
             for sec in cat.get("sections", []):
                 for item in sec.get("items", []):
                     if not item.get("url"):
-                        kw = urllib.parse.quote(item.get("headline", "气体探测"))
-                        item["url"] = f"https://www.baidu.com/s?wd={kw}"
+                        item["url"] = f"https://www.baidu.com/s?wd={urllib.parse.quote(str(item.get('headline', '气体探测')))}"
+            # 处理 products (日报)
+            for prod in cat.get("products", []):
+                for i, item_text in enumerate(prod.get("items", [])):
+                    if isinstance(item_text, str):
+                        # 前端会自动把产品文字变链接，这里为了保证数据完整性
+                        pass
+    return brief
+
+def safe_json_loads(txt, fallback_data):
+    try:
+        txt = re.sub(r"^```(json)?","",txt.strip())
+        txt = re.sub(r"```$","",txt.strip())
+        return json.loads(txt)
+    except Exception as e:
+        return fallback_data
+
+# 清洗数据
+def sanitize_brief(brief):
+    if not isinstance(brief, dict): return {"categories": []}
+    if "categories" not in brief or not isinstance(brief["categories"], list):
+        brief["categories"] = []
+    clean_cats = []
+    for cat in brief["categories"]:
+        if not isinstance(cat, dict): continue
+        clean_cat = {
+            "name": str(cat.get("name", "未命名板块")),
+            "market_overview": str(cat.get("market_overview", "")),
+            "policies": [], "market_data": [], "products": [], "segments": [], "sections": []
+        }
+        for p in cat.get("policies", []):
+            if isinstance(p, dict): clean_cat["policies"].append({"standard": str(p.get("standard","")), "status": str(p.get("status","")), "content": str(p.get("content",""))})
+        for d in cat.get("market_data", []):
+            if isinstance(d, dict): clean_cat["market_data"].append({"value": str(d.get("value","")), "label": str(d.get("label",""))})
+        for pr in cat.get("products", []):
+            if isinstance(pr, dict): clean_cat["products"].append({"brand": str(pr.get("brand","")), "region": str(pr.get("region","")), "items": [str(i) for i in pr.get("items", [])]})
+        for sg in cat.get("segments", []):
+            if isinstance(sg, dict): clean_cat["segments"].append({"title": str(sg.get("title","")), "icon": str(sg.get("icon","📌")), "color": str(sg.get("color","blue")), "points": [str(pt) for pt in sg.get("points", [])]})
+        for sc in cat.get("sections", []):
+            if isinstance(sc, dict):
+                clean_sec = {"title": str(sc.get("title","")), "items": []}
+                for it in sc.get("items", []):
+                    if isinstance(it, dict): clean_sec["items"].append({"headline": str(it.get("headline","")), "detail": str(it.get("detail","")), "url": str(it.get("url",""))})
+                clean_cat["sections"].append(clean_sec)
+        if not clean_cat["market_overview"] and clean_cat["name"] not in ["垂直领域"]: 
+            clean_cat["market_overview"] = "暂无详细概述。"
+        clean_cats.append(clean_cat)
+    brief["categories"] = clean_cats
     return brief
 
 def ask_deepseek_daily(raw_data):
     today_str = get_bj_time().date().isoformat()
-    if not raw_data:
-        raw_data = [{"title": "今日暂无最新动态。", "link": "", "snippet": ""}]
-    
-    prompt = f"""你是顶级行业分析师。从下方真实新闻素材中提取内容，构建“今日研报”。
-**绝对禁止编造数据！如果没有查到具体的数字、标准号，宁可留空，也绝不允许捏造！**
+    if not raw_data: raw_data = [{"title": "今日暂无最新动态。", "link": "", "snippet": ""}]
+    prompt = f"""你是顶级行业分析师。从下方真实新闻素材中提取内容，构建“今日研报”。绝对禁止编造虚假新闻。
 严格分为四大类：“气体探测”、“火焰探测”、“垂直领域”、“气体及火焰传感器”。
-JSON结构要求（不要输任何多余文字）：
+【特别指令】：在“气体及火焰传感器”大类中，必须提取 Citytech, Alphasense, Membrane, 盛密科技, 汉威科技 的动态。如果当天没有它们的新闻，请提炼它们各自的核心技术产品（如电化学传感器、红外传感器等）作为补充，以保证板块有内容。
+JSON结构（纯JSON，不要注释）：
 {{
-"date":"{today_str}",
-"daily_summary": "一句话总结今日核心洞察",
+"date":"{today_str}", "daily_summary": "一句话总结",
 "categories": [
-  {{
-    "name": "气体探测",
-    "market_overview": "一段市场趋势总结",
-    "policies": [{{"standard": "标准号", "status": "状态", "content": "核心内容"}}],
-    "market_data": [{{"value": "数字", "label": "指标", "trend": "up"}}],
-    "products": [{{"brand": "品牌", "region": "国内/国外", "items": ["产品动态"]}}]
-  }},
+  {{"name": "气体探测", "market_overview": "...", "policies": [], "market_data": [], "products": []}},
   {{"name": "火焰探测", "market_overview": "...", "policies": [], "market_data": [], "products": []}},
-  {{
-    "name": "垂直领域",
-    "segments": [
-      {{"title": "储能行业", "icon": "🔋", "color": "green", "points": ["要点1"]}},
-      {{"title": "数据中心", "icon": "🖥️", "color": "orange", "points": ["要点1"]}},
-      {{"title": "船舶行业", "icon": "🚢", "color": "blue", "points": ["要点1"]}}
-    ]
-  }},
-  {{
-    "name": "气体及火焰传感器", 
-    "market_overview": "传感器市场概况...", 
-    "policies": [], 
-    "market_data": [], 
-    "products": [
-       // 重点提取：Citytech, Alphasense, Membrane, 盛密科技, 汉威等。没有就留空。
-    ] 
-  }}
+  {{"name": "垂直领域", "segments": [{{"title": "储能行业", "icon": "🔋", "color": "green", "points": []}}, {{"title": "数据中心", "icon": "🖥️", "color": "orange", "points": []}}, {{"title": "船舶行业", "icon": "🚢", "color": "blue", "points": []}}]}},
+  {{"name": "气体及火焰传感器", "market_overview": "...", "policies": [], "market_data": [], "products": []}}
 ]
-}}
-如果没有相关内容，policies/market_data可以为空数组[]，但 products 和 market_overview 必须有内容。"""
-    
+}}"""
     body = json.dumps({"model": "deepseek-chat", "messages": [{"role":"system","content":prompt}, {"role":"user","content":json.dumps(raw_data, ensure_ascii=False)[:20000]}], "temperature": 0.2}).encode()
     req = urllib.request.Request("https://api.deepseek.com/v1/chat/completions", data=body, headers={"Authorization":"Bearer "+DEEPSEEK_KEY, "Content-Type":"application/json"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        txt = json.loads(r.read())["choices"][0]["message"]["content"]
-    txt = re.sub(r"^```(json)?","",txt.strip())
-    txt = re.sub(r"```$","",txt.strip())
-    return json.loads(txt)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            txt = json.loads(r.read())["choices"][0]["message"]["content"]
+        fallback = {"date": today_str, "daily_summary": "数据生成失败", "categories": []}
+        return sanitize_brief(safe_json_loads(txt, fallback))
+    except Exception as e:
+        return {"date": today_str, "daily_summary": "API 接口异常", "categories": []}
 
 def ask_deepseek_weekly(today, current_news_raw):
     history_text = ""
-    # 【修复历史读取 Bug】兼容最新的研报格式
     for i in range(1, 8):
         d = (get_bj_time().date() - datetime.timedelta(days=i)).isoformat()
         path = f"briefs/{d}.json"
@@ -164,42 +177,26 @@ def ask_deepseek_weekly(today, current_news_raw):
             try:
                 with open(path, "r", encoding="utf-8") as f:
                     hist_data = json.load(f)
-                    # 提取 market_overview
                     for cat in hist_data.get("categories", []):
-                        if cat.get("market_overview"):
-                            history_text += f"- {cat.get('name')}概况: {cat.get('market_overview')}\n"
-                        # 提取 products
+                        if cat.get("market_overview"): history_text += f"- {cat.get('name')}概况: {cat.get('market_overview')}\n"
                         for prod in cat.get("products", []):
-                            for item in prod.get("items", []):
-                                history_text += f"- {prod.get('brand')}: {item}\n"
-                        # 提取垂直领域 segments
+                            for item in prod.get("items", []): history_text += f"- {prod.get('brand')}: {item}\n"
                         for seg in cat.get("segments", []):
-                            for pt in seg.get("points", []):
-                                history_text += f"- {seg.get('title')}: {pt}\n"
+                            for pt in seg.get("points", []): history_text += f"- {seg.get('title')}: {pt}\n"
             except: pass
-    
     if len(history_text) < 500:
         for n in current_news_raw: history_text += f"- {n.get('title','')}: {n.get('snippet','')}\n"
 
-    prompt = f"""你是首席战略官。根据最近一周素材复盘宏观趋势：
-{history_text[:15000]}
-输出严格JSON：
-{{
-"date": "本周要闻汇总", 
-"daily_summary": "一句话总结本周核心趋势",
-"categories": [
-  {{"name": "一、宏观趋势与政策风向", "sections": [{{"title": "核心政策与标准变化", "items": [{{"headline":"","detail":"","url":"","signal":"watch"}}]}}, {{"title": "高潜领域掘金", "items": []}}]}}, 
-  {{"name": "二、大厂竞品攻防战", "sections": [{{"title": "核心大厂大动作", "items": []}}, {{"title": "传感器巨头动态", "items": []}}]}}, 
-  {{"name": "三、技术演进与下周预测", "sections": [{{"title": "下周市场机遇预测", "items": []}}]}}
-]
-}}"""
+    prompt = f"""你是首席战略官。根据最近一周素材复盘宏观趋势：\n{history_text[:15000]}\n输出严格JSON：\n{{\n"date": "本周要闻汇总", "daily_summary": "一句话总结",\n"categories": [\n  {{"name": "一、宏观趋势与政策风向", "sections": [{{"title": "核心政策与标准变化", "items": [{{"headline":"","detail":"","url":"","signal":"watch"}}]}}, {{"title": "高潜领域掘金", "items": []}}]}}, \n  {{"name": "二、大厂竞品攻防战", "sections": [{{"title": "核心大厂大动作", "items": []}}, {{"title": "传感器巨头动态", "items": []}}]}}, \n  {{"name": "三、技术演进与下周预测", "sections": [{{"title": "下周市场机遇预测", "items": []}}]}}\n]\n}}"""
     body = json.dumps({"model": "deepseek-chat", "messages": [{"role":"system","content":prompt}], "temperature": 0.4}).encode()
     req = urllib.request.Request("https://api.deepseek.com/v1/chat/completions", data=body, headers={"Authorization":"Bearer "+DEEPSEEK_KEY, "Content-Type":"application/json"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        txt = json.loads(r.read())["choices"][0]["message"]["content"]
-    txt = re.sub(r"^```(json)?","",txt.strip())
-    txt = re.sub(r"```$","",txt.strip())
-    return json.loads(txt)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            txt = json.loads(r.read())["choices"][0]["message"]["content"]
+        fallback = {"date": "本周要闻汇总", "daily_summary": "数据生成失败", "categories": []}
+        return sanitize_brief(safe_json_loads(txt, fallback))
+    except Exception as e:
+        return {"date": "本周要闻汇总", "daily_summary": "API异常", "categories": []}
 
 def extract_tenders(tender_raw_data):
     if not tender_raw_data: return []
@@ -211,55 +208,55 @@ def extract_tenders(tender_raw_data):
             txt = json.loads(r.read())["choices"][0]["message"]["content"]
         txt = re.sub(r"^```(json)?","",txt.strip())
         txt = re.sub(r"```$","",txt.strip())
-        return json.loads(txt)
+        res = json.loads(txt)
+        if not isinstance(res, list): return []
+        clean_res = []
+        for item in res:
+            if isinstance(item, dict):
+                clean_res.append({"date": str(item.get("date","")), "title": str(item.get("title","")), "detail": str(item.get("detail","")), "url": str(item.get("url",""))})
+        return clean_res
     except: return []
 
 def main():
     today = get_bj_time().date().isoformat()
-    news_raw = []
+    news_raw, tenders_raw = [], []
     
-    print("1. 抓取全网新闻与公众号...")
     for q in CORE_COMPANIES:
         res = google_news_search(q)
         if not res: res = tianapi_search(q)
         news_raw += res
         time.sleep(1)
-        
     for q in WECHAT_QUERIES:
-        res = sogou_wechat_search(q)
-        news_raw += res
+        news_raw += sogou_wechat_search(q)
         time.sleep(3)
-        
-    print("2. 百度定向抓取招投标...")
-    tenders_raw = []
     for q in TENDER_QUERIES:
-        res = tender_baidu_search(q)
-        tenders_raw += res
+        tenders_raw += tender_baidu_search(q)
         time.sleep(2)
     
     os.makedirs("briefs", exist_ok=True)
 
-    print("3. 生成今日实时研报...")
     daily_brief = ask_deepseek_daily(news_raw)
     daily_brief = force_urls(daily_brief) 
     daily_brief["date"] = today
     with open(f"briefs/{today}.json","w",encoding="utf-8") as f:
         json.dump(daily_brief, f, ensure_ascii=False, indent=2)
 
-    print("4. 生成本周战略复盘...")
     weekly_brief = ask_deepseek_weekly(today, news_raw)
     weekly_brief = force_urls(weekly_brief)
     with open("briefs/weekly.json","w",encoding="utf-8") as f:
         json.dump(weekly_brief, f, ensure_ascii=False, indent=2)
 
-    print("5. 整理招投标（防清空）...")
     new_tenders = extract_tenders(tenders_raw)
     existing_tenders = []
     if os.path.exists("briefs/tenders.json"):
         try:
             with open("briefs/tenders.json", "r", encoding="utf-8") as f: existing_tenders = json.load(f)
         except: pass
+    
     valid_tenders = existing_tenders + new_tenders
+    for t in valid_tenders:
+        if not t.get("date") or not isinstance(t.get("date"), str): t["date"] = today
+            
     valid_tenders.sort(key=lambda x: x.get("date", ""), reverse=True)
     with open("briefs/tenders.json", "w", encoding="utf-8") as f:
         json.dump(valid_tenders[:30], f, ensure_ascii=False, indent=2)
