@@ -14,18 +14,28 @@ CN_QUERIES = [
     "气体探测 政策 标准", "气体传感器 MEMS", "Citytech 气体传感器", "Alphasense 气体传感器", "盛密科技 气体传感器"
 ]
 
-# 🌟 通过 Google News 英文通道，直接搜外媒！
+# 🌟【核心强化】使用 Google 的 site: 高级语法，定向轰炸外网官网和垂直媒体！放宽到近30天！
 EN_QUERIES = [
-    "Honeywell gas detection new product",
-    "MSA safety gas detector",
-    "Dräger gas detection news",
-    "Teledyne gas detection",
-    "Crowcon gas detector",
-    "New Cosmos gas detector",
-    "RIKEN gas detector",
-    "Alphasense gas sensor news",
-    "Membrane gas sensor",
-    "Gasworld magazine news"
+    # 1. 大厂官网直接定向抓取
+    "site:honeywell.com gas detection OR gas sensor",
+    "site:msasafety.com gas detector OR flame detector",
+    "site:draeger.com gas detection",
+    "site:teledyne.com gas detection OR gas sensor",
+    "site:crowcon.com gas detector",
+    "site:new-cosmos.co.jp gas detector",
+    
+    # 2. 全球垂直行业媒体定向抓取
+    "site:gasworld.com gas detection",
+    "site:ishn.com gas detection",
+    "site:processingmagazine.com gas detection",
+    "site:controleng.com gas sensor",
+    
+    # 3. 核心大厂英文搜索（短词+30天）
+    "Honeywell gas detector new release",
+    "MSA Safety gas detection",
+    "Draeger gas detection",
+    "Alphasense gas sensor",
+    "Membrane gas sensor"
 ]
 
 TARGET_ACCOUNTS = [
@@ -42,10 +52,12 @@ WECHAT_QUERIES = [f"{account} 气体 传感器 安全" for account in TARGET_ACC
 TENDER_QUERIES = ["气体探测器 招标", "气体检测 中标", "火焰探测器 招标", "储能 气体探测 招标", "汉威 气体检测 中标", "特安 气体探测器 中标", "半导体 气体检测 招标"]
 
 def google_news_search(q, is_en=False):
+    # 英文搜索放宽到近30天，并多抓取（num=10）
     if is_en:
-        url = f"https://news.google.com/rss/search?q={urllib.parse.quote(q + ' when:7d')}&hl=en-US&gl=US&ceid=US:en"
+        url = f"https://news.google.com/rss/search?q={urllib.parse.quote(q + ' when:30d')}&hl=en-US&gl=US&ceid=US:en"
     else:
         url = f"https://news.google.com/rss/search?q={urllib.parse.quote(q + ' when:7d')}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+        
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
@@ -53,7 +65,7 @@ def google_news_search(q, is_en=False):
             return [{"title": item.find('title').text if item.find('title') is not None else "", 
                      "link": item.find('link').text if item.find('link') is not None else "", 
                      "snippet": re.sub('<[^<]+>', '', item.find('description').text if item.find('description') is not None else "")[:200]} 
-                    for item in root.findall('.//item')[:5]]
+                    for item in root.findall('.//item')[:10]] # 多抓取
     except Exception: return []
 
 def tianapi_search(q):
@@ -115,7 +127,6 @@ def safe_json_loads(txt, fallback_data):
     except Exception as e:
         return fallback_data
 
-# 【核心修改】支持 products 里面的 item 是带 url 的对象
 def sanitize_brief(brief):
     if not isinstance(brief, dict): return {"categories": []}
     if "categories" not in brief or not isinstance(brief["categories"], list):
@@ -161,7 +172,6 @@ def ask_deepseek_daily(raw_data):
     today_str = get_bj_time().date().isoformat()
     if not raw_data: raw_data = [{"title": "今日暂无最新动态。", "link": "", "snippet": ""}]
     
-    # 【核心修改】明确要求保留纯正英文和原文链接，禁止百度搜索代替
     prompt = f"""你是顶级行业分析师。从下方真实新闻素材中提取内容，构建“今日研报”。
 **如果有英文外媒新闻，请保留纯正英文原貌，不要翻译。请提取出其原始URL填入url字段。**
 **对于产品动态（products），items 必须是包含 text（新闻标题）和 url（原文链接）的对象列表。绝对不允许用百度搜索链接替代真正的原文链接！**
@@ -255,12 +265,12 @@ def main():
         news_raw += res
         time.sleep(1)
 
-    print("2. 抓取国外纯正英文新闻...")
+    print("2. 使用 Site 定向轰炸外网官网和垂直媒体 (近30天)...")
     for q in EN_QUERIES:
         res = google_news_search(q, is_en=True)
         news_raw += res
-        print(f" - 英文词 '{q}' 抓到 {len(res)} 条外网数据")
-        time.sleep(1)
+        print(f" - 英文定向词 '{q}' 抓到 {len(res)} 条外网数据")
+        time.sleep(1) # 稍微停顿，防止 Google 封禁
         
     print("3. 抓取公众号与招投标...")
     for q in WECHAT_QUERIES:
