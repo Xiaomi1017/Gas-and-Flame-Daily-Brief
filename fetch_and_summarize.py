@@ -8,22 +8,24 @@ DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY","")
 def get_bj_time():
     return datetime.datetime.utcnow() + datetime.timedelta(hours=8)
 
-# 国内中文搜索
 CN_QUERIES = [
     "气体探测器 招标", "气体检测 中标", "火焰探测器 招标", "储能 气体探测 招标", "半导体 特气 监测",
     "汉威科技 气体传感器", "特安 气体探测器", "聚光科技 气体监测", "翼捷 气体探测器", "盟莆安 气体检测",
     "气体探测 政策 标准", "气体传感器 MEMS", "Citytech 气体传感器", "Alphasense 气体传感器", "盛密科技 气体传感器"
 ]
 
-# 🌟【新增】国外顶流媒体与官方新闻源的直连 RSS
-GLOBAL_RSS_FEEDS = [
-    # 行业顶级媒体
-    "https://www.gasworld.com/rss/", 
-    "https://www.ishn.com/rss/topic/1234-gas-detection", 
-    # 大厂官方新闻源
-    "https://www.honeywell.com/us/en/news/rss",
-    "https://us.msasafety.com/rss/news",
-    "https://www.draeger.com/en-us/News/rss"
+# 🌟 通过 Google News 英文通道，直接搜外媒！
+EN_QUERIES = [
+    "Honeywell gas detection new product",
+    "MSA safety gas detector",
+    "Dräger gas detection news",
+    "Teledyne gas detection",
+    "Crowcon gas detector",
+    "New Cosmos gas detector",
+    "RIKEN gas detector",
+    "Alphasense gas sensor news",
+    "Membrane gas sensor",
+    "Gasworld magazine news"
 ]
 
 TARGET_ACCOUNTS = [
@@ -39,8 +41,11 @@ TARGET_ACCOUNTS = [
 WECHAT_QUERIES = [f"{account} 气体 传感器 安全" for account in TARGET_ACCOUNTS]
 TENDER_QUERIES = ["气体探测器 招标", "气体检测 中标", "火焰探测器 招标", "储能 气体探测 招标", "汉威 气体检测 中标", "特安 气体探测器 中标", "半导体 气体检测 招标"]
 
-def google_news_search(q):
-    url = f"https://news.google.com/rss/search?q={urllib.parse.quote(q + ' when:7d')}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+def google_news_search(q, is_en=False):
+    if is_en:
+        url = f"https://news.google.com/rss/search?q={urllib.parse.quote(q + ' when:7d')}&hl=en-US&gl=US&ceid=US:en"
+    else:
+        url = f"https://news.google.com/rss/search?q={urllib.parse.quote(q + ' when:7d')}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
@@ -50,26 +55,6 @@ def google_news_search(q):
                      "snippet": re.sub('<[^<]+>', '', item.find('description').text if item.find('description') is not None else "")[:200]} 
                     for item in root.findall('.//item')[:5]]
     except Exception: return []
-
-# 🌟【新增】直连外媒 RSS 抓取函数
-def fetch_global_rss(url):
-    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'})
-    try:
-        with urllib.request.urlopen(req, timeout=20) as r:
-            root = ET.fromstring(r.read())
-            items = []
-            for item in root.findall('.//item')[:5]:
-                title = item.find('title').text if item.find('title') is not None else ""
-                link = item.find('link').text if item.find('link') is not None else ""
-                desc = item.find('description').text if item.find('description') is not None else ""
-                if desc: desc = re.sub('<[^<]+>', '', desc)[:200]
-                # 过滤掉没有链接的废数据
-                if link: 
-                    items.append({"title": title, "link": link, "snippet": desc})
-            return items
-    except Exception as e:
-        print(f"外媒 RSS 抓取失败: {url}, 错误: {e}")
-        return []
 
 def tianapi_search(q):
     url = "https://apis.tianapi.com/generalnews/index?" + urllib.parse.urlencode({"key": TIANAPI_KEY, "word": q, "num": 5})
@@ -130,6 +115,7 @@ def safe_json_loads(txt, fallback_data):
     except Exception as e:
         return fallback_data
 
+# 【核心修改】支持 products 里面的 item 是带 url 的对象
 def sanitize_brief(brief):
     if not isinstance(brief, dict): return {"categories": []}
     if "categories" not in brief or not isinstance(brief["categories"], list):
@@ -146,8 +132,17 @@ def sanitize_brief(brief):
             if isinstance(p, dict): clean_cat["policies"].append({"standard": str(p.get("standard","")), "status": str(p.get("status","")), "content": str(p.get("content",""))})
         for d in (cat.get("market_data") or []):
             if isinstance(d, dict): clean_cat["market_data"].append({"value": str(d.get("value","")), "label": str(d.get("label",""))})
+        
         for pr in (cat.get("products") or []):
-            if isinstance(pr, dict): clean_cat["products"].append({"brand": str(pr.get("brand","")), "region": str(pr.get("region","")), "items": [str(i) for i in (pr.get("items") or [])]})
+            if isinstance(pr, dict): 
+                clean_items = []
+                for i in (pr.get("items") or []):
+                    if isinstance(i, dict):
+                        clean_items.append({"text": str(i.get("text", "")), "url": str(i.get("url", ""))})
+                    else:
+                        clean_items.append({"text": str(i), "url": ""})
+                clean_cat["products"].append({"brand": str(pr.get("brand","")), "region": str(pr.get("region","")), "items": clean_items})
+                
         for sg in (cat.get("segments") or []):
             if isinstance(sg, dict): clean_cat["segments"].append({"title": str(sg.get("title","")), "icon": str(sg.get("icon","📌")), "color": str(sg.get("color","blue")), "points": [str(pt) for pt in (sg.get("points") or [])]})
         for sc in (cat.get("sections") or []):
@@ -166,15 +161,18 @@ def ask_deepseek_daily(raw_data):
     today_str = get_bj_time().date().isoformat()
     if not raw_data: raw_data = [{"title": "今日暂无最新动态。", "link": "", "snippet": ""}]
     
-    # 【核心修改】明确指令：必须把外媒的【原始URL】原封不动地填入url字段，不要用任何百度搜索替代！
+    # 【核心修改】明确要求保留纯正英文和原文链接，禁止百度搜索代替
     prompt = f"""你是顶级行业分析师。从下方真实新闻素材中提取内容，构建“今日研报”。
-**如果有英文外媒新闻，请保留纯正英文原貌，不要翻译。同时，【必须使用原始提供的英文原文链接（link），绝不能自己编造或使用百度搜索链接替代】，让用户可以直接点击跳转到国外原网页。**
+**如果有英文外媒新闻，请保留纯正英文原貌，不要翻译。请提取出其原始URL填入url字段。**
+**对于产品动态（products），items 必须是包含 text（新闻标题）和 url（原文链接）的对象列表。绝对不允许用百度搜索链接替代真正的原文链接！**
 严格分为四大类：“气体探测”、“火焰探测”、“垂直领域”、“气体及火焰传感器”。
 JSON结构（纯JSON，不要注释）：
 {{
 "date":"{today_str}", "daily_summary": "一句话总结",
 "categories": [
-  {{"name": "气体探测", "market_overview": "...", "policies": [], "market_data": [], "products": []}},
+  {{"name": "气体探测", "market_overview": "...", "policies": [], "market_data": [], "products": [
+      {{"brand": "Honeywell", "region": "国外", "items": [{{"text": "English Headline", "url": "https://..."}}]}}
+  ]}},
   {{"name": "火焰探测", "market_overview": "...", "policies": [], "market_data": [], "products": []}},
   {{"name": "垂直领域", "segments": [
       {{"title": "储能行业", "icon": "🔋", "color": "green", "points": []}}, 
@@ -207,7 +205,9 @@ def ask_deepseek_weekly(today, current_news_raw):
                     for cat in (hist_data.get("categories") or []):
                         if cat.get("market_overview"): history_text += f"- {cat.get('name')}概况: {cat.get('market_overview')}\n"
                         for prod in (cat.get("products") or []):
-                            for item in (prod.get("items") or []): history_text += f"- {prod.get('brand')}: {item}\n"
+                            for item in (prod.get("items") or []): 
+                                if isinstance(item, dict): history_text += f"- {prod.get('brand')}: {item.get('text','')}\n"
+                                else: history_text += f"- {prod.get('brand')}: {item}\n"
                         for seg in (cat.get("segments") or []):
                             for pt in (seg.get("points") or []): history_text += f"- {seg.get('title')}: {pt}\n"
             except: pass
@@ -250,18 +250,18 @@ def main():
     
     print("1. 抓取国内新闻...")
     for q in CN_QUERIES:
-        res = google_news_search(q)
+        res = google_news_search(q, is_en=False)
         if not res: res = tianapi_search(q)
         news_raw += res
         time.sleep(1)
-        
-    print("2. 直接抓取国外原厂与外媒英文官网 RSS...")
-    for feed_url in GLOBAL_RSS_FEEDS:
-        res = fetch_global_rss(feed_url)
-        news_raw += res
-        print(f" - {feed_url} 抓取到 {len(res)} 条外网原文")
-        time.sleep(1)
 
+    print("2. 抓取国外纯正英文新闻...")
+    for q in EN_QUERIES:
+        res = google_news_search(q, is_en=True)
+        news_raw += res
+        print(f" - 英文词 '{q}' 抓到 {len(res)} 条外网数据")
+        time.sleep(1)
+        
     print("3. 抓取公众号与招投标...")
     for q in WECHAT_QUERIES:
         news_raw += sogou_wechat_search(q)
