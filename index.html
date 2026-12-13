@@ -3,218 +3,198 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0f172a">
-<title>气体探测行业简报</title>
+<title>气体与火焰产品情报日报</title>
 <style>
-  body{font-family:-apple-system,"PingFang SC",sans-serif;background:#f4f5f7;margin:0;padding:16px;color:#1a1a1a}
-  .header{background:#0f172a;color:#fff;padding:20px 16px;border-radius:14px;margin-bottom:16px;position:relative}
-  .header h1{margin:0;font-size:20px}
-  .header p{margin:6px 0 0;font-size:13px;opacity:.7}
-  .btn-export{position:absolute;right:16px;top:24px;background:#2563eb;color:#fff;border:none;padding:8px 12px;border-radius:8px;font-size:12px;font-weight:bold;cursor:pointer;box-shadow:0 2px 4px rgba(0,0,0,.2)}
+  :root { --primary: #2563eb; --bg: #f4f6f8; --text: #1e293b; --muted: #64748b; }
+  body { font-family: -apple-system, "PingFang SC", sans-serif; background: var(--bg); margin: 0; padding: 0; color: var(--text); }
   
-  .summary-box{background:#fffbeb;border:1px solid #fde68a;color:#92400e;padding:12px 16px;border-radius:10px;margin-bottom:16px;font-size:14px;font-weight:600}
-  .summary-title{font-size:12px;color:#b45309;margin-bottom:4px;font-weight:bold}
+  /* 顶部蓝色导航 */
+  .header { background: linear-gradient(135deg, #1e3a8a, #3b82f6); color: #fff; padding: 20px 16px; text-align: center; border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+  .header h1 { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: 1px; }
+  .header p { margin: 8px 0 0; font-size: 12px; opacity: 0.8; background: rgba(255,255,255,0.2); display: inline-block; padding: 4px 12px; border-radius: 20px; }
 
-  .tabs{display:flex;background:#e2e8f0;padding:4px;border-radius:10px;margin-bottom:16px; overflow-x:auto;}
-  .tab{flex:1;text-align:center;padding:10px 6px;font-size:13px;font-weight:600;color:#64748b;border-radius:8px;cursor:pointer;transition:0.2s;white-space:nowrap;}
-  .tab.active{background:#fff;color:#0f172a;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+  /* 顶部 Tab */
+  .tabs { display: flex; justify-content: space-around; background: #fff; padding: 10px 8px; position: sticky; top: 0; z-index: 100; box-shadow: 0 1px 3px rgba(0,0,0,0.05); margin: 0 12px; border-radius: 12px; margin-top: -15px; }
+  .tab { font-size: 14px; font-weight: 600; color: var(--muted); padding: 8px 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; border-bottom: 3px solid transparent; }
+  .tab.active { color: var(--primary); border-bottom-color: var(--primary); }
 
-  .category-wrap{margin-bottom:24px}
-  .category-title{font-size:18px;font-weight:800;color:#1e293b;margin:10px 0;padding-left:8px;border-left:5px solid #2563eb}
+  /* 主容器 */
+  #content { padding: 16px; max-width: 800px; margin: 0 auto; }
   
-  .section{background:#fff;border-radius:12px;margin-bottom:12px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.06)}
-  .section-title{padding:12px 16px;font-size:14px;font-weight:700;border-bottom:1px solid #f0f0f0;background:#fafafa;color:#475569}
-  
-  .item{padding:12px 16px;border-bottom:1px dashed #f1f5f9;font-size:14px;line-height:1.55}
-  .item:last-child{border-bottom:none}
-  
-  .item a{color:#2563eb;text-decoration:none;font-weight:700}
-  .item a::after{content:" ↗";font-size:12px;color:#2563eb}
-  
-  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;flex-shrink:0}
-  .new{background:#94a3b8}.watch{background:#f59e0b}.confirmed{background:#22c55e}
-  .empty{padding:16px;color:#999;font-size:13px;text-align:center}
-  .date-picker{padding:12px 16px;background:#fff;border-radius:12px;margin-bottom:16px;display:flex;align-items:center;gap:10px;font-size:14px}
-  .date-picker input{flex:1;padding:8px;border:1px solid #ddd;border-radius:8px;font-size:14px}
+  /* 今日要闻卡片 */
+  .summary-card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); border-left: 4px solid var(--primary); }
+  .summary-card h3 { margin: 0 0 8px; font-size: 15px; color: var(--primary); display: flex; align-items: center; }
+  .summary-card p { margin: 0; font-size: 14px; line-height: 1.6; color: #334155; }
 
-  .tender-item{background:#fff;padding:16px;border-radius:10px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.06);border-left:4px solid #f59e0b;}
-  .tender-date{font-size:12px;color:#f59e0b;font-weight:700;margin-bottom:4px;}
-  .tender-title{font-size:15px;font-weight:700;color:#0f172a;margin-bottom:6px;line-height:1.4}
-  .tender-detail{font-size:13px;color:#555;line-height:1.5}
+  /* 模块标题 */
+  .section-title { display: flex; align-items: center; font-size: 16px; font-weight: 800; margin: 24px 0 12px; color: #0f172a; }
+  .section-title .icon { width: 24px; height: 24px; border-radius: 6px; display: inline-flex; justify-content: center; align-items: center; margin-right: 8px; font-size: 14px; color: #fff; }
+  .icon.blue { background: #3b82f6; } .icon.orange { background: #f59e0b; } .icon.green { background: #10b981; } .icon.purple { background: #8b5cf6; } .icon.red { background: #ef4444; }
 
-  @media print {
-    @page { size: A4 landscape; margin: 8mm; }
-    body { background: #fff; padding: 0; font-size: 10px; }
-    .header { background: #fff !important; color: #000 !important; padding: 0 0 6px 0; border-bottom: 2px solid #000; border-radius: 0; margin-bottom: 8px; }
-    .btn-export, .tabs, .date-picker { display: none !important; }
-    .summary-box { background: #f8f9fa !important; border: 1px solid #000 !important; color: #000 !important; font-size: 12px; padding: 6px; margin-bottom: 8px; }
-    #content { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; align-items: start; }
-    #content.tenders-print { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .tender-item { box-shadow: none; border: 1px solid #ccc; margin-bottom: 0; padding: 8px; border-left: 2px solid #000;}
-    .tender-date { font-size: 10px; color: #000;}
-    .tender-title { font-size: 12px;}
-    .tender-detail { font-size: 10px;}
-    .category-wrap { margin-bottom: 0; }
-    .category-title { font-size: 14px; margin: 6px 0; border-left-width: 3px; }
-    .section { box-shadow: none; border: 1px solid #ccc; border-radius: 2px; margin-bottom: 6px; }
-    .section-title { font-size: 12px; padding: 6px; background: #eee !important; border-bottom: 1px solid #ccc; }
-    .item { padding: 6px; font-size: 10px; line-height: 1.3; }
-    .item a { color: #000 !important; text-decoration: none; }
-    .item a::after { content: ""; }
-    .item div { font-size: 9px !important; color: #333 !important; margin-top: 2px !important; }
-  }
+  /* 通用卡片 */
+  .card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); font-size: 14px; line-height: 1.7; color: #334155; }
+  
+  /* 政策表格 */
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 300px; }
+  th { background: #f1f5f9; color: #475569; text-align: left; padding: 10px; font-weight: 600; }
+  td { padding: 10px; border-bottom: 1px solid #e2e8f0; }
+  tr:last-child td { border-bottom: none; }
+
+  /* 数据网格 */
+  .data-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .data-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; }
+  .data-box .val { font-size: 18px; font-weight: 800; color: var(--primary); }
+  .data-box .val.up { color: #ef4444; }
+  .data-box .lbl { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+  /* 产品更新列表 */
+  .brand-group { margin-bottom: 16px; background: #fff; border-radius: 10px; padding: 14px; box-shadow: 0 1px 4px rgba(0,0,0,0.03); }
+  .brand-group:last-child { margin-bottom: 0; }
+  .brand-header { display: flex; align-items: center; margin-bottom: 8px; font-weight: 700; font-size: 14px; color: #1e293b; }
+  .tag { font-size: 11px; padding: 2px 6px; border-radius: 4px; margin-left: 8px; font-weight: normal; }
+  .tag.cn { background: #fee2e2; color: #b91c1c; }
+  .tag.global { background: #e0f2fe; color: #0369a1; }
+  .brand-items { margin: 0; padding-left: 18px; font-size: 13px; color: #475569; line-height: 1.6; }
+  .brand-items li { margin-bottom: 4px; }
+
+  /* 垂直领域块 */
+  .v-segment { border-radius: 12px; overflow: hidden; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+  .v-header { padding: 12px 16px; font-weight: 700; color: #fff; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+  .v-body { background: #fff; padding: 16px; font-size: 13px; color: #334155; line-height: 1.7; }
+  .v-body li { margin-bottom: 6px; }
+
+  /* 底部 */
+  .footer { text-align: center; padding: 20px; color: #94a3b8; font-size: 12px; }
 </style>
 </head>
 <body>
+
 <div class="header">
-  <h1>气体探测行业简报</h1>
-  <p>垂直领域 · 厂商动态 · 招投标商机</p>
-  <button class="btn-export" onclick="window.print()">📥 导出 PPT/PDF</button>
+  <h1>🔥 气体与火焰产品情报日报</h1>
+  <p id="dateText">📅 加载中...</p>
 </div>
 
-<div class="summary-box" id="summaryBox" style="display:none;">
-  <div class="summary-title">💡 今日核心洞察</div>
-  <div id="summaryText"></div>
+<div class="tabs" id="tabsContainer">
+  <div class="tab active" onclick="switchTab(0)">气体探测</div>
+  <div class="tab" onclick="switchTab(1)">火焰探测</div>
+  <div class="tab" onclick="switchTab(2)">垂直领域</div>
+  <div class="tab" onclick="switchTab(3)">气体及火焰传感器</div>
 </div>
 
-<div class="tabs">
-  <div class="tab" id="tab-daily" onclick="switchTab('daily')">📅 实时日报</div>
-  <div class="tab" id="tab-weekly" onclick="switchTab('weekly')">📈 本周要闻</div>
-  <div class="tab" id="tab-tenders" onclick="switchTab('tenders')">📋 招投标</div>
-  <div class="tab" id="tab-trends" onclick="switchTab('trends')">📊 深度洞察</div>
+<div id="content">
+  <div class="summary-card">
+    <h3>📰 今日要闻</h3>
+    <p id="summaryText">正在加载核心洞察...</p>
+  </div>
+  <div id="categoryContent"></div>
 </div>
 
-<div class="date-picker" id="datePickerContainer">
-  <label>选择日期</label>
-  <input type="date" id="datePicker">
+<div class="footer">
+  由 gas-flame-intel-daily agent 自动生成<br><span id="footerDate"></span>
 </div>
-
-<div id="content"></div>
 
 <script>
-const API = './briefs/';
+let globalData = null;
 
-// 【新增】记住用户最后停留的标签页
-function switchTab(tab){
-  localStorage.setItem('lastTab', tab); // 每次切换都记在浏览器里
+async function init() {
+  const today = new Date().toISOString().slice(0,10);
+  document.getElementById('dateText').innerText = `📅 ${today} · 每日自动更新`;
+  document.getElementById('footerDate').innerText = `数据截至 ${today}`;
 
-  document.getElementById('tab-daily').classList.toggle('active', tab === 'daily');
-  document.getElementById('tab-weekly').classList.toggle('active', tab === 'weekly');
-  document.getElementById('tab-tenders').classList.toggle('active', tab === 'tenders');
-  document.getElementById('tab-trends').classList.toggle('active', tab === 'trends');
-  
-  document.getElementById('datePickerContainer').style.display = tab === 'daily' ? 'flex' : 'none';
-  document.getElementById('summaryBox').style.display = 'none';
-  
-  if(tab === 'daily'){ loadFile(document.getElementById('datePicker').value); } 
-  else if(tab === 'weekly'){ loadFile('weekly'); } 
-  else if(tab === 'tenders'){ loadTenders(); }
-  else { loadFile('trends'); }
-}
-
-async function loadFile(filename){
-  const content = document.getElementById('content');
-  content.className = ""; 
-  content.innerHTML = '<div class="empty">加载中...</div>';
-
-  try{
-    const r = await fetch(API + filename + '.json?t=' + new Date().getTime());
+  try {
+    const r = await fetch(`./briefs/${today}.json?t=` + new Date().getTime());
     if(!r.ok) throw new Error();
-    const d = await r.json();
+    globalData = await r.json();
     
-    if(d.daily_summary) {
-      document.getElementById('summaryText').innerText = d.daily_summary;
-      document.getElementById('summaryBox').style.display = 'block';
+    if(globalData.daily_summary) {
+      document.getElementById('summaryText').innerText = globalData.daily_summary;
     }
-    renderCategories(d);
-  }catch(e){
-    content.innerHTML = '<div class="empty">没有找到数据。</div>';
+    renderCategory(0); // 默认渲染第一个
+  } catch(e) {
+    document.getElementById('summaryText').innerText = "暂无今日数据，请检查后台运行日志。";
   }
 }
 
-async function loadTenders(){
-  const content = document.getElementById('content');
-  content.className = "tenders-print"; 
-  content.innerHTML = '<div class="empty">加载招投标数据中...</div>';
-
-  try{
-    const r = await fetch(API + 'tenders.json?t=' + new Date().getTime());
-    if(!r.ok) throw new Error();
-    const tenders = await r.json();
-    
-    if(!tenders || tenders.length === 0) {
-      content.innerHTML = '<div class="empty">近三个月暂无相关招投标信息。</div>';
-      return;
-    }
-    
-    let html = '';
-    tenders.forEach(t => {
-      html += '<div class="tender-item">';
-      html += '<div class="tender-date">📅 发布日期：' + (t.date || '未知') + '</div>';
-      html += '<div class="tender-title">' + (t.title || '') + '</div>';
-      if(t.detail) html += '<div class="tender-detail">' + t.detail + '</div>';
-      if(t.url) html += '<div style="margin-top:6px"><a href="'+t.url+'" target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;">查看原文公告 ↗</a></div>';
-      html += '</div>';
-    });
-    content.innerHTML = html;
-  }catch(e){
-    content.innerHTML = '<div class="empty">读取招投标数据失败。</div>';
-  }
+function switchTab(index) {
+  const tabs = document.querySelectorAll('.tab');
+  tabs.forEach(t => t.classList.remove('active'));
+  tabs[index].classList.add('active');
+  renderCategory(index);
 }
 
-function renderCategories(d){
-  const content = document.getElementById('content');
+function renderCategory(index) {
+  if(!globalData || !globalData.categories || !globalData.categories[index]) {
+    document.getElementById('categoryContent').innerHTML = '<div class="card">该板块暂无数据</div>';
+    return;
+  }
+
+  const cat = globalData.categories[index];
   let html = '';
-  
-  if(d.categories && d.categories.length > 0){
-    d.categories.forEach(cat => {
-      html += '<div class="category-wrap">';
-      html += '<div class="category-title">'+cat.name+'</div>';
-      
-      if(cat.sections && cat.sections.length > 0){
-        cat.sections.forEach(sec => {
-          html += '<div class="section">';
-          html += '<div class="section-title">'+sec.title+'</div>';
-          html += renderItems(sec.items);
-          html += '</div>';
-        });
-      }
-      html += '</div>';
+
+  // 如果是垂直领域（特殊布局）
+  if(cat.name === "垂直领域" && cat.segments) {
+    cat.segments.forEach(seg => {
+      let colorHex = seg.color === 'green' ? '#10b981' : (seg.color === 'orange' ? '#f59e0b' : '#3b82f6');
+      html += `<div class="v-segment">
+        <div class="v-header" style="background:${colorHex}">${seg.icon || '📌'} ${seg.title}</div>
+        <div class="v-body"><ul>`;
+      seg.points.forEach(pt => { html += `<li>${pt}</li>`; });
+      html += `</ul></div></div>`;
     });
-  } else {
-     html = '<div class="empty">数据结构不匹配，请重新运行后台任务。</div>';
+    document.getElementById('categoryContent').innerHTML = html;
+    return;
   }
-  content.innerHTML = html;
+
+  // 如果是常规板块（气体/火焰/传感器）
+  // 1. 市场概况
+  if(cat.market_overview) {
+    html += `<div class="section-title"><span class="icon green">📊</span> 市场概况</div>`;
+    html += `<div class="card">${cat.market_overview}</div>`;
+  }
+
+  // 2. 政策标准（表格）
+  if(cat.policies && cat.policies.length > 0) {
+    html += `<div class="section-title"><span class="icon orange">📜</span> 政策标准</div>`;
+    html += `<div class="card table-wrap"><table><tr><th>标准</th><th>状态</th><th>关键内容</th></tr>`;
+    cat.policies.forEach(p => {
+      html += `<tr><td><b>${p.standard}</b></td><td>${p.status}</td><td>${p.content}</td></tr>`;
+    });
+    html += `</table></div>`;
+  }
+
+  // 3. 市场数据（网格卡片）
+  if(cat.market_data && cat.market_data.length > 0) {
+    html += `<div class="section-title"><span class="icon blue">📈</span> 市场数据</div>`;
+    html += `<div class="card"><div class="data-grid">`;
+    cat.market_data.forEach(d => {
+      html += `<div class="data-box">
+        <div class="val ${d.trend === 'up' ? 'up' : ''}">${d.value}</div>
+        <div class="lbl">${d.label}</div>
+      </div>`;
+    });
+    html += `</div></div>`;
+  }
+
+  // 4. 产品更新动态
+  if(cat.products && cat.products.length > 0) {
+    html += `<div class="section-title"><span class="icon purple">📦</span> 产品更新动态</div>`;
+    html += `<div class="card" style="background:transparent; box-shadow:none; padding:0;">`;
+    cat.products.forEach(prod => {
+      const tagClass = prod.region === '国内' ? 'cn' : 'global';
+      html += `<div class="brand-group">
+        <div class="brand-header">${prod.brand} <span class="tag ${tagClass}">${prod.region}</span></div>
+        <ul class="brand-items">`;
+      prod.items.forEach(item => { html += `<li>${item}</li>`; });
+      html += `</ul></div>`;
+    });
+    html += `</div>`;
+  }
+
+  document.getElementById('categoryContent').innerHTML = html;
 }
 
-function renderItems(items) {
-  if(!items || items.length===0) return '<div class="empty">无相关动态</div>';
-  let h = '';
-  items.forEach(it=>{
-    let finalUrl = it.url;
-    if (!finalUrl || finalUrl.trim() === "") {
-        finalUrl = "https://www.baidu.com/s?wd=" + encodeURIComponent(it.headline || '气体探测行业');
-    }
-
-    h += '<div class="item"><span class="dot '+(it.signal||'new')+'"></span>';
-    h += '<a href="'+finalUrl+'" target="_blank" rel="noopener noreferrer">'+(it.headline||'')+'</a>';
-    
-    if(it.detail) h += '<div style="margin-top:4px;color:#555;font-size:13px">'+it.detail+'</div>';
-    h += '</div>';
-  });
-  return h;
-}
-
-// 【新增】页面初始化逻辑
-const today = new Date().toISOString().slice(0,10);
-const picker = document.getElementById('datePicker');
-picker.value = today;
-picker.addEventListener('change', ()=> loadFile(picker.value));
-
-// 从浏览器记忆中读取上次停留的页面，如果没有，就默认去 'daily'
-const savedTab = localStorage.getItem('lastTab') || 'daily';
-// 调用 switchTab 直接跳到你上次看的那个页面！
-switchTab(savedTab); 
+init();
 </script>
 </body>
 </html>
