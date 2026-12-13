@@ -5,17 +5,19 @@ import xml.etree.ElementTree as ET
 TIANAPI_KEY = os.environ.get("TIANAPI_KEY","")
 DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY","")
 
-# 全网大厂与核心趋势
+# 增加了 Citytech、Alphasense、Membrane、盛密科技等上游传感器巨头
 CORE_COMPANIES = [
     "霍尼韦尔 气体检测", "汉威科技 气体传感器", "特安 气体探测器", 
     "理研 RIKEN 气体检测", "梅思安 MSA 气体检测", "德尔格 Dräger 气体检测",
     "科尔康 Crowcon 储能", "可感可知 Kesensor", "Teledyne 气体检测",
     "英思科 气体检测", "新宇宙 气体检测", "聚光科技 气体监测",
     "翼捷 气体探测器", "盟莆安 气体检测", "气体探测 政策 标准", 
-    "火焰探测 新品 认证", "气体传感器 MEMS"
+    "火焰探测 新品 认证", "气体传感器 MEMS",
+    # 🌟 新增传感器核心玩家
+    "Citytech 气体传感器", "Alphasense 气体传感器", 
+    "Membrane 气体传感器", "盛密科技 气体传感器"
 ]
 
-# 你指定的核心公众号
 TARGET_ACCOUNTS = [
     "安全知行合一", "北京理研仪器技术开发有限公司", "材料化学动态", 
     "DetectorConsult", "电仪打工人", "EHS法规", "汉威科技集团股份有限公司", 
@@ -100,6 +102,8 @@ def force_urls(brief):
 def ask_deepseek_daily(raw_data):
     if not raw_data:
         raw_data = [{"title": "今日暂无最新动态。", "link": "", "snippet": ""}]
+    
+    # 🌟 强化了传感器板块的指令
     prompt = """你是顶级行业分析师。从下方真实新闻素材中提取内容，构建“今日研报”。
 **严禁编造数据！所有数据必须来源于素材。素材没写的，你可以总结趋势，但不要捏造。**
 严格分为四大类：“气体探测”、“火焰探测”、“垂直领域”、“气体及火焰传感器”。
@@ -124,7 +128,16 @@ JSON结构：
       {"title": "船舶行业", "icon": "🚢", "color": "blue", "points": ["要点1"]}
     ]
   },
-  {"name": "气体及火焰传感器", "market_overview": "...", "policies": [], "market_data": [], "products": []}
+  {
+    "name": "气体及火焰传感器", 
+    "market_overview": "传感器上游市场概况...", 
+    "policies": [], 
+    "market_data": [], 
+    "products": [
+       // 特别注意：必须重点提取并列出以下传感器巨头的动态（如果有新闻的话）：
+       // Citytech, Alphasense, Membrane, 盛密科技, 汉威科技等。如果没有相关新闻，则留空。
+    ] 
+  }
 ]
 }
 如果没有相关内容，policies/market_data可以为空数组[]，但 products 和 market_overview 必须有内容。只输出JSON。"""
@@ -161,7 +174,7 @@ def ask_deepseek_weekly(today, current_news_raw):
 "daily_summary": "一句话总结本周核心趋势",
 "categories": [
   {{"name": "一、宏观趋势与政策风向", "sections": [{{"title": "核心政策与标准变化", "items": [{{"headline":"","detail":"","url":"","signal":"watch"}}]}}, {{"title": "高潜领域掘金", "items": []}}]}}, 
-  {{"name": "二、大厂竞品攻防战", "sections": [{{"title": "核心大厂大动作", "items": []}}, {{"title": "公众号新品盘点", "items": []}}]}}, 
+  {{"name": "二、大厂竞品攻防战", "sections": [{{"title": "核心大厂大动作", "items": []}}, {{"title": "传感器巨头动态", "items": []}}]}}, 
   {{"name": "三、技术演进与下周预测", "sections": [{{"title": "下周市场机遇预测", "items": []}}]}}
 ]
 }}"""
@@ -190,7 +203,7 @@ def main():
     today = datetime.date.today().isoformat()
     news_raw = []
     
-    print("1. 抓取全网新闻与公众号...")
+    print("1. 抓取全网新闻、公众号与传感器巨头...")
     for q in CORE_COMPANIES:
         res = google_news_search(q)
         if not res: res = tianapi_search(q)
