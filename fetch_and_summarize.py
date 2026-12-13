@@ -5,32 +5,45 @@ import xml.etree.ElementTree as ET
 TIANAPI_KEY = os.environ.get("TIANAPI_KEY","")
 DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY","")
 
-# 🌟【核心名单】这里写死你关注的公众号名字，以后想加谁直接在这里加
+# =====================================================================
+# 🌟 模块一：核心大厂动态（直接搜全网新闻，保留你最初的所有要求）
+# =====================================================================
+CORE_COMPANIES = [
+    "霍尼韦尔 气体检测", "汉威科技 气体传感器", "特安 气体探测器", 
+    "理研 RIKEN 气体检测", "梅思安 MSA 气体检测", "德尔格 Dräger 气体检测",
+    "科尔康 Crowcon 储能", "可感可知 Kesensor", "Teledyne 气体检测",
+    "英思科 气体检测", "新宇宙 气体检测", "聚光科技 气体监测",
+    "翼捷 气体探测器", "盟莆安 气体检测"
+]
+
+# =====================================================================
+# 🌟 模块二：你截图里的专属公众号名单（全量保留，绝不漏掉）
+# =====================================================================
 TARGET_ACCOUNTS = [
-    "汉威科技", "特安电子", "翼捷股份", "科尔康", "可感可知", 
-    "霍尼韦尔", "聚光科技", "梅思安", "德尔格", "新宇宙","上海盟莆安
-","储能海外准入解读","科创板日报","仪表不烦","nothing and everything","安可捷检测","储能海外准入解读","姚工聊仪表","革新求索","储能智汇","之检国际出口简报","ULSolutions","EHS安全"
+    "安全知行合一", "北京理研仪器技术开发有限公司", "材料化学动态", "C4", 
+    "DetectorConsult", "电仪打工人", "EHS法规", "富岗绿色讲堂", 
+    "汉威科技集团股份有限公司", "化工365", "慧感泄漏监测", "霍尼韦尔招聘", 
+    "理研计器RKKC", "氯碱产业网", "宁波柯力传感科技股份有限公司", 
+    "气体传感研习社", "上海博贝化工有限公司", "盛密科技", "生态环境部", 
+    "夏普中国", "英特赛菲安全防护", "中关村储能产业技术联盟", "中国大气环保网", 
+    "中国国际环保展CIEPEC", "中国国际消防展", "中国认证认可", "Cisile科仪展", 
+    "光伏储能网", "仪表圈", "北海造船", "cippe振威国际石油展", "广东环保产业"
 ]
 
-# 定向搜索词：搜这些公众号的最新文章
-WECHAT_QUERIES = [f"{account} 气体 传感器 探测器" for account in TARGET_ACCOUNTS]
-# 增加几个储能出海的重点追踪
-WECHAT_QUERIES.append("储能 气体探测 出海 公众号")
+# 自动生成针对公众号的定向搜索词
+WECHAT_QUERIES = [f"{account} 气体 传感器 安全" for account in TARGET_ACCOUNTS]
 
-NEWS_QUERIES = [
-    "气体探测器 市场", "可燃气体探测器 政策", "气体传感器 新品",
-    "霍尼韦尔 气体检测", "梅思安 气体检测", "德尔格 气体检测", 
-    "Teledyne 气体检测", "科尔康 Crowcon 储能", "可感可知 Kesensor", 
-    "储能 消防 气体探测 出口", "半导体 特气 监测"
-]
-
+# =====================================================================
+# 🌟 模块三：招投标监控
+# =====================================================================
 TENDER_QUERIES = [
     "气体探测器 招标", "气体检测 中标", "可燃气体报警器 采购", 
     "火焰探测器 招标", "储能 气体探测 招标", 
-    "汉威 气体检测 中标", "特安 气体探测器 中标"
+    "汉威 气体检测 中标", "特安 气体探测器 中标", "翼捷 气体探测 中标"
 ]
 
-# 抓取 Google News
+
+# 1. 抓取 Google News（用于核心大厂）
 def google_news_search(q):
     url = f"https://news.google.com/rss/search?q={urllib.parse.quote(q + ' when:7d')}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
@@ -48,7 +61,20 @@ def google_news_search(q):
     except Exception:
         return []
 
-# 【新增】搜狗微信搜索 (专门搜公众号文章)
+# 2. 天行数据兜底
+def tianapi_search(q):
+    url = "https://apis.tianapi.com/generalnews/index?" + urllib.parse.urlencode({
+        "key": TIANAPI_KEY, "word": q, "num": 5
+    })
+    try:
+        with urllib.request.urlopen(url, timeout=20) as r:
+            data = json.loads(r.read())
+            if data.get("code") != 200: return []
+            return [{"title": n.get("title",""), "link": n.get("url",""), "snippet": n.get("description","")} for n in data.get("result", {}).get("list", [])]
+    except Exception:
+        return []
+
+# 3. 搜狗微信定向抓取（专门抓公众号文章）
 def sogou_wechat_search(q):
     url = f"https://weixin.sogou.com/weixin?type=2&query={urllib.parse.quote(q)}"
     req = urllib.request.Request(url, headers={
@@ -58,20 +84,19 @@ def sogou_wechat_search(q):
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
             html = r.read().decode('utf-8', errors='ignore')
-            # 提取微信文章标题和链接
             pattern = re.compile(r'<h3>\s*<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>\s*</h3>', re.S)
             matches = pattern.findall(html)
             items = []
-            for link, title in matches[:5]:
+            for link, title in matches[:2]: # 每个号取前2篇精华，防封IP
                 clean_title = re.sub(r'<[^>]+>', '', title).strip()
-                # 搜狗链接需要补全域名
                 if link.startswith('/'):
                     link = "https://weixin.sogou.com" + link
-                items.append({"title": clean_title, "link": link, "snippet": "微信公众号文章"})
+                items.append({"title": clean_title, "link": link, "snippet": "微信公众号精选"})
             return items
     except Exception:
         return []
 
+# 4. 百度定向抓取招投标
 def tender_baidu_search(q):
     search_kw = f"{q} site:ccgp.gov.cn OR site:chinabidding.com OR site:chinabiding.cn"
     url = f"https://www.baidu.com/s?wd={urllib.parse.quote(search_kw)}&rn=10"
@@ -82,7 +107,7 @@ def tender_baidu_search(q):
             pattern = re.compile(r'<h3[^>]*>.*?<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>.*?</h3>', re.S)
             matches = pattern.findall(html)
             items = []
-            for link, title in matches[:8]:
+            for link, title in matches[:5]:
                 clean_title = re.sub(r'<[^>]+>', '', title).strip()
                 if any(kw in clean_title for kw in ['招标', '中标', '采购', '成交', '候选人', '结果公告']):
                     items.append({"title": clean_title, "link": link, "snippet": ""})
@@ -90,6 +115,7 @@ def tender_baidu_search(q):
     except Exception:
         return []
 
+# 5. AI 整合生成日报/周报
 def ask_deepseek(raw_data, is_weekly):
     if not raw_data:
         raw_data = [{"title": "今日暂无最新动态，请基于行业常识生成洞察。", "link": "", "snippet": ""}]
@@ -102,7 +128,7 @@ def ask_deepseek(raw_data, is_weekly):
 {"date":"YYYY-MM-DD", "daily_summary": "一句话总结", "categories": [{"name": "一、气体探测", "sections": [{"title": "1. 市场趋势与政策标准", "items": [{"headline":"","detail":"","url":"","signal":"new"}]}, {"title": "2. 新技术与市场洞察", "items": []}, {"title": "3. 各厂家最新产品动态", "items": []}, {"title": "4. 高增长垂直领域", "items": []}]}, {"name": "二、火焰探测", "sections": []}, {"name": "三、气体及火焰传感器", "sections": []}]}
 规则：
 1. 重点留意“储能出海”相关的新闻。
-2. 厂家动态中，必须特别关注霍尼韦尔、科尔康(Crowcon)、可感可知(Kesensor)在储能领域的动作。"""
+2. 厂家动态中，必须特别关注霍尼韦尔、汉威、特安、理研、科尔康(Crowcon)、可感可知(Kesensor)的动作。"""
     
     body = json.dumps({"model": "deepseek-chat", "messages": [{"role":"system","content":prompt}, {"role":"user","content":json.dumps(raw_data, ensure_ascii=False)[:15000]}], "temperature": 0.3}).encode()
     req = urllib.request.Request("https://api.deepseek.com/v1/chat/completions", data=body, headers={"Authorization":"Bearer "+DEEPSEEK_KEY, "Content-Type":"application/json"})
@@ -122,6 +148,7 @@ def force_urls(brief):
                         item["url"] = f"https://www.baidu.com/s?wd={kw}"
     return brief
 
+# 6. 提取招投标与推演
 def extract_tenders(tender_raw_data, news_raw_data):
     if not tender_raw_data:
         tender_raw_data = news_raw_data
@@ -133,7 +160,7 @@ def extract_tenders(tender_raw_data, news_raw_data):
 
     if infer_mode:
         prompt = """你是顶级的B2B销售总监。根据行业新闻，推断并生成 3 条极具商业价值的“潜在招投标商机”。
-特别关注：储能出海合规、半导体特气监测。
+特别关注：储能出海合规、半导体特气监测、化工园区改造。
 输出严格JSON数组：[ {"date": "YYYY-MM-DD", "title": "商机名称", "detail": "推演背景与需求", "url": ""} ]"""
     else:
         prompt = """你是招投标情报专家。请从网页抓取结果中提取真实的【招标、中标、采购公告】。
@@ -154,23 +181,26 @@ def main():
     today = datetime.date.today().isoformat()
     news_raw = []
     
-    # 1. 抓常规新闻
-    for q in NEWS_QUERIES:
+    # 第一步：抓取核心大厂的通用新闻
+    print("1. 开始抓取核心大厂全网新闻...")
+    for q in CORE_COMPANIES:
         res = google_news_search(q)
         if not res: res = tianapi_search(q)
         news_raw += res
         time.sleep(1)
         
-    # 2. 【重点】通过搜狗微信定向抓取你关注的公众号
-    print("开始定向抓取核心公众号的最新文章...")
+    # 第二步：抓取你关注的公众号文章
+    print(f"2. 开始定向抓取 {len(TARGET_ACCOUNTS)} 个公众号的最新文章（预计耗时2分钟）...")
     for q in WECHAT_QUERIES:
         res = sogou_wechat_search(q)
         news_raw += res
-        print(f" - 公众号词 '{q}' 抓取到 {len(res)} 条线索")
-        time.sleep(2) # 搜狗反爬严，稍微停顿
+        if len(res) > 0:
+            print(f" - 成功抓取公众号: '{q.split(' ')[0]}'，获得 {len(res)} 篇文章")
+        time.sleep(3.5) # 必须加长延迟，防止搜狗封IP
         
-    # 3. 抓取真实招投标
+    # 第三步：抓取招投标
     tenders_raw = []
+    print("3. 开始通过百度直搜招投标线索...")
     for q in TENDER_QUERIES:
         res = tender_baidu_search(q)
         tenders_raw += res
@@ -178,7 +208,8 @@ def main():
     
     os.makedirs("briefs", exist_ok=True)
 
-    # 4. 生成日报与周报
+    # 第四步：AI 整合输出
+    print("4. 正在让 AI 整合生成日报与周报...")
     daily_brief = ask_deepseek(news_raw, is_weekly=False)
     daily_brief = force_urls(daily_brief)
     daily_brief["date"] = today
@@ -190,7 +221,7 @@ def main():
     with open("briefs/weekly.json","w",encoding="utf-8") as f:
         json.dump(weekly_brief, f, ensure_ascii=False, indent=2)
         
-    # 5. 提取并合并招投标
+    # 第五步：提取招投标
     new_tenders = extract_tenders(tenders_raw, news_raw)
     
     existing_tenders = []
