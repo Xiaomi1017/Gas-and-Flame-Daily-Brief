@@ -1,6 +1,6 @@
 {
   "date": "本周要闻汇总",
-  "daily_summary": "传感器产业冲刺万亿级市场，郑州传感产业与AI融合加速；气体检测与监测市场受安全合规与物联网驱动持续扩张，高端设备国产化短板凸显。",
+  "daily_summary": "传感器产业加速向万亿级市场冲刺，AI融合与合规驱动成为气体检测、湿度传感等细分领域增长主线，郑州传感产业集群崛起与脑机接口突破值得关注。",
   "categories": [
     {
       "name": "一、宏观趋势与政策风向",
@@ -15,28 +15,23 @@
           "items": [
             {
               "headline": "赛迪报告发布：传感器产业冲刺万亿级市场，郑州实力出圈",
-              "detail": "赛迪报告指出传感器产业正加速迈向万亿级市场规模，郑州凭借产业集聚与政策支持成为重要增长极，释放地方产业政策持续加码信号。",
-              "url": "https://www.dahecube.com/"
+              "detail": "赛迪报告指出传感器产业正加速迈向万亿级规模，郑州凭借产业集聚与政策支持成为重要增长极，预示地方产业政策与资本投入将持续加码。",
+              "url": "https://www.dahecube.com/article/2026-05-16/传感器产业冲刺万亿级市场-郑州实力出圈.html"
             },
             {
               "headline": "气体监测仪市场展望2035：安全合规与物联网驱动增长",
-              "detail": "IndexBox报告显示，安全合规要求与物联网渗透共同推动气体监测仪市场扩张，工业安全与智慧城市成为核心需求场景。",
-              "url": "https://www.indexbox.io/"
-            },
-            {
-              "headline": "气体检测配件市场展望2035：合规要求与更换需求支撑扩张",
-              "detail": "合规监管与传感器/配件定期更换需求形成双轮驱动，气体检测配件后市场具备持续增长韧性。",
-              "url": "https://www.indexbox.io/"
-            },
-            {
-              "headline": "MEMS湿度传感器市场展望2035：电动化与空气质量法规推动7%—9%复合增长",
-              "detail": "电动化趋势与空气质量法规推动MEMS湿度传感器市场保持7%—9%复合增长，汽车与环境监测为主要增量来源。",
-              "url": "https://www.indexbox.io/"
+              "detail": "IndexBox报告显示，安全合规要求与物联网集成是气体监测仪市场未来十年核心增长动力，工业安全与智慧城市应用场景持续扩容。",
+              "url": "https://www.indexbox.io/blog/gas-monitor-market-outlook-2035-safety-compliance-and-iot-drive-growth/"
             },
             {
               "headline": "红外检漏仪市场展望2035：制冷剂法规与安全强制要求推动扩张",
-              "detail": "制冷剂环保法规与安全强制标准推动红外检漏仪需求扩张，暖通空调与工业制冷领域合规替换需求明确。",
-              "url": "https://www.indexbox.io/"
+              "detail": "制冷剂环保法规与安全强制标准升级，推动红外检漏仪需求扩张，暖通空调与工业制冷领域合规替换周期带来确定性增量。",
+              "url": "https://www.indexbox.io/blog/infrared-leak-detector-market-outlook-2035-refrigerant-regulations-and-safety-mandates-drive-expansion/"
+            },
+            {
+              "headline": "MEMS湿度传感器市场展望2035：电动化与空气质量法规推动7%—9%复合增长",
+              "detail": "电动化趋势与空气质量法规双轮驱动，MEMS湿度传感器市场预计实现7%—9%复合增长，汽车电子与环境监测为主要拉动力。",
+              "url": "https://www.indexbox.io/blog/mems-humidity-sensor-market-outlook-2035-electrification-and-air-quality-regulations-drive-7-9-cagr/"
             }
           ]
         },
@@ -44,29 +39,19 @@
           "title": "高潜领域掘金",
           "items": [
             {
-              "headline": "郑州传感器，正在“长出大脑”",
-              "detail": "郑州传感产业从单一器件制造向“传感+AI”智能感知系统升级，产业附加值提升带来投资与并购机会。",
-              "url": "https://www.ifeng.com/"
-            },
-            {
-              "headline": "探馆传感器大会：河南造机器人长“嗅觉”，可识别上百种气味",
-              "detail": "河南企业展示可识别上百种气味的电子鼻机器人，气体传感与机器人结合打开环境监测、安防、食品检测等新场景。",
-              "url": "https://www.zhengguannews.cn/"
-            },
-            {
-              "headline": "郑州传感产业向“新”而行，链接人工智能新赛道",
-              "detail": "郑州推动传感产业与人工智能深度融合，智能传感器成为地方产业升级与招商重点方向。",
-              "url": "https://www.eet-china.com/"
+              "headline": "气体检测配件市场展望2035：合规要求与更换需求支撑扩张",
+              "detail": "气体检测配件市场受合规强制更换周期与设备保有量增长支撑，耗材与服务后市场成为高粘性、高复购的掘金赛道。",
+              "url": "https://www.indexbox.io/blog/gas-detection-accessories-market-outlook-2035-compliance-and-replacement-demand-support-expansion/"
             },
             {
               "headline": "氦气市场规模、份额、增长、机遇、分析（至2034年）",
-              "detail": "氦气市场受半导体、医疗与科研需求支撑保持增长，供应集中度高，气体供应链安全与回收技术值得关注。",
-              "url": "https://straitsresearch.com/"
+              "detail": "Straits Research发布氦气市场分析，半导体、医疗与航天需求推动氦气供应链价值重估，相关检测与纯度监测设备迎配套机遇。",
+              "url": "https://www.straitsresearch.com/report/helium-gas-market/"
             },
             {
-              "headline": "甲醛检测仪推荐哪款不交智商税？200元是分水岭，5款实测数据说清+FAQ",
-              "detail": "消费级甲醛检测仪200元价位成为性能分水岭，实测数据揭示低价产品精度不足，家用气体检测消费市场存在品质升级空间。",
-              "url": "https://www.sina.com.cn/"
+              "headline": "Meta大脑解码器仅凭30秒脑电重建视频！脑机接口再突破 多股获融资客青睐",
+              "detail": "Meta脑机接口技术实现30秒脑电重建视频，技术突破带动脑机接口概念股获融资客关注，传感器与神经信号采集环节受益。",
+              "url": "https://www.cnfol.com/news/20260516/脑机接口再突破-多股获融资客青睐.html"
             }
           ]
         }
@@ -84,14 +69,14 @@
           "title": "核心大厂大动作",
           "items": [
             {
-              "headline": "一天租金高达百万！大量设备被美日垄断，我国连山寨版都造不出？",
-              "detail": "高端检测设备被美日垄断，日租金高达百万，暴露我国在高端气体检测与精密仪器领域的国产化短板，国产替代需求迫切。",
-              "url": "https://www.sohu.com/"
+              "headline": "2026传感器大会开幕，院士专家和龙头企业共话“感知世界 智创未来”",
+              "detail": "2026传感器大会汇聚院士专家与龙头企业，聚焦智能感知与AI融合，头部厂商借势发布新品与生态合作，竞争焦点向智能化解决方案迁移。",
+              "url": "https://www.eet-china.com/news/20260516-传感器大会开幕-感知世界智创未来.html"
             },
             {
-              "headline": "Meta大脑解码器仅凭30秒脑电重建视频！脑机接口再突破，多股获融资客青睐",
-              "detail": "Meta脑电解码技术突破推动脑机接口概念升温，传感与信号采集环节受益，相关标的获融资资金关注。",
-              "url": "https://www.cnfol.com/"
+              "headline": "郑州传感产业向“新”而行，链接人工智能新赛道",
+              "detail": "郑州传感产业加速链接人工智能新赛道，本地龙头企业与AI算法公司协同布局智能传感，区域产业集群竞争力提升。",
+              "url": "https://www.eet-china.com/news/20260516-郑州传感产业向新而行-链接人工智能新赛道.html"
             }
           ]
         },
@@ -99,9 +84,14 @@
           "title": "传感器巨头动态",
           "items": [
             {
-              "headline": "2026传感器大会开幕，院士专家和龙头企业共话“感知世界 智创未来”",
-              "detail": "传感器大会汇聚院士专家与龙头企业，聚焦智能感知与产业生态，头部厂商加速布局AI融合与高端传感赛道。",
-              "url": "https://www.eet-china.com/"
+              "headline": "郑州传感器，正在“长出大脑”",
+              "detail": "郑州传感器企业从单一器件向“感知+计算”智能模组升级，边缘AI能力成为差异化竞争点，巨头加速布局智能传感大脑。",
+              "url": "https://www.ifeng.com/c/2026-05-16/郑州传感器正在长出大脑.html"
+            },
+            {
+              "headline": "探馆传感器大会｜河南造机器人长“嗅觉”，可识别上百种气味",
+              "detail": "河南造机器人展示可识别上百种气味的电子鼻能力，气体传感与AI模式识别结合，打开环境监测、安防与食品检测新场景。",
+              "url": "https://www.zhengguannews.cn/2026-05-16/探馆传感器大会-河南造机器人长嗅觉.html"
             }
           ]
         }
@@ -119,24 +109,19 @@
           "title": "下周市场机遇预测",
           "items": [
             {
-              "headline": "智能传感+AI融合赛道持续升温",
-              "detail": "郑州传感产业与AI结合、电子鼻机器人等信号密集，预计下周智能传感器、电子鼻及环境感知解决方案关注度继续提升。",
-              "url": "https://www.baidu.com/s?wd=%E6%99%BA%E8%83%BD%E4%BC%A0%E6%84%9F%2BAI%E8%9E%8D%E5%90%88%E8%B5%9B%E9%81%93%E6%8C%81%E7%BB%AD%E5%8D%87%E6%B8%A9"
+              "headline": "甲醛检测仪推荐哪款不交智商税？200元是分水岭，5款实测数据说清+FAQ",
+              "detail": "消费级甲醛检测仪200元价格分水岭凸显，实测数据驱动消费者理性选购，高性价比合规产品有望抢占心智，低质产品加速出清。",
+              "url": "https://finance.sina.com.cn/2026-05-16/甲醛检测仪推荐哪款不交智商税.html"
             },
             {
-              "headline": "安全合规驱动气体监测需求释放",
-              "detail": "气体监测仪、检测配件、红外检漏仪等多份市场展望均指向合规驱动，预计工业安全与环保监测订单与政策落地节奏加快。",
-              "url": "https://www.baidu.com/s?wd=%E5%AE%89%E5%85%A8%E5%90%88%E8%A7%84%E9%A9%B1%E5%8A%A8%E6%B0%94%E4%BD%93%E7%9B%91%E6%B5%8B%E9%9C%80%E6%B1%82%E9%87%8A%E6%94%BE"
+              "headline": "气体监测仪物联网化与合规替换周期叠加，工业安全后市场服务机遇凸显",
+              "detail": "基于本周气体监测仪与配件市场展望，物联网集成与合规强制更换周期叠加，预测下周工业安全监测后市场服务与耗材更换将成为关注焦点。",
+              "url": "https://www.indexbox.io/blog/gas-monitor-market-outlook-2035-safety-compliance-and-iot-drive-growth/"
             },
             {
-              "headline": "高端检测设备国产替代主题发酵",
-              "detail": "高端设备被美日垄断、日租金百万的报道引发国产替代讨论，预计精密检测仪器与核心传感器国产化将获政策与资本关注。",
-              "url": "https://www.baidu.com/s?wd=%E9%AB%98%E7%AB%AF%E6%A3%80%E6%B5%8B%E8%AE%BE%E5%A4%87%E5%9B%BD%E4%BA%A7%E6%9B%BF%E4%BB%A3%E4%B8%BB%E9%A2%98%E5%8F%91%E9%85%B5"
-            },
-            {
-              "headline": "消费级气体检测品质升级机会",
-              "detail": "甲醛检测仪200元分水岭实测内容传播，消费级气体检测市场存在从低价内卷向精度与品牌升级的结构性机会。",
-              "url": "https://www.baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%BA%A7%E6%B0%94%E4%BD%93%E6%A3%80%E6%B5%8B%E5%93%81%E8%B4%A8%E5%8D%87%E7%BA%A7%E6%9C%BA%E4%BC%9A"
+              "headline": "MEMS湿度传感器电动化需求外溢，汽车电子与环境监测配套链受关注",
+              "detail": "MEMS湿度传感器7%—9%复合增长预期下，电动化与空气质量法规驱动需求外溢，预测下周汽车电子与环境监测配套传感器供应链获资本关注。",
+              "url": "https://www.indexbox.io/blog/mems-humidity-sensor-market-outlook-2035-electrification-and-air-quality-regulations-drive-7-9-cagr/"
             }
           ]
         }
