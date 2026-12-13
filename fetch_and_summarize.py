@@ -1,5 +1,6 @@
 import os, json, re, datetime, time
 import urllib.request, urllib.parse
+import xml.etree.ElementTree as ET
 
 TIANAPI_KEY = os.environ.get("TIANAPI_KEY","")
 DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY","")
@@ -15,20 +16,47 @@ QUERIES = [
     "盟莆安 气体检测", "船舶 气体检测"
 ]
 
+# ================= 1. Google News RSS 抓取 (优先) =================
+def google_news_search(q):
+    # 加上 when:7d 限制只搜最近7天的最新新闻，hl/gl/ceid 保证中文和国内相关
+    url = f"https://news.google.com/rss/search?q={urllib.parse.quote(q + ' when:7d')}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            xml_data = r.read()
+            root = ET.fromstring(xml_data)
+            items = []
+            for item in root.findall('.//item')[:5]: # 每个词取前5条
+                title = item.find('title').text if item.find('title') is not None else ""
+                link = item.find('link').text if item.find('link') is not None else ""
+                desc = item.find('description').text if item.find('description') is not None else ""
+                # 简单去除描述里的 HTML 标签
+                if desc:
+                    desc = re.sub('<[^<]+>', '', desc)[:200]
+                items.append({"title": title, "link": link, "snippet": desc})
+            return items
+    except Exception as e:
+        print(f"Google News 抓取失败 {q}: {e}")
+        return []
+
+# ================= 2. 天行数据抓取 (兜底) =================
 def tianapi_search(q):
     url = "https://apis.tianapi.com/generalnews/index?" + urllib.parse.urlencode({
         "key": TIANAPI_KEY, "word": q, "num": 5
     })
     try:
-        with urllib.request.urlopen(url, timeout=30) as r:
+        with urllib.request.urlopen(url, timeout=20) as r:
             data = json.loads(r.read())
             if data.get("code") != 200: return []
             return [{"title": n.get("title",""), "link": n.get("url",""), "snippet": n.get("description","")} for n in data.get("result", {}).get("list", [])]
-    except Exception:
+    except Exception as e:
+        print(f"天行数据抓取失败 {q}: {e}")
         return []
 
+# ================= 3. AI 总结与处理 =================
 def ask_deepseek(raw_data, is_weekly):
     if not raw_data:
+        print("警告：双源均未抓取到新闻，启用 AI 兜底生成。")
         raw_data = [{"title": "系统提示：今日无新动态，请基于行业常识生成趋势洞察。", "link": "", "snippet": ""}]
 
     if is_weekly:
@@ -93,14 +121,12 @@ def ask_deepseek(raw_data, is_weekly):
     txt = re.sub(r"```$","",txt).strip()
     return json.loads(txt)
 
-# 【终极防线】：强制补齐所有缺失的 URL
 def force_urls(brief):
     if "categories" in brief:
         for cat in brief["categories"]:
             for sec in cat["sections"]:
                 for item in sec["items"]:
                     if not item.get("url"):
-                        # 如果 AI 忘了给链接，自动用标题生成一个百度搜索链接
                         kw = urllib.parse.quote(item.get("headline", "气体探测"))
                         item["url"] = f"https://www.baidu.com/s?wd={kw}"
     return brief
@@ -127,29 +153,40 @@ def extract_tenders(raw_data):
     except:
         return []
 
+# ================= 4. 主程序 =================
 def main():
     today = datetime.date.today().isoformat()
     raw = []
+    
+    print("开始抓取新闻...")
     for q in QUERIES:
-        raw += tianapi_search(q)
-        time.sleep(1)
+        # 优先尝试 Google News
+        res = google_news_search(q)
+        if not res:
+            # 如果 Google 没抓到，用天行数据兜底
+            print(f" - Google 未找到 '{q}'，切换天行数据兜底")
+            res = tianapi_search(q)
+        else:
+            print(f" - Google 成功抓取 '{q}' ({len(res)}条)")
+            
+        raw += res
+        time.sleep(1) # 礼貌延迟
+    
+    print(f"共抓取到 {len(raw)} 条原始新闻，开始生成 AI 简报...")
     
     os.makedirs("briefs", exist_ok=True)
 
-    # 1. 生成当日简报，并强制补链
     daily_brief = ask_deepseek(raw, is_weekly=False)
-    daily_brief = force_urls(daily_brief)  # <--- 强制补链
+    daily_brief = force_urls(daily_brief)
     daily_brief["date"] = today
     with open(f"briefs/{today}.json","w",encoding="utf-8") as f:
         json.dump(daily_brief, f, ensure_ascii=False, indent=2)
 
-    # 2. 生成一周汇总，并强制补链
     weekly_brief = ask_deepseek(raw, is_weekly=True)
-    weekly_brief = force_urls(weekly_brief) # <--- 强制补链
+    weekly_brief = force_urls(weekly_brief)
     with open("briefs/weekly.json","w",encoding="utf-8") as f:
         json.dump(weekly_brief, f, ensure_ascii=False, indent=2)
         
-    # 3. 提取并合并招投标信息
     new_tenders = extract_tenders(raw)
     existing_tenders = []
     tenders_path = "briefs/tenders.json"
@@ -172,7 +209,6 @@ def main():
     with open(tenders_path, "w", encoding="utf-8") as f:
         json.dump(valid_tenders, f, ensure_ascii=False, indent=2)
 
-    # 4. 更新日期索引
     idx_path = "briefs/index.json"
     dates = []
     if os.path.exists(idx_path):
@@ -180,6 +216,7 @@ def main():
     if today not in dates: dates.append(today)
     dates = sorted(set(dates), reverse=True)
     with open(idx_path,"w") as f: json.dump(dates, f, ensure_ascii=False)
+    print("任务完成！")
 
 if __name__ == "__main__":
     main()
