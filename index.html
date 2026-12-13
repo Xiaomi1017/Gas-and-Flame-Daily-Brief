@@ -7,53 +7,48 @@
 <style>
   :root { --primary: #2563eb; --bg: #f4f6f8; --text: #1e293b; --muted: #64748b; }
   body { font-family: -apple-system, "PingFang SC", sans-serif; background: var(--bg); margin: 0; padding: 0; color: var(--text); }
+  .header { background: linear-gradient(135deg, #1e3a8a, #3b82f6); color: #fff; padding: 20px 16px; text-align: center; border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; }
+  .header h1 { margin: 0; font-size: 22px; font-weight: 800; }
+  .header p { margin: 8px 0 0; font-size: 12px; background: rgba(255,255,255,0.2); display: inline-block; padding: 4px 12px; border-radius: 20px; }
   
-  .header { background: linear-gradient(135deg, #1e3a8a, #3b82f6); color: #fff; padding: 20px 16px; text-align: center; border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
-  .header h1 { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: 1px; }
-  .header p { margin: 8px 0 0; font-size: 12px; opacity: 0.8; background: rgba(255,255,255,0.2); display: inline-block; padding: 4px 12px; border-radius: 20px; }
-
-  .tabs { display: flex; justify-content: space-around; background: #fff; padding: 10px 8px; position: sticky; top: 0; z-index: 100; box-shadow: 0 1px 3px rgba(0,0,0,0.05); margin: 0 12px; border-radius: 12px; margin-top: -15px; overflow-x: auto; }
-  .tab { font-size: 14px; font-weight: 600; color: var(--muted); padding: 8px 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; border-bottom: 3px solid transparent; white-space: nowrap; }
+  .tabs { display: flex; background: #fff; padding: 10px 8px; position: sticky; top: 0; z-index: 100; margin: 0 12px; border-radius: 12px; margin-top: -15px; overflow-x: auto; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+  .tab { font-size: 14px; font-weight: 600; color: var(--muted); padding: 8px 12px; border-radius: 8px; cursor: pointer; white-space: nowrap; border-bottom: 3px solid transparent; }
   .tab.active { color: var(--primary); border-bottom-color: var(--primary); }
 
   #content { padding: 16px; max-width: 800px; margin: 0 auto; }
-  
-  .summary-card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); border-left: 4px solid var(--primary); }
-  .summary-card h3 { margin: 0 0 8px; font-size: 15px; color: var(--primary); display: flex; align-items: center; }
-  .summary-card p { margin: 0; font-size: 14px; line-height: 1.6; color: #334155; }
+  .summary-card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 16px; border-left: 4px solid var(--primary); box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+  .summary-card h3 { margin: 0 0 8px; font-size: 15px; color: var(--primary); }
+  .summary-card p { margin: 0; font-size: 14px; line-height: 1.6; }
 
-  .section-title { display: flex; align-items: center; font-size: 16px; font-weight: 800; margin: 24px 0 12px; color: #0f172a; }
+  .section-title { display: flex; align-items: center; font-size: 16px; font-weight: 800; margin: 24px 0 12px; }
   .section-title .icon { width: 24px; height: 24px; border-radius: 6px; display: inline-flex; justify-content: center; align-items: center; margin-right: 8px; font-size: 14px; color: #fff; }
-  .icon.blue { background: #3b82f6; } .icon.orange { background: #f59e0b; } .icon.green { background: #10b981; } .icon.purple { background: #8b5cf6; } .icon.red { background: #ef4444; }
+  .icon.blue { background: #3b82f6; } .icon.orange { background: #f59e0b; } .icon.green { background: #10b981; } .icon.purple { background: #8b5cf6; }
 
-  .card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); font-size: 14px; line-height: 1.7; color: #334155; }
-  
+  .card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); font-size: 14px; line-height: 1.7; }
   .table-wrap { overflow-x: auto; }
   table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 300px; }
-  th { background: #f1f5f9; color: #475569; text-align: left; padding: 10px; font-weight: 600; }
+  th { background: #f1f5f9; text-align: left; padding: 10px; }
   td { padding: 10px; border-bottom: 1px solid #e2e8f0; }
-  tr:last-child td { border-bottom: none; }
 
   .data-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
   .data-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; }
   .data-box .val { font-size: 18px; font-weight: 800; color: var(--primary); }
-  .data-box .val.up { color: #ef4444; }
   .data-box .lbl { font-size: 12px; color: var(--muted); margin-top: 4px; }
 
-  .brand-group { margin-bottom: 16px; background: #fff; border-radius: 10px; padding: 14px; box-shadow: 0 1px 4px rgba(0,0,0,0.03); }
-  .brand-group:last-child { margin-bottom: 0; }
-  .brand-header { display: flex; align-items: center; margin-bottom: 8px; font-weight: 700; font-size: 14px; color: #1e293b; }
+  .brand-group { background: #fff; border-radius: 10px; padding: 14px; margin-bottom: 12px; box-shadow: 0 1px 4px rgba(0,0,0,0.03); }
+  .brand-header { display: flex; align-items: center; margin-bottom: 8px; font-weight: 700; font-size: 14px; }
   .tag { font-size: 11px; padding: 2px 6px; border-radius: 4px; margin-left: 8px; font-weight: normal; }
-  .tag.cn { background: #fee2e2; color: #b91c1c; }
-  .tag.global { background: #e0f2fe; color: #0369a1; }
+  .tag.cn { background: #fee2e2; color: #b91c1c; } .tag.global { background: #e0f2fe; color: #0369a1; }
   .brand-items { margin: 0; padding-left: 18px; font-size: 13px; color: #475569; line-height: 1.6; }
-  .brand-items li { margin-bottom: 4px; }
 
   .v-segment { border-radius: 12px; overflow: hidden; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
   .v-header { padding: 12px 16px; font-weight: 700; color: #fff; font-size: 15px; display: flex; align-items: center; gap: 8px; }
-  .v-body { background: #fff; padding: 16px; font-size: 13px; color: #334155; line-height: 1.7; }
-  .v-body li { margin-bottom: 6px; }
+  .v-body { background: #fff; padding: 16px; font-size: 13px; line-height: 1.7; }
 
+  .tender-item { background: #fff; padding: 16px; border-radius: 10px; margin-bottom: 12px; border-left: 4px solid #f59e0b; box-shadow: 0 1px 4px rgba(0,0,0,0.03); }
+  .tender-date { font-size: 12px; color: #f59e0b; font-weight: 700; margin-bottom: 4px; }
+  .tender-title { font-size: 15px; font-weight: 700; margin-bottom: 6px; line-height: 1.4; }
+  .tender-detail { font-size: 13px; color: #555; line-height: 1.5; }
   .footer { text-align: center; padding: 20px; color: #94a3b8; font-size: 12px; }
 </style>
 </head>
@@ -69,12 +64,14 @@
   <div class="tab" onclick="switchTab(1)">火焰探测</div>
   <div class="tab" onclick="switchTab(2)">垂直领域</div>
   <div class="tab" onclick="switchTab(3)">气体及火焰传感器</div>
+  <div class="tab" onclick="switchTab(4)">📋 招投标商机</div>
+  <div class="tab" onclick="switchTab(5)">📈 战略复盘周报</div>
 </div>
 
 <div id="content">
-  <div class="summary-card">
-    <h3>📰 今日要闻</h3>
-    <p id="summaryText">正在加载核心洞察...</p>
+  <div class="summary-card" id="summaryCard">
+    <h3 id="summaryTitle">📰 今日要闻</h3>
+    <p id="summaryText">正在加载...</p>
   </div>
   <div id="categoryContent"></div>
 </div>
@@ -84,7 +81,9 @@
 </div>
 
 <script>
-let globalData = null;
+let globalDaily = null;
+let globalWeekly = null;
+let globalTenders = null;
 
 async function init() {
   const today = new Date().toISOString().slice(0,10);
@@ -92,41 +91,116 @@ async function init() {
   document.getElementById('footerDate').innerText = `数据截至 ${today}`;
 
   try {
-    const r = await fetch(`./briefs/${today}.json?t=` + new Date().getTime());
-    if(!r.ok) throw new Error();
-    globalData = await r.json();
+    const rDaily = await fetch(`./briefs/${today}.json?t=` + new Date().getTime());
+    if(rDaily.ok) globalDaily = await rDaily.json();
     
-    if(globalData.daily_summary) {
-      document.getElementById('summaryText').innerText = globalData.daily_summary;
-    }
+    const rWeekly = await fetch(`./briefs/weekly.json?t=` + new Date().getTime());
+    if(rWeekly.ok) globalWeekly = await rWeekly.json();
     
-    // 【修复记忆功能】读取上次停留的标签
+    const rTenders = await fetch(`./briefs/tenders.json?t=` + new Date().getTime());
+    if(rTenders.ok) globalTenders = await rTenders.json();
+
     let savedTab = parseInt(localStorage.getItem('currentTabIndex')) || 0;
-    if(savedTab >= globalData.categories.length) savedTab = 0;
     switchTab(savedTab);
 
   } catch(e) {
-    document.getElementById('summaryText').innerText = "暂无今日数据，请检查后台运行日志。";
+    document.getElementById('summaryText').innerText = "暂无数据，请检查后台运行日志。";
   }
 }
 
 function switchTab(index) {
-  // 【修复记忆功能】保存当前点击的标签
   localStorage.setItem('currentTabIndex', index);
-
   const tabs = document.querySelectorAll('.tab');
   tabs.forEach(t => t.classList.remove('active'));
   if(tabs[index]) tabs[index].classList.add('active');
-  renderCategory(index);
-}
 
-function renderCategory(index) {
-  if(!globalData || !globalData.categories || !globalData.categories[index]) {
-    document.getElementById('categoryContent').innerHTML = '<div class="card">该板块暂无数据</div>';
+  const summaryCard = document.getElementById('summaryCard');
+  
+  // 【招投标页】
+  if(index === 4) {
+    summaryCard.style.display = 'none';
+    renderTenders();
+    return;
+  }
+  
+  // 【战略复盘周报页】（全新修复）
+  if(index === 5) {
+    summaryCard.style.display = 'block';
+    document.getElementById('summaryTitle').innerText = "📈 本周核心战略洞察";
+    
+    if(globalWeekly && globalWeekly.daily_summary) {
+      document.getElementById('summaryText').innerText = globalWeekly.daily_summary;
+      renderFullWeekly();
+    } else {
+      document.getElementById('summaryText').innerText = "本周数据仍在生成中...";
+      document.getElementById('categoryContent').innerHTML = '<div class="card">暂无周报数据。</div>';
+    }
     return;
   }
 
-  const cat = globalData.categories[index];
+  // 【日报的4个板块】
+  summaryCard.style.display = 'block';
+  document.getElementById('summaryTitle').innerText = "📰 今日要闻";
+  if(globalDaily && globalDaily.daily_summary) {
+    document.getElementById('summaryText').innerText = globalDaily.daily_summary;
+  }
+  renderCategoryData(globalDaily, index);
+}
+
+function renderTenders() {
+  const content = document.getElementById('categoryContent');
+  if(!globalTenders || globalTenders.length === 0) {
+    content.innerHTML = '<div class="card">暂无招投标信息。</div>';
+    return;
+  }
+  let html = '<div class="section-title"><span class="icon orange">📋</span> 招投标商机（近3个月）</div>';
+  globalTenders.forEach(t => {
+    html += `<div class="tender-item">
+      <div class="tender-date">📅 发布日期：${t.date || '未知'}</div>
+      <div class="tender-title">${t.title}</div>
+      <div class="tender-detail">${t.detail}</div>
+      ${t.url ? `<div style="margin-top:8px"><a href="${t.url}" target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;">查看详情 ↗</a></div>` : ''}
+    </div>`;
+  });
+  content.innerHTML = html;
+}
+
+// 【新增函数】专门平铺渲染周报的所有大块
+function renderFullWeekly() {
+  const content = document.getElementById('categoryContent');
+  let html = '';
+  
+  if(globalWeekly.categories) {
+    globalWeekly.categories.forEach(cat => {
+      html += `<div class="section-title" style="color:#1e3a8a; font-size:18px; border-bottom:2px solid #e2e8f0; padding-bottom:8px; margin-top:30px;">${cat.name}</div>`;
+      
+      if (cat.sections && cat.sections.length > 0) {
+        cat.sections.forEach(sec => {
+          if (sec.items && sec.items.length > 0) {
+            html += `<div class="card" style="padding-bottom:0;">`;
+            html += `<h4 style="margin:0 0 12px 0; color:#3b82f6; font-size:15px;">▎${sec.title}</h4>`;
+            sec.items.forEach(it => {
+              html += `<div style="margin-bottom:12px; border-bottom:1px dashed #f1f5f9; padding-bottom:10px;">
+                <b style="font-size:14px; color:#1e293b;">${it.headline}</b><br>
+                <span style="color:#475569; font-size:13px; line-height:1.6; display:inline-block; margin-top:4px;">${it.detail}</span>
+              </div>`;
+            });
+            html += `</div>`;
+          }
+        });
+      }
+    });
+  }
+  content.innerHTML = html;
+}
+
+// 渲染日报的子板块
+function renderCategoryData(dataObj, catIndex) {
+  if(!dataObj || !dataObj.categories || !dataObj.categories[catIndex]) {
+    document.getElementById('categoryContent').innerHTML = '<div class="card">该板块暂无数据</div>';
+    return;
+  }
+  const cat = dataObj.categories[catIndex];
   let html = '';
 
   if(cat.name === "垂直领域" && cat.segments) {
@@ -143,45 +217,27 @@ function renderCategory(index) {
   }
 
   if(cat.market_overview) {
-    html += `<div class="section-title"><span class="icon green">📊</span> 市场概况</div>`;
-    html += `<div class="card">${cat.market_overview}</div>`;
+    html += `<div class="section-title"><span class="icon green">📊</span> 市场概况</div><div class="card">${cat.market_overview}</div>`;
   }
-
   if(cat.policies && cat.policies.length > 0) {
-    html += `<div class="section-title"><span class="icon orange">📜</span> 政策标准</div>`;
-    html += `<div class="card table-wrap"><table><tr><th>标准</th><th>状态</th><th>关键内容</th></tr>`;
-    cat.policies.forEach(p => {
-      html += `<tr><td><b>${p.standard}</b></td><td>${p.status}</td><td>${p.content}</td></tr>`;
-    });
+    html += `<div class="section-title"><span class="icon orange">📜</span> 政策标准</div><div class="card table-wrap"><table><tr><th>标准</th><th>状态</th><th>内容</th></tr>`;
+    cat.policies.forEach(p => { html += `<tr><td><b>${p.standard}</b></td><td>${p.status}</td><td>${p.content}</td></tr>`; });
     html += `</table></div>`;
   }
-
   if(cat.market_data && cat.market_data.length > 0) {
-    html += `<div class="section-title"><span class="icon blue">📈</span> 市场数据</div>`;
-    html += `<div class="card"><div class="data-grid">`;
-    cat.market_data.forEach(d => {
-      html += `<div class="data-box">
-        <div class="val ${d.trend === 'up' ? 'up' : ''}">${d.value}</div>
-        <div class="lbl">${d.label}</div>
-      </div>`;
-    });
+    html += `<div class="section-title"><span class="icon blue">📈</span> 市场数据</div><div class="card"><div class="data-grid">`;
+    cat.market_data.forEach(d => { html += `<div class="data-box"><div class="val">${d.value}</div><div class="lbl">${d.label}</div></div>`; });
     html += `</div></div>`;
   }
-
   if(cat.products && cat.products.length > 0) {
     html += `<div class="section-title"><span class="icon purple">📦</span> 产品更新动态</div>`;
-    html += `<div class="card" style="background:transparent; box-shadow:none; padding:0;">`;
     cat.products.forEach(prod => {
       const tagClass = prod.region === '国内' ? 'cn' : 'global';
-      html += `<div class="brand-group">
-        <div class="brand-header">${prod.brand} <span class="tag ${tagClass}">${prod.region}</span></div>
-        <ul class="brand-items">`;
+      html += `<div class="brand-group"><div class="brand-header">${prod.brand} <span class="tag ${tagClass}">${prod.region}</span></div><ul class="brand-items">`;
       prod.items.forEach(item => { html += `<li>${item}</li>`; });
       html += `</ul></div>`;
     });
-    html += `</div>`;
   }
-
   document.getElementById('categoryContent').innerHTML = html;
 }
 
