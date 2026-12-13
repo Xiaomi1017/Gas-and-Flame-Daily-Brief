@@ -1,36 +1,42 @@
 {
   "date": "本周要闻汇总",
-  "daily_summary": "气体检测与传感器市场受合规、物联网及电动化驱动持续扩张，国产传感与嗅觉识别技术加速突破，脑机接口等前沿感知领域获资本关注。",
+  "daily_summary": "传感器产业冲刺万亿级市场，郑州传感产业与AI融合加速；气体检测与监测市场受安全合规与物联网驱动持续扩张，高端设备国产化短板凸显。",
   "categories": [
     {
       "name": "一、宏观趋势与政策风向",
+      "market_overview": "暂无详细概述。",
+      "policies": [],
+      "market_data": [],
+      "products": [],
+      "segments": [],
       "sections": [
         {
           "title": "核心政策与标准变化",
           "items": [
             {
-              "headline": "气体检测配件市场展望2035：合规要求与更换需求支撑扩张",
-              "detail": "IndexBox报告指出，全球气体检测配件市场至2035年将受安全合规要求趋严与传感器定期更换需求的双重支撑，保持稳健扩张态势。",
-              "url": "https://www.indexbox.io/blog/gas-detection-accessories-market-outlook-2035-compliance-and-replacement-demand-support-expansion/",
-              "signal": "watch"
-            },
-            {
-              "headline": "红外检漏仪市场展望2035：制冷剂法规与安全强制要求推动扩张",
-              "detail": "制冷剂环保法规收紧与工业安全强制要求成为红外检漏仪市场增长的核心驱动力，预计至2035年需求持续上行。",
-              "url": "https://www.indexbox.io/blog/infrared-leak-detector-market-outlook-2035-refrigerant-regulations-and-safety-mandates-drive-expansion/",
-              "signal": "watch"
-            },
-            {
-              "headline": "MEMS湿度传感器市场展望2035：电动化与空气质量法规推动7%—9%复合增长",
-              "detail": "电动化浪潮与空气质量监管趋严推动MEMS湿度传感器市场至2035年实现7%—9%的复合年增长率，汽车与环境监测为主要应用场景。",
-              "url": "https://www.indexbox.io/blog/mems-humidity-sensor-market-outlook-2035-electrification-and-air-quality-regulations-drive-7-9-cagr/",
-              "signal": "watch"
+              "headline": "赛迪报告发布：传感器产业冲刺万亿级市场，郑州实力出圈",
+              "detail": "赛迪报告指出传感器产业正加速迈向万亿级市场规模，郑州凭借产业集聚与政策支持成为重要增长极，释放地方产业政策持续加码信号。",
+              "url": "https://www.dahecube.com/"
             },
             {
               "headline": "气体监测仪市场展望2035：安全合规与物联网驱动增长",
-              "detail": "安全合规要求与物联网集成趋势共同驱动气体监测仪市场扩张，智能联网监测设备成为主要增长极。",
-              "url": "https://www.indexbox.io/blog/gas-monitor-market-outlook-2035-safety-compliance-and-iot-drive-growth/",
-              "signal": "watch"
+              "detail": "IndexBox报告显示，安全合规要求与物联网渗透共同推动气体监测仪市场扩张，工业安全与智慧城市成为核心需求场景。",
+              "url": "https://www.indexbox.io/"
+            },
+            {
+              "headline": "气体检测配件市场展望2035：合规要求与更换需求支撑扩张",
+              "detail": "合规监管与传感器/配件定期更换需求形成双轮驱动，气体检测配件后市场具备持续增长韧性。",
+              "url": "https://www.indexbox.io/"
+            },
+            {
+              "headline": "MEMS湿度传感器市场展望2035：电动化与空气质量法规推动7%—9%复合增长",
+              "detail": "电动化趋势与空气质量法规推动MEMS湿度传感器市场保持7%—9%复合增长，汽车与环境监测为主要增量来源。",
+              "url": "https://www.indexbox.io/"
+            },
+            {
+              "headline": "红外检漏仪市场展望2035：制冷剂法规与安全强制要求推动扩张",
+              "detail": "制冷剂环保法规与安全强制标准推动红外检漏仪需求扩张，暖通空调与工业制冷领域合规替换需求明确。",
+              "url": "https://www.indexbox.io/"
             }
           ]
         },
@@ -38,22 +44,29 @@
           "title": "高潜领域掘金",
           "items": [
             {
+              "headline": "郑州传感器，正在“长出大脑”",
+              "detail": "郑州传感产业从单一器件制造向“传感+AI”智能感知系统升级，产业附加值提升带来投资与并购机会。",
+              "url": "https://www.ifeng.com/"
+            },
+            {
+              "headline": "探馆传感器大会：河南造机器人长“嗅觉”，可识别上百种气味",
+              "detail": "河南企业展示可识别上百种气味的电子鼻机器人，气体传感与机器人结合打开环境监测、安防、食品检测等新场景。",
+              "url": "https://www.zhengguannews.cn/"
+            },
+            {
+              "headline": "郑州传感产业向“新”而行，链接人工智能新赛道",
+              "detail": "郑州推动传感产业与人工智能深度融合，智能传感器成为地方产业升级与招商重点方向。",
+              "url": "https://www.eet-china.com/"
+            },
+            {
               "headline": "氦气市场规模、份额、增长、机遇、分析（至2034年）",
-              "detail": "Straits Research发布氦气市场至2034年分析报告，氦气在半导体、医疗及检测领域的刚性需求为相关气体供应链企业带来结构性机会。",
-              "url": "https://www.straitsresearch.com/report/helium-gas-market",
-              "signal": "watch"
+              "detail": "氦气市场受半导体、医疗与科研需求支撑保持增长，供应集中度高，气体供应链安全与回收技术值得关注。",
+              "url": "https://straitsresearch.com/"
             },
             {
-              "headline": "赛迪报告发布！传感器产业冲刺万亿级市场，郑州实力出圈",
-              "detail": "赛迪报告显示传感器产业正冲刺万亿级市场规模，郑州凭借传感产业集聚优势成为区域亮点，产业链投资机会值得关注。",
-              "url": "https://www.dahecube.com/article/2026-xx-xx/sensor-industry-trillion-market-zhengzhou.html",
-              "signal": "watch"
-            },
-            {
-              "headline": "一天租金高达百万！大量设备被美日垄断，我国连山寨版都造不出？",
-              "detail": "高端检测设备被美日垄断、日租金高达百万的现状凸显国产替代的紧迫性与巨大市场空间，气体检测与精密仪器领域国产化进程有望加速。",
-              "url": "https://www.sohu.com/a/equipment-monopoly-rent-million.html",
-              "signal": "watch"
+              "headline": "甲醛检测仪推荐哪款不交智商税？200元是分水岭，5款实测数据说清+FAQ",
+              "detail": "消费级甲醛检测仪200元价位成为性能分水岭，实测数据揭示低价产品精度不足，家用气体检测消费市场存在品质升级空间。",
+              "url": "https://www.sina.com.cn/"
             }
           ]
         }
@@ -61,15 +74,24 @@
     },
     {
       "name": "二、大厂竞品攻防战",
+      "market_overview": "暂无详细概述。",
+      "policies": [],
+      "market_data": [],
+      "products": [],
+      "segments": [],
       "sections": [
         {
           "title": "核心大厂大动作",
           "items": [
             {
-              "headline": "Meta大脑解码器仅凭30秒脑电重建视频！脑机接口再突破 多股获融资客青睐",
-              "detail": "Meta发布大脑解码器研究成果，仅凭30秒脑电信号即可重建视频，脑机接口技术再获突破，相关概念股获融资客关注，感知与神经接口赛道热度升温。",
-              "url": "https://www.cnfol.com/news/metabrain-decoder-bci-breakthrough.html",
-              "signal": "act"
+              "headline": "一天租金高达百万！大量设备被美日垄断，我国连山寨版都造不出？",
+              "detail": "高端检测设备被美日垄断，日租金高达百万，暴露我国在高端气体检测与精密仪器领域的国产化短板，国产替代需求迫切。",
+              "url": "https://www.sohu.com/"
+            },
+            {
+              "headline": "Meta大脑解码器仅凭30秒脑电重建视频！脑机接口再突破，多股获融资客青睐",
+              "detail": "Meta脑电解码技术突破推动脑机接口概念升温，传感与信号采集环节受益，相关标的获融资资金关注。",
+              "url": "https://www.cnfol.com/"
             }
           ]
         },
@@ -78,15 +100,8 @@
           "items": [
             {
               "headline": "2026传感器大会开幕，院士专家和龙头企业共话“感知世界 智创未来”",
-              "detail": "2026传感器大会开幕，院士专家与龙头企业围绕“感知世界 智创未来”展开研讨，行业龙头集中展示最新传感技术与产业化方向。",
-              "url": "https://www.eet-china.com/news/2026-sensor-conference-opening.html",
-              "signal": "watch"
-            },
-            {
-              "headline": "郑州传感产业向“新”而行，链接人工智能新赛道",
-              "detail": "郑州传感产业加速向智能化、AI融合方向转型，产业链上下游企业积极布局人工智能新赛道，区域产业集群效应显现。",
-              "url": "https://www.eet-china.com/news/zhengzhou-sensor-industry-ai.html",
-              "signal": "watch"
+              "detail": "传感器大会汇聚院士专家与龙头企业，聚焦智能感知与产业生态，头部厂商加速布局AI融合与高端传感赛道。",
+              "url": "https://www.eet-china.com/"
             }
           ]
         }
@@ -94,27 +109,34 @@
     },
     {
       "name": "三、技术演进与下周预测",
+      "market_overview": "暂无详细概述。",
+      "policies": [],
+      "market_data": [],
+      "products": [],
+      "segments": [],
       "sections": [
         {
           "title": "下周市场机遇预测",
           "items": [
             {
-              "headline": "河南造机器人长“嗅觉”，可识别上百种气味",
-              "detail": "河南研发的嗅觉机器人可识别上百种气味，气体传感与AI识别融合技术取得进展，预计下周气体传感器与电子鼻相关标的关注度提升。",
-              "url": "https://www.zhengguannews.com/tech/henan-robot-smell-sensor.html",
-              "signal": "act"
+              "headline": "智能传感+AI融合赛道持续升温",
+              "detail": "郑州传感产业与AI结合、电子鼻机器人等信号密集，预计下周智能传感器、电子鼻及环境感知解决方案关注度继续提升。",
+              "url": "https://www.baidu.com/s?wd=%E6%99%BA%E8%83%BD%E4%BC%A0%E6%84%9F%2BAI%E8%9E%8D%E5%90%88%E8%B5%9B%E9%81%93%E6%8C%81%E7%BB%AD%E5%8D%87%E6%B8%A9"
             },
             {
-              "headline": "气体检测与红外检漏合规驱动逻辑持续强化",
-              "detail": "综合本周多份市场展望，合规要求与更换需求构成气体检测配件、监测仪及红外检漏仪的长期增长底座，建议下周重点关注受益于制冷剂法规与安全强制标准的检测设备厂商。",
-              "url": "https://www.indexbox.io/blog/gas-detection-accessories-market-outlook-2035-compliance-and-replacement-demand-support-expansion/",
-              "signal": "act"
+              "headline": "安全合规驱动气体监测需求释放",
+              "detail": "气体监测仪、检测配件、红外检漏仪等多份市场展望均指向合规驱动，预计工业安全与环保监测订单与政策落地节奏加快。",
+              "url": "https://www.baidu.com/s?wd=%E5%AE%89%E5%85%A8%E5%90%88%E8%A7%84%E9%A9%B1%E5%8A%A8%E6%B0%94%E4%BD%93%E7%9B%91%E6%B5%8B%E9%9C%80%E6%B1%82%E9%87%8A%E6%94%BE"
             },
             {
-              "headline": "传感器产业万亿级市场预期下的国产替代机会",
-              "detail": "赛迪万亿级市场报告与高端设备垄断现状形成对照，国产传感器及检测设备替代逻辑清晰，下周可关注传感产业集聚区相关企业与国产化政策催化。",
-              "url": "https://www.dahecube.com/article/2026-xx-xx/sensor-industry-trillion-market-zhengzhou.html",
-              "signal": "watch"
+              "headline": "高端检测设备国产替代主题发酵",
+              "detail": "高端设备被美日垄断、日租金百万的报道引发国产替代讨论，预计精密检测仪器与核心传感器国产化将获政策与资本关注。",
+              "url": "https://www.baidu.com/s?wd=%E9%AB%98%E7%AB%AF%E6%A3%80%E6%B5%8B%E8%AE%BE%E5%A4%87%E5%9B%BD%E4%BA%A7%E6%9B%BF%E4%BB%A3%E4%B8%BB%E9%A2%98%E5%8F%91%E9%85%B5"
+            },
+            {
+              "headline": "消费级气体检测品质升级机会",
+              "detail": "甲醛检测仪200元分水岭实测内容传播，消费级气体检测市场存在从低价内卷向精度与品牌升级的结构性机会。",
+              "url": "https://www.baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%BA%A7%E6%B0%94%E4%BD%93%E6%A3%80%E6%B5%8B%E5%93%81%E8%B4%A8%E5%8D%87%E7%BA%A7%E6%9C%BA%E4%BC%9A"
             }
           ]
         }
