@@ -11,10 +11,8 @@
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   body { 
     font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", STHeiti, "Microsoft Yahei", Tahoma, Simsun, sans-serif; 
-    background: var(--bg); 
-    margin: 0; padding: 0; color: var(--text);
-    -webkit-font-smoothing: antialiased; 
-    min-height: 100%;
+    background: var(--bg); margin: 0; padding: 0; color: var(--text);
+    -webkit-font-smoothing: antialiased; min-height: 100%;
   }
   
   .header { background: linear-gradient(135deg, #1e3a8a, #3b82f6); color: #fff; padding: 20px 16px 30px; text-align: center; border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; }
@@ -22,28 +20,14 @@
   .header p { margin: 8px 0 0; font-size: 12px; background: rgba(255,255,255,0.2); display: inline-block; padding: 4px 12px; border-radius: 20px; }
 
   .sticky-container {
-    position: -webkit-sticky; 
-    position: sticky;
-    top: 0;
-    z-index: 1000;
+    position: -webkit-sticky; position: sticky; top: 0; z-index: 1000;
     background: #f4f6f8; 
-    padding-top: constant(safe-area-inset-top); 
-    padding-top: env(safe-area-inset-top); 
-    padding-bottom: 8px;
-    padding-left: 8px;
-    padding-right: 8px;
+    padding-top: constant(safe-area-inset-top); padding-top: env(safe-area-inset-top); 
+    padding-bottom: 8px; padding-left: 8px; padding-right: 8px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.05); 
   }
   
-  .tabs-wrap { 
-    background: #fff; 
-    border-radius: 12px; 
-    box-shadow: 0 2px 6px rgba(0,0,0,0.04); 
-    display: flex;
-    padding: 0 4px;
-    margin-top: 10px;
-  }
-  
+  .tabs-wrap { background: #fff; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); display: flex; padding: 0 4px; margin-top: 10px; }
   .tabs { display: flex; width: 100%; align-items: center; }
   
   .tab { 
@@ -70,16 +54,13 @@
   .tab.highlight::before { background-color: #ea580c; }
   .tab.highlight.active { color: #ea580c; }
 
-  @media screen and (max-width: 360px) {
-    .tab { font-size: 11px; padding: 12px 0; }
-  }
+  @media screen and (max-width: 360px) { .tab { font-size: 11px; padding: 12px 0; } }
 
   .summary-card { 
     background: #fff; border-radius: 12px; padding: 12px 16px; margin-top: 8px; margin-bottom: 4px;
     border-left: 4px solid var(--primary); box-shadow: 0 2px 8px rgba(0,0,0,0.04); 
     max-height: 110px; overflow-y: auto;
   }
-  
   .summary-card h3 { margin: 0 0 6px; font-size: 14px; color: var(--primary); }
   .summary-card p { margin: 0; font-size: 13px; line-height: 1.5; color: #334155; }
 
@@ -173,48 +154,31 @@ async function init() {
 
   try {
     const rDaily = await fetch(`./briefs/${today}.json?t=` + new Date().getTime());
-    if(rDaily.ok) {
-        let d = await rDaily.json();
-        if(d && d.categories) globalDaily = d;
-    }
+    if(rDaily.ok) { let d = await rDaily.json(); if(d && d.categories) globalDaily = d; }
   } catch(e) { }
 
   try {
     const rWeekly = await fetch(`./briefs/weekly.json?t=` + new Date().getTime());
-    if(rWeekly.ok) {
-        let d = await rWeekly.json();
-        if(d && d.categories) globalWeekly = d;
-    }
+    if(rWeekly.ok) { let d = await rWeekly.json(); if(d && d.categories) globalWeekly = d; }
   } catch(e) { }
 
   try {
     const rTenders = await fetch(`./briefs/tenders.json?t=` + new Date().getTime());
-    if(rTenders.ok) {
-        let d = await rTenders.json();
-        if(Array.isArray(d)) globalTenders = d;
-    }
+    if(rTenders.ok) { let d = await rTenders.json(); if(Array.isArray(d)) globalTenders = d; }
   } catch(e) { }
 
   let savedTab = 0;
-  try {
-      const stored = localStorage.getItem('currentTabIndex');
-      if (stored !== null) savedTab = parseInt(stored);
-  } catch(e) { }
-  
+  try { const stored = localStorage.getItem('currentTabIndex'); if (stored !== null) savedTab = parseInt(stored); } catch(e) { }
   if(isNaN(savedTab) || savedTab > 5 || savedTab < 0) savedTab = 0;
   switchTab(savedTab);
 }
 
 function switchTab(index) {
   try { localStorage.setItem('currentTabIndex', index); } catch(e) {}
-  
   window.scrollTo(0, 0);
 
   const tabs = document.querySelectorAll('.tab');
-  tabs.forEach((t, i) => {
-    if(i === index) t.classList.add('active');
-    else t.classList.remove('active');
-  });
+  tabs.forEach((t, i) => { if(i === index) t.classList.add('active'); else t.classList.remove('active'); });
 
   const summaryCard = document.getElementById('summaryCard');
   const categoryContent = document.getElementById('categoryContent');
@@ -312,7 +276,6 @@ function renderCategoryData(dataObj, catIndex) {
   if(cat.name === "垂直领域" && cat.segments && Array.isArray(cat.segments)) {
     cat.segments.forEach(seg => {
       if (!seg || typeof seg !== 'object') return;
-      // 【核心修改】支持前端渲染紫色
       let colorHex = '#3b82f6'; 
       if (seg.color === 'green') colorHex = '#10b981';
       else if (seg.color === 'orange') colorHex = '#f59e0b';
@@ -352,6 +315,7 @@ function renderCategoryData(dataObj, catIndex) {
     html += `</div></div>`;
   }
   
+  // 【核心修改】适配带 url 的 objects，原汁原味展示外网链接
   if(cat.products && Array.isArray(cat.products) && cat.products.length > 0) {
     html += `<div class="section-title"><span class="icon purple">📦</span> 产品更新动态</div>`;
     cat.products.forEach(prod => {
@@ -361,9 +325,16 @@ function renderCategoryData(dataObj, catIndex) {
       if(prod.items && Array.isArray(prod.items)) {
           prod.items.forEach(item => { 
               if (item === null || item === undefined) return;
-              let safeItem = String(item); 
-              let kw = encodeURIComponent(safeItem);
-              html += `<li><a href="https://www.baidu.com/s?wd=${kw}" target="_blank">${safeItem} <span class="ext-icon">↗</span></a></li>`; 
+              
+              // 判断是对象还是字符串
+              let text = typeof item === 'object' ? String(item.text) : String(item);
+              let url = typeof item === 'object' && item.url ? String(item.url) : "";
+              
+              // 如果没有真实链接，再走百度兜底
+              if (!url) {
+                  url = `https://www.baidu.com/s?wd=${encodeURIComponent(text)}`;
+              }
+              html += `<li><a href="${url}" target="_blank">${text} <span class="ext-icon">↗</span></a></li>`; 
           });
       }
       html += `</ul></div>`;
