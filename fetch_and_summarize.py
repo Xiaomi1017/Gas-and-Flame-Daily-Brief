@@ -5,20 +5,25 @@ import xml.etree.ElementTree as ET
 TIANAPI_KEY = os.environ.get("TIANAPI_KEY","")
 DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY","")
 
-# 增加了更多维度的搜索词，确保原料充足
+# 全网大厂与核心趋势
 CORE_COMPANIES = [
     "霍尼韦尔 气体检测", "汉威科技 气体传感器", "特安 气体探测器", 
     "理研 RIKEN 气体检测", "梅思安 MSA 气体检测", "德尔格 Dräger 气体检测",
     "科尔康 Crowcon 储能", "可感可知 Kesensor", "Teledyne 气体检测",
     "英思科 气体检测", "新宇宙 气体检测", "聚光科技 气体监测",
     "翼捷 气体探测器", "盟莆安 气体检测", "气体探测 政策 标准", 
-    "火焰探测 新品 认证", "气体传感器 MEMS", "储能 消防 气体探测"
+    "火焰探测 新品 认证", "气体传感器 MEMS"
 ]
 
+# 你指定的核心公众号
 TARGET_ACCOUNTS = [
-    "安全知行合一", "汉威科技集团股份有限公司", "化工365", 
-    "慧感泄漏监测", "理研计器RKKC", "气体传感研习社", 
-    "中关村储能产业技术联盟", "中国国际消防展", "仪表圈", "北海造船"
+    "安全知行合一", "北京理研仪器技术开发有限公司", "材料化学动态", 
+    "DetectorConsult", "电仪打工人", "EHS法规", "汉威科技集团股份有限公司", 
+    "化工365", "慧感泄漏监测", "理研计器RKKC", "氯碱产业网", 
+    "宁波柯力传感科技股份有限公司", "气体传感研习社", "盛密科技", 
+    "生态环境部", "英特赛菲安全防护", "中关村储能产业技术联盟", 
+    "中国大气环保网", "中国国际环保展CIEPEC", "中国国际消防展", 
+    "中国认证认可", "光伏储能网", "仪表圈", "北海造船", "cippe振威国际石油展"
 ]
 
 WECHAT_QUERIES = [f"{account} 气体 传感器 安全" for account in TARGET_ACCOUNTS]
@@ -31,7 +36,7 @@ def google_news_search(q):
         with urllib.request.urlopen(req, timeout=20) as r:
             root = ET.fromstring(r.read())
             items = []
-            for item in root.findall('.//item')[:8]: # 多抓取几条
+            for item in root.findall('.//item')[:5]:
                 title = item.find('title').text if item.find('title') is not None else ""
                 link = item.find('link').text if item.find('link') is not None else ""
                 desc = item.find('description').text if item.find('description') is not None else ""
@@ -82,74 +87,86 @@ def tender_baidu_search(q):
             return items
     except Exception: return []
 
-# ================= 核心：让 AI 放开手脚，聚合真实新闻 =================
-def generate_brief(raw_data):
+# 【修复隐患】给日报也强制补链接
+def force_urls(brief):
+    if "categories" in brief:
+        for cat in brief["categories"]:
+            for sec in cat.get("sections", []):
+                for item in sec.get("items", []):
+                    if not item.get("url"):
+                        kw = urllib.parse.quote(item.get("headline", "气体探测"))
+                        item["url"] = f"https://www.baidu.com/s?wd={kw}"
+    return brief
+
+def ask_deepseek_daily(raw_data):
     if not raw_data:
-        raw_data = [{"title": "今日全网暂无相关新闻动态。", "link": "", "snippet": ""}]
-
-    prompt = """你是顶级的行业咨询分析师。你的任务是从下方提供的新闻素材中提取信息并构建研报。
-**要求：数据必须来源于下方的真实新闻。如果新闻中提到了市场规模、政策号，请提取填入；如果没有提及具体的数字或标准，请根据抓到的行业新闻“总结一段深度的市场趋势”，不要把整个模块留空。产品动态只要新闻里提到了公司名和新品，就必须列出来！**
-
-请严格分为四大类：“气体探测”、“火焰探测”、“垂直领域”、“气体及火焰传感器”。
-
-JSON结构要求如下：
+        raw_data = [{"title": "今日暂无最新动态。", "link": "", "snippet": ""}]
+    prompt = """你是顶级行业分析师。从下方真实新闻素材中提取内容，构建“今日研报”。
+**严禁编造数据！所有数据必须来源于素材。素材没写的，你可以总结趋势，但不要捏造。**
+严格分为四大类：“气体探测”、“火焰探测”、“垂直领域”、“气体及火焰传感器”。
+JSON结构：
 {
 "date":"YYYY-MM-DD",
-"daily_summary": "用一句话总结今日新闻素材里最核心的洞察",
+"daily_summary": "一句话总结今日核心洞察",
 "categories": [
   {
     "name": "气体探测",
-    "market_overview": "根据新闻素材，总结一段关于气体探测市场的现状与趋势（100字左右）",
-    "policies": [
-      {"standard": "标准号或政策名", "status": "实施状态或时间", "content": "核心内容"}
-    ],
-    "market_data": [
-      {"value": "数字或百分比", "label": "代表什么指标", "trend": "up"}
-    ],
-    "products": [
-      {
-        "brand": "品牌名", "region": "国内或国外", 
-        "items": ["该品牌的具体产品动态"]
-      }
-    ]
+    "market_overview": "一段市场趋势总结",
+    "policies": [{"standard": "标准号", "status": "状态", "content": "核心内容"}],
+    "market_data": [{"value": "数字", "label": "指标", "trend": "up"}],
+    "products": [{"brand": "品牌", "region": "国内/国外", "items": ["产品动态"]}]
   },
-  {
-    "name": "火焰探测",
-    "market_overview": "...",
-    "policies": [],
-    "market_data": [],
-    "products": []
-  },
+  {"name": "火焰探测", "market_overview": "...", "policies": [], "market_data": [], "products": []},
   {
     "name": "垂直领域",
     "segments": [
-      {
-        "title": "储能行业", "icon": "🔋", "color": "green",
-        "points": ["提取新闻中关于储能气体探测的要点"]
-      },
-      {
-        "title": "数据中心", "icon": "🖥️", "color": "orange",
-        "points": ["提取新闻中关于数据中心消防的要点"]
-      },
-      {
-        "title": "船舶行业", "icon": "🚢", "color": "blue",
-        "points": ["提取新闻中关于船舶气体检测的要点"]
-      }
+      {"title": "储能行业", "icon": "🔋", "color": "green", "points": ["要点1", "要点2"]},
+      {"title": "数据中心", "icon": "🖥️", "color": "orange", "points": ["要点1"]},
+      {"title": "船舶行业", "icon": "🚢", "color": "blue", "points": ["要点1"]}
     ]
   },
-  {
-    "name": "气体及火焰传感器",
-    "market_overview": "...",
-    "policies": [],
-    "market_data": [],
-    "products": []
-  }
+  {"name": "气体及火焰传感器", "market_overview": "...", "policies": [], "market_data": [], "products": []}
 ]
 }
-如果素材中某一部分（如 policies 或 market_data）确实没有任何数据和标准号，请保留为空数组 [] 即可，但必须保证 products 和 market_overview 有内容。
-输出严格JSON格式，不要输出多余文字。"""
+如果没有相关内容，policies/market_data可以为空数组[]，但 products 和 market_overview 必须有内容。只输出JSON。"""
+    body = json.dumps({"model": "deepseek-chat", "messages": [{"role":"system","content":prompt}, {"role":"user","content":json.dumps(raw_data, ensure_ascii=False)[:20000]}], "temperature": 0.2}).encode()
+    req = urllib.request.Request("https://api.deepseek.com/v1/chat/completions", data=body, headers={"Authorization":"Bearer "+DEEPSEEK_KEY, "Content-Type":"application/json"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        txt = json.loads(r.read())["choices"][0]["message"]["content"]
+    txt = re.sub(r"^```(json)?","",txt.strip())
+    txt = re.sub(r"```$","",txt.strip())
+    return json.loads(txt)
 
-    body = json.dumps({"model": "deepseek-chat", "messages": [{"role":"system","content":prompt}, {"role":"user","content":json.dumps(raw_data, ensure_ascii=False)[:20000]}], "temperature": 0.3}).encode()
+def ask_deepseek_weekly(today, current_news_raw):
+    history_text = ""
+    for i in range(1, 8):
+        d = (datetime.date.today() - datetime.timedelta(days=i)).isoformat()
+        path = f"briefs/{d}.json"
+        if os.path.exists(path):
+            try:
+                with open(path, "r", encoding="utf-8") as f:
+                    hist_data = json.load(f)
+                    for cat in hist_data.get("categories", []):
+                        for sec in cat.get("sections", []):
+                            for item in sec.get("items", []):
+                                history_text += f"- {item.get('headline','')}: {item.get('detail','')}\n"
+            except: pass
+    if len(history_text) < 500:
+        for n in current_news_raw: history_text += f"- {n.get('title','')}: {n.get('snippet','')}\n"
+
+    prompt = f"""你是首席战略官。根据最近一周素材复盘宏观趋势：
+{history_text[:15000]}
+输出严格JSON：
+{{
+"date": "本周要闻汇总", 
+"daily_summary": "一句话总结本周核心趋势",
+"categories": [
+  {{"name": "一、宏观趋势与政策风向", "sections": [{{"title": "核心政策与标准变化", "items": [{{"headline":"","detail":"","url":"","signal":"watch"}}]}}, {{"title": "高潜领域掘金", "items": []}}]}}, 
+  {{"name": "二、大厂竞品攻防战", "sections": [{{"title": "核心大厂大动作", "items": []}}, {{"title": "公众号新品盘点", "items": []}}]}}, 
+  {{"name": "三、技术演进与下周预测", "sections": [{{"title": "下周市场机遇预测", "items": []}}]}}
+]
+}}"""
+    body = json.dumps({"model": "deepseek-chat", "messages": [{"role":"system","content":prompt}], "temperature": 0.4}).encode()
     req = urllib.request.Request("https://api.deepseek.com/v1/chat/completions", data=body, headers={"Authorization":"Bearer "+DEEPSEEK_KEY, "Content-Type":"application/json"})
     with urllib.request.urlopen(req, timeout=120) as r:
         txt = json.loads(r.read())["choices"][0]["message"]["content"]
@@ -174,7 +191,7 @@ def main():
     today = datetime.date.today().isoformat()
     news_raw = []
     
-    print("1. 抓取真实新闻与公众号...")
+    print("1. 抓取全网新闻与公众号...")
     for q in CORE_COMPANIES:
         res = google_news_search(q)
         if not res: res = tianapi_search(q)
@@ -186,7 +203,7 @@ def main():
         news_raw += res
         time.sleep(3)
         
-    print(f"2. 抓到 {len(news_raw)} 条新闻，抓取招投标...")
+    print("2. 百度定向抓取招投标...")
     tenders_raw = []
     for q in TENDER_QUERIES:
         res = tender_baidu_search(q)
@@ -195,22 +212,26 @@ def main():
     
     os.makedirs("briefs", exist_ok=True)
 
-    print("3. AI 聚合生成内容...")
-    brief = generate_brief(news_raw)
-    brief["date"] = today
+    print("3. 生成今日实时研报...")
+    daily_brief = ask_deepseek_daily(news_raw)
+    daily_brief = force_urls(daily_brief) # <--- 修复隐患，日报也强补链接了
+    daily_brief["date"] = today
     with open(f"briefs/{today}.json","w",encoding="utf-8") as f:
-        json.dump(brief, f, ensure_ascii=False, indent=2)
+        json.dump(daily_brief, f, ensure_ascii=False, indent=2)
 
+    print("4. 生成本周战略复盘...")
+    weekly_brief = ask_deepseek_weekly(today, news_raw)
+    weekly_brief = force_urls(weekly_brief)
     with open("briefs/weekly.json","w",encoding="utf-8") as f:
-        json.dump(brief, f, ensure_ascii=False, indent=2)
+        json.dump(weekly_brief, f, ensure_ascii=False, indent=2)
 
+    print("5. 整理招投标（防清空）...")
     new_tenders = extract_tenders(tenders_raw)
     existing_tenders = []
     if os.path.exists("briefs/tenders.json"):
         try:
             with open("briefs/tenders.json", "r", encoding="utf-8") as f: existing_tenders = json.load(f)
         except: pass
-    
     valid_tenders = existing_tenders + new_tenders
     valid_tenders.sort(key=lambda x: x.get("date", ""), reverse=True)
     with open("briefs/tenders.json", "w", encoding="utf-8") as f:
