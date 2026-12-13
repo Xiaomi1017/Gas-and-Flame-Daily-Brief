@@ -84,21 +84,16 @@ def tender_baidu_search(q):
             return items
     except Exception: return []
 
-# 【核心修复】全局补链，处理所有可能的数据结构
+# 修复了空指针异常的防弹补链
 def force_urls(brief):
     if "categories" in brief and isinstance(brief["categories"], list):
         for cat in brief["categories"]:
-            # 处理 sections (周报)
-            for sec in cat.get("sections", []):
-                for item in sec.get("items", []):
+            for sec in (cat.get("sections") or []):
+                if not isinstance(sec, dict): continue
+                for item in (sec.get("items") or []):
+                    if not isinstance(item, dict): continue
                     if not item.get("url"):
                         item["url"] = f"https://www.baidu.com/s?wd={urllib.parse.quote(str(item.get('headline', '气体探测')))}"
-            # 处理 products (日报)
-            for prod in cat.get("products", []):
-                for i, item_text in enumerate(prod.get("items", [])):
-                    if isinstance(item_text, str):
-                        # 前端会自动把产品文字变链接，这里为了保证数据完整性
-                        pass
     return brief
 
 def safe_json_loads(txt, fallback_data):
@@ -109,7 +104,6 @@ def safe_json_loads(txt, fallback_data):
     except Exception as e:
         return fallback_data
 
-# 清洗数据
 def sanitize_brief(brief):
     if not isinstance(brief, dict): return {"categories": []}
     if "categories" not in brief or not isinstance(brief["categories"], list):
@@ -122,18 +116,18 @@ def sanitize_brief(brief):
             "market_overview": str(cat.get("market_overview", "")),
             "policies": [], "market_data": [], "products": [], "segments": [], "sections": []
         }
-        for p in cat.get("policies", []):
+        for p in (cat.get("policies") or []):
             if isinstance(p, dict): clean_cat["policies"].append({"standard": str(p.get("standard","")), "status": str(p.get("status","")), "content": str(p.get("content",""))})
-        for d in cat.get("market_data", []):
+        for d in (cat.get("market_data") or []):
             if isinstance(d, dict): clean_cat["market_data"].append({"value": str(d.get("value","")), "label": str(d.get("label",""))})
-        for pr in cat.get("products", []):
-            if isinstance(pr, dict): clean_cat["products"].append({"brand": str(pr.get("brand","")), "region": str(pr.get("region","")), "items": [str(i) for i in pr.get("items", [])]})
-        for sg in cat.get("segments", []):
-            if isinstance(sg, dict): clean_cat["segments"].append({"title": str(sg.get("title","")), "icon": str(sg.get("icon","📌")), "color": str(sg.get("color","blue")), "points": [str(pt) for pt in sg.get("points", [])]})
-        for sc in cat.get("sections", []):
+        for pr in (cat.get("products") or []):
+            if isinstance(pr, dict): clean_cat["products"].append({"brand": str(pr.get("brand","")), "region": str(pr.get("region","")), "items": [str(i) for i in (pr.get("items") or [])]})
+        for sg in (cat.get("segments") or []):
+            if isinstance(sg, dict): clean_cat["segments"].append({"title": str(sg.get("title","")), "icon": str(sg.get("icon","📌")), "color": str(sg.get("color","blue")), "points": [str(pt) for pt in (sg.get("points") or [])]})
+        for sc in (cat.get("sections") or []):
             if isinstance(sc, dict):
                 clean_sec = {"title": str(sc.get("title","")), "items": []}
-                for it in sc.get("items", []):
+                for it in (sc.get("items") or []):
                     if isinstance(it, dict): clean_sec["items"].append({"headline": str(it.get("headline","")), "detail": str(it.get("detail","")), "url": str(it.get("url",""))})
                 clean_cat["sections"].append(clean_sec)
         if not clean_cat["market_overview"] and clean_cat["name"] not in ["垂直领域"]: 
@@ -147,7 +141,7 @@ def ask_deepseek_daily(raw_data):
     if not raw_data: raw_data = [{"title": "今日暂无最新动态。", "link": "", "snippet": ""}]
     prompt = f"""你是顶级行业分析师。从下方真实新闻素材中提取内容，构建“今日研报”。绝对禁止编造虚假新闻。
 严格分为四大类：“气体探测”、“火焰探测”、“垂直领域”、“气体及火焰传感器”。
-【特别指令】：在“气体及火焰传感器”大类中，必须提取 Citytech, Alphasense, Membrane, 盛密科技, 汉威科技 的动态。如果当天没有它们的新闻，请提炼它们各自的核心技术产品（如电化学传感器、红外传感器等）作为补充，以保证板块有内容。
+【特别指令】：在“气体及火焰传感器”大类中，必须提取 Citytech, Alphasense, Membrane, 盛密科技, 汉威科技 的动态。如果当天没有它们的新闻，请提炼它们各自的核心技术产品作为补充。
 JSON结构（纯JSON，不要注释）：
 {{
 "date":"{today_str}", "daily_summary": "一句话总结",
@@ -177,12 +171,12 @@ def ask_deepseek_weekly(today, current_news_raw):
             try:
                 with open(path, "r", encoding="utf-8") as f:
                     hist_data = json.load(f)
-                    for cat in hist_data.get("categories", []):
+                    for cat in (hist_data.get("categories") or []):
                         if cat.get("market_overview"): history_text += f"- {cat.get('name')}概况: {cat.get('market_overview')}\n"
-                        for prod in cat.get("products", []):
-                            for item in prod.get("items", []): history_text += f"- {prod.get('brand')}: {item}\n"
-                        for seg in cat.get("segments", []):
-                            for pt in seg.get("points", []): history_text += f"- {seg.get('title')}: {pt}\n"
+                        for prod in (cat.get("products") or []):
+                            for item in (prod.get("items") or []): history_text += f"- {prod.get('brand')}: {item}\n"
+                        for seg in (cat.get("segments") or []):
+                            for pt in (seg.get("points") or []): history_text += f"- {seg.get('title')}: {pt}\n"
             except: pass
     if len(history_text) < 500:
         for n in current_news_raw: history_text += f"- {n.get('title','')}: {n.get('snippet','')}\n"
