@@ -2,67 +2,130 @@
 <html lang="zh">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>气体与火焰产品情报日报</title>
 <style>
   :root { --primary: #2563eb; --bg: #f4f6f8; --text: #1e293b; --muted: #64748b; }
-  body { font-family: -apple-system, "PingFang SC", sans-serif; background: var(--bg); margin: 0; padding: 0; color: var(--text); }
   
-  /* 顶部大蓝底 */
+  /* 【修复1】给全局 html 加底色，解决 iOS 下拉露白边问题 */
+  html { background-color: var(--bg); height: 100%; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body { 
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", STHeiti, "Microsoft Yahei", Tahoma, Simsun, sans-serif; 
+    background: var(--bg); 
+    margin: 0; padding: 0; color: var(--text);
+    -webkit-font-smoothing: antialiased; /* 【修复2】鸿蒙与苹果的字体抗锯齿 */
+    min-height: 100%;
+  }
+  
   .header { background: linear-gradient(135deg, #1e3a8a, #3b82f6); color: #fff; padding: 20px 16px 30px; text-align: center; border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; }
   .header h1 { margin: 0; font-size: 22px; font-weight: 800; }
   .header p { margin: 8px 0 0; font-size: 12px; background: rgba(255,255,255,0.2); display: inline-block; padding: 4px 12px; border-radius: 20px; }
 
-  /* 【核心修复1】吸顶容器：把标签栏和抬头文字打包，并兼容苹果 iOS */
+  /* 【核心】吸顶容器：实色背景，杜绝穿透，适配刘海屏/挖孔屏 */
   .sticky-container {
-    position: -webkit-sticky; /* 兼容苹果 Safari */
+    position: -webkit-sticky; 
     position: sticky;
     top: 0;
-    z-index: 100;
-    background: var(--bg); /* 必须有背景色，不然滑动时文字会重叠 */
-    padding: 10px 12px 0 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.05); /* 增加底部阴影，滑动时层次分明 */
+    z-index: 1000;
+    background: #f4f6f8; 
+    padding-top: constant(safe-area-inset-top); 
+    padding-top: env(safe-area-inset-top); 
+    padding-bottom: 8px;
+    padding-left: 8px;
+    padding-right: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05); 
   }
   
-  /* 【核心修复2】取消了 overflow-x: auto，让 6 个标签完美均分一行，不再破坏吸顶 */
   .tabs-wrap { 
     background: #fff; 
     border-radius: 12px; 
     box-shadow: 0 2px 6px rgba(0,0,0,0.04); 
     display: flex;
-    overflow: hidden;
+    padding: 0 4px;
+    margin-top: 10px;
   }
-  .tabs { display: flex; width: 100%; padding: 6px; }
+  
+  .tabs { 
+    display: flex; 
+    width: 100%; 
+    align-items: center;
+  }
+  
+  /* 【修复3】增加 touch-action: pan-y，防止滑动时误触点击 */
   .tab { 
     flex: 1; 
+    min-width: 0; 
     text-align: center; 
-    font-size: 12px; /* 字体稍微缩小，刚好塞下6个 */
+    font-size: 13px; 
     font-weight: 600; 
     color: var(--muted); 
-    padding: 8px 2px; 
-    border-radius: 8px; 
+    padding: 14px 0; 
     cursor: pointer; 
     white-space: nowrap; 
-    border-bottom: 3px solid transparent; 
+    position: relative;
+    transition: color 0.2s ease;
     user-select: none; 
+    touch-action: pan-y; 
   }
-  .tab.active { color: var(--primary); border-bottom-color: var(--primary); background: #f0f9ff; }
+  
+  /* 下划线指示器：使用缩放动画，各系统内核渲染极度流畅 */
+  .tab::before {
+    content: "";
+    position: absolute;
+    bottom: 6px;
+    left: 50%;
+    transform: translateX(-50%) scaleX(0); 
+    width: 50%;
+    height: 3px;
+    background-color: var(--primary);
+    border-radius: 2px;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1); /* 增加弹性动画 */
+  }
+  
+  /* 右侧分隔竖线 */
+  .tab:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1px;
+    height: 14px;
+    background-color: #e2e8f0; 
+  }
 
-  /* 抬头文字卡片 */
+  /* 选中状态 */
+  .tab.active { color: var(--primary); font-weight: 700; }
+  .tab.active::before { transform: translateX(-50%) scaleX(1); }
+  
+  /* 本周洞察高亮 */
+  .tab.highlight { color: #d97706; }
+  .tab.highlight::before { background-color: #ea580c; }
+  .tab.highlight.active { color: #ea580c; }
+
+  /* 针对极小屏幕兜底 */
+  @media screen and (max-width: 360px) {
+    .tab { font-size: 11px; padding: 12px 0; }
+  }
+
+  /* 摘要框 */
   .summary-card { 
     background: #fff; 
     border-radius: 12px; 
     padding: 12px 16px; 
-    margin-top: 10px; 
-    margin-bottom: 10px;
+    margin-top: 8px; 
+    margin-bottom: 4px;
     border-left: 4px solid var(--primary); 
     box-shadow: 0 2px 8px rgba(0,0,0,0.04); 
+    max-height: 110px; 
+    overflow-y: auto;
   }
+  
   .summary-card h3 { margin: 0 0 6px; font-size: 14px; color: var(--primary); }
   .summary-card p { margin: 0; font-size: 13px; line-height: 1.5; color: #334155; }
 
-  /* 下方滚动内容区 */
-  #content { padding: 0 16px 16px; max-width: 800px; margin: 0 auto; }
+  #content { padding: 8px 12px 30px; max-width: 800px; margin: 0 auto; }
   
   .section-title { display: flex; align-items: center; font-size: 16px; font-weight: 800; margin: 20px 0 12px; }
   .section-title .icon { width: 24px; height: 24px; border-radius: 6px; display: inline-flex; justify-content: center; align-items: center; margin-right: 8px; font-size: 14px; color: #fff; }
@@ -107,27 +170,24 @@
   <p id="dateText">📅 加载中...</p>
 </div>
 
-<!-- 【修复】把标签栏和抬头卡片放进同一个吸顶容器 -->
 <div class="sticky-container">
   <div class="tabs-wrap">
     <div class="tabs" id="tabsContainer">
-      <div class="tab" onclick="switchTab(0)">气体探测</div>
-      <div class="tab" onclick="switchTab(1)">火焰探测</div>
-      <div class="tab" onclick="switchTab(2)">垂直领域</div>
+      <div class="tab" onclick="switchTab(0)">气体</div>
+      <div class="tab" onclick="switchTab(1)">火焰</div>
+      <div class="tab" onclick="switchTab(2)">场景</div>
       <div class="tab" onclick="switchTab(3)">传感器</div>
-      <div class="tab" onclick="switchTab(4)">📋 招投标</div>
-      <div class="tab" onclick="switchTab(5)">📈 战略周报</div>
+      <div class="tab" onclick="switchTab(4)">招投标</div>
+      <div class="tab highlight" onclick="switchTab(5)">本周洞察</div>
     </div>
   </div>
 
-  <!-- 抬头卡片 -->
   <div class="summary-card" id="summaryCard">
     <h3 id="summaryTitle">📰 今日要闻</h3>
     <p id="summaryText">正在加载...</p>
   </div>
 </div>
 
-<!-- 下方内容 -->
 <div id="content">
   <div id="categoryContent"></div>
 </div>
@@ -190,8 +250,7 @@ async function init() {
 function switchTab(index) {
   try { localStorage.setItem('currentTabIndex', index); } catch(e) {}
   
-  // 点击标签时页面回到顶部
-  window.scrollTo({ top: 0, behavior: 'instant' });
+  window.scrollTo(0, 0);
 
   const tabs = document.querySelectorAll('.tab');
   tabs.forEach((t, i) => {
