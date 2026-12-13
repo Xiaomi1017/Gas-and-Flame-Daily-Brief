@@ -1,6 +1,6 @@
 {
   "date": "本周要闻汇总",
-  "daily_summary": "本周传感器产业盛会召开，AI融合与万亿市场目标成为焦点；气体检测领域受安全合规与物联网驱动持续增长，消防产品认证新规发布。",
+  "daily_summary": "2026传感器大会在郑州开幕，聚焦智能传感器与AI融合；气体检测与监测市场受安全合规和物联网驱动持续增长，消防系统受数据中心与高层建筑需求拉动。",
   "categories": [
     {
       "name": "一、气体探测",
@@ -9,26 +9,20 @@
           "title": "1. 市场趋势与政策标准",
           "items": [
             {
-              "headline": "市场监管总局发布《强制性产品认证实施规则 消防产品（试行）》",
-              "detail": "该规则涉及消防产品强制性认证，可能对气体探测报警设备等消防相关产品的市场准入与合规要求产生影响。",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EWlVtV0ZpeWo1aWVUYjN0ejZUeFBUTkIzbWRaSXZ2Z0xzNzRWLVk3S0NfdlNSaTZyNUZIU0I5bWxxTVNZRmJYdG01a2dpVlNqNjNkZEVWcXlla2pOWGc?oc=5",
-              "signal": "watch"
-            },
-            {
               "headline": "气体监测仪市场展望2035：安全合规与物联网驱动增长",
-              "detail": "报告指出安全合规要求和物联网技术是气体监测仪市场未来增长的主要驱动力，市场前景广阔。",
+              "detail": "IndexBox发布气体监测仪市场展望报告，指出安全合规要求与物联网技术应用是未来市场增长的主要驱动力。",
               "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSGUxampBR2pvcTQ3cTNOWFgyNmFOZ1ZLUzd5UWpGZFBCOEVMSzVvNTY3RGRYaFAxc0k5MWhjYVR6cjVDamJEOVdMcTRmOU83Vm5zbzM4eXBjU24xVlB0cFkxdWc0NWR5eUtndHd1UDdYVFJ3UDdteksxc3BPWjlIVUpXcWxGamJsczk0Ty0wUnhuWEdfVDNBX3ZzR1J6UXNXSXFrbWVSOHdFNnNyQkQyVlBuUkJUY2xRTHA1VHhuSXdiUmloOXNLWUlTQmszNzJ3TjBJWTVMNA?oc=5",
               "signal": "watch"
             },
             {
               "headline": "气体检测配件市场展望2035：合规要求与更换需求支撑扩张",
-              "detail": "合规要求与传感器等配件的定期更换需求共同支撑气体检测配件市场持续扩张。",
+              "detail": "IndexBox报告指出，气体检测配件市场受合规要求和定期更换需求支撑，预计将持续扩张。",
               "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZXZBVUx3TDFSajRxdEVCdVlvT243aUZBM2NsOVNNLVhpT3ROSXRqZEtQOEh5SjdQeENIUkpnaU5DbjFmc0N4TlN4YndEOGN6VnZlZ1VuRkFtbUtVRGFIRjJWakdHdkdqdXJ6MS1PcG0xV1JLVU84ZzRGV0pfTVNoVjFuOGg4TDVyUEpyWlpSWEdJaEZYeTlZaFlOczdBTlNPTWpoQU5hN05IRG9OdlduNExJdnBHa3JoTlVEU1hlSF93bWs1YXhmaC1JWUs1R2RjSGdnNG81VzNJT2sxUHh0UGdSSGI4V3gzVm11RTlCSVU?oc=5",
               "signal": "watch"
             },
             {
               "headline": "红外检漏仪市场展望2035：制冷剂法规与安全强制要求推动扩张",
-              "detail": "制冷剂环保法规与安全强制要求是红外检漏仪市场扩张的关键推动因素。",
+              "detail": "IndexBox报告显示，制冷剂法规和安全强制要求是红外检漏仪市场扩张的关键因素。",
               "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONTFOU25kRVNZaTdGeHpDckRhS1hac19EdFhPMjB6TEdkc2lOQ2p3N0pReTNJNXc4SjVZYTVLcmF2aE9zQWcxS2RsWDNSZEtoMmh1MTFxemZQM2M5WkxERWx5bDcwcWo4MnBQNFRIbWNZVGlFcW9PbVAyQnR5T2poQUFMeWswZnhLZS1JejVmbWJoTXg5dE5VWWs5MC1TS2cyZEthajFjVHhGUEJVRmg1QXJtQk1KU0FqSVpCLUhsdGNEbmJ4X3ZlRW5aZ0ZmQkFjaTY5S0VxZDhRUmE1UGpWeFpNRjE1dEtwTDFkbHZB?oc=5",
               "signal": "watch"
             }
@@ -46,7 +40,27 @@
     },
     {
       "name": "二、火焰探测",
-      "sections": []
+      "sections": [
+        {
+          "title": "1. 市场趋势与政策标准",
+          "items": [
+            {
+              "headline": "增强型消防系统市场展望2035：数据中心与高层建筑需求驱动增长",
+              "detail": "IndexBox报告指出，数据中心和高层建筑的需求是增强型消防系统市场增长的主要动力，火焰探测作为消防系统的重要组成部分有望受益。",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQczdOYTF1cG5IbTVjOWpXc1ZjaUhDNUFpalVwNW05T2tPZW54T3pQMjFXdFJLRkR5UmhCM3ZkVVRGQnFaZUZHYmFra29RZFN3c1hUUlFfZy1KN2drSlA4RTAwUTNTYkt4T1RIX1dOYUFNM2RDa1IwcW5mVWFIeW9SenFOZTU0U21NcFp4bVdYMUdBWFQzOUFtNDNwc3N2RUZmRGMyMGlVRnZEVlFjTm0tYVV6eFlsYmo2ZWx3X0lGcDVmM3BBTmlIOVVCbVJzOGh4VTl1eDNhWV9Wa2JI?oc=5",
+              "signal": "watch"
+            }
+          ]
+        },
+        {
+          "title": "2. 各厂家最新产品动态",
+          "items": []
+        },
+        {
+          "title": "3. 高增长垂直领域",
+          "items": []
+        }
+      ]
     },
     {
       "name": "三、气体及火焰传感器",
@@ -55,21 +69,21 @@
           "title": "1. 市场趋势与政策标准",
           "items": [
             {
-              "headline": "2026传感器大会在郑州开幕",
-              "detail": "传感器行业盛会开幕，汇聚院士专家与龙头企业，共议产业发展。",
+              "headline": "2026传感器大会在郑州开幕，聚焦智能传感器与AI融合",
+              "detail": "2026传感器大会在郑州开幕，院士专家和龙头企业共话“感知世界 智创未来”，中国智能传感器加速链接AI新赛道，从“单一感知”向“感算一体”演进。",
               "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JMmxrNnNfZGp3X2MtbUxNMXJBQmJGTkYyZ3RZZ3BTbWxvN1JLMWN3a2syREVsYUtXQXc1QXNONHNFZ00tbG1YTlFVSVJ5ZnRBZkRDdzZjSnJzRzdtMHpRdXFGNy1kQ0xHX0lNZUFR?oc=5",
               "signal": "watch"
             },
             {
-              "headline": "赛迪报告重磅发布！传感器产业冲刺万亿级市场，郑州实力出圈",
-              "detail": "赛迪报告指出传感器产业正冲刺万亿级市场规模，郑州在产业布局中表现突出。",
+              "headline": "赛迪报告：传感器产业冲刺万亿级市场，郑州实力出圈",
+              "detail": "赛迪报告重磅发布，指出传感器产业正冲刺万亿级市场，郑州在传感器产业领域表现突出。",
               "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQmtsRXpFajNmelRGak1NcHc5dTVEbzVzemU3YlczRUEyM3otVDVqaUxkRmtBUlNCamV1Q2MyRVJqYnBJLUZsRl9GV21NRDNNdjE4dUNsN01VTm9DTndYMGNSbFF6QzJnbXEyRkRCU0k5WU9Da1daM0NmN01xdmROMy1kS2UxRHRvSHRjSA?oc=5",
               "signal": "watch"
             },
             {
-              "headline": "从“单一感知”到“感算一体” 中国智能传感器加速链接AI新赛道",
-              "detail": "中国智能传感器产业正从单一感知向感算一体演进，加速与人工智能技术融合。",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hQ21UZkN0OHc1Y1k0Y0hZN2tOQmlUZEFnOUREcjhxRTQxZHo2UzRFT0owUnFZV3ZGaE5neFBDMkE2LVdMdmwzMTExWTNBMTRJM3oyREhUWHZzdGtPbUp1LXVvUkQwZDJp?oc=5",
+              "headline": "郑州传感器产业向“新”而行，链接人工智能新赛道",
+              "detail": "郑州传感产业积极向新而行，链接人工智能新赛道，推动传感器技术升级和产业应用。",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sMHBfRDJSa2xxeGRyYTZ2WTJQdmJsSTZaX2FGMTBuWHBMOGQ0a0FXSGxFLTdpNlk1bVQyeDhUSXJReGVQejRoeTFaekthWUJDcmtV?oc=5",
               "signal": "watch"
             }
           ]
