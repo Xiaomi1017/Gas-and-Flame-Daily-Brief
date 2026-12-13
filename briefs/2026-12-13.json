@@ -1,19 +1,25 @@
 {
   "date": "2026-12-13",
-  "daily_summary": "气体检测市场受合规与物联网驱动持续扩张，传感器产业向万亿级市场冲刺，郑州传感产业链全景亮相。",
+  "daily_summary": "2026传感器大会聚焦智能传感与AI融合，传感器产业冲刺万亿级市场；MEMS湿度传感器受电动化与空气质量法规推动，预计7%-9%复合增长。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "气体检测配件与监测仪市场受合规要求和更换需求支撑，预计至2035年持续扩张；红外检漏仪受制冷剂法规与安全强制要求推动增长。",
+      "market_overview": "气体探测领域受益于传感器产业整体升级，AI与嗅觉识别技术融合成为新趋势，河南造机器人可识别上百种气味，展示气体传感在机器人领域的应用潜力。",
       "policies": [],
       "market_data": [],
-      "products": [],
+      "products": [
+        {
+          "brand": "",
+          "region": "",
+          "items": []
+        }
+      ],
       "segments": [],
       "sections": []
     },
     {
       "name": "火焰探测",
-      "market_overview": "今日无直接相关火焰探测新闻动态。",
+      "market_overview": "火焰探测领域暂无直接相关新闻，但传感器产业整体向智能化、多感官融合方向发展，为火焰探测技术升级提供生态支持。",
       "policies": [],
       "market_data": [],
       "products": [],
@@ -56,10 +62,35 @@
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "传感器产业冲刺万亿级市场，郑州传感产业链全景亮相，机器嗅觉可识别上百种气味，MEMS湿度传感器受电动化与空气质量法规推动预计7%—9%复合增长。",
+      "market_overview": "传感器产业冲刺万亿级市场，郑州传感产业链接人工智能新赛道；MEMS湿度传感器市场受电动化与空气质量法规推动，预计2035年前复合增长7%-9%。",
       "policies": [],
-      "market_data": [],
-      "products": [],
+      "market_data": [
+        {
+          "value": "",
+          "label": ""
+        },
+        {
+          "value": "",
+          "label": ""
+        }
+      ],
+      "products": [
+        {
+          "brand": "",
+          "region": "",
+          "items": []
+        },
+        {
+          "brand": "",
+          "region": "",
+          "items": []
+        },
+        {
+          "brand": "",
+          "region": "",
+          "items": []
+        }
+      ],
       "segments": [],
       "sections": []
     }
