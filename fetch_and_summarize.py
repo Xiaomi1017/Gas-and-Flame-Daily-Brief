@@ -5,7 +5,12 @@ import xml.etree.ElementTree as ET
 TIANAPI_KEY = os.environ.get("TIANAPI_KEY","")
 DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY","")
 
-# 增加了 Citytech、Alphasense、Membrane、盛密科技等上游传感器巨头
+# 【修复时区】强制使用东八区北京时间
+def get_bj_time():
+    utc_now = datetime.datetime.utcnow()
+    bj_now = utc_now + datetime.timedelta(hours=8)
+    return bj_now
+
 CORE_COMPANIES = [
     "霍尼韦尔 气体检测", "汉威科技 气体传感器", "特安 气体探测器", 
     "理研 RIKEN 气体检测", "梅思安 MSA 气体检测", "德尔格 Dräger 气体检测",
@@ -13,7 +18,6 @@ CORE_COMPANIES = [
     "英思科 气体检测", "新宇宙 气体检测", "聚光科技 气体监测",
     "翼捷 气体探测器", "盟莆安 气体检测", "气体探测 政策 标准", 
     "火焰探测 新品 认证", "气体传感器 MEMS",
-    # 🌟 新增传感器核心玩家
     "Citytech 气体传感器", "Alphasense 气体传感器", 
     "Membrane 气体传感器", "盛密科技 气体传感器"
 ]
@@ -84,7 +88,8 @@ def tender_baidu_search(q):
             items = []
             for link, title in matches[:5]:
                 clean_title = re.sub(r'<[^>]+>', '', title).strip()
-                if any(kw in clean_title for kw in ['招标', '中标', '采购', '成交']):
+                # 过滤掉纯广告和代理机构
+                if any(kw in clean_title for kw in ['招标', '中标', '采购', '成交']) and '代理' not in clean_title and '政策' not in clean_title:
                     items.append({"title": clean_title, "link": link, "snippet": ""})
             return items
     except Exception: return []
@@ -100,47 +105,47 @@ def force_urls(brief):
     return brief
 
 def ask_deepseek_daily(raw_data):
+    today_str = get_bj_time().date().isoformat()
     if not raw_data:
         raw_data = [{"title": "今日暂无最新动态。", "link": "", "snippet": ""}]
     
-    # 🌟 强化了传感器板块的指令
-    prompt = """你是顶级行业分析师。从下方真实新闻素材中提取内容，构建“今日研报”。
-**严禁编造数据！所有数据必须来源于素材。素材没写的，你可以总结趋势，但不要捏造。**
+    prompt = f"""你是顶级行业分析师。从下方真实新闻素材中提取内容，构建“今日研报”。
+**绝对禁止编造数据！如果没有查到具体的数字、标准号，宁可留空，也绝不允许捏造！**
 严格分为四大类：“气体探测”、“火焰探测”、“垂直领域”、“气体及火焰传感器”。
-JSON结构：
-{
-"date":"YYYY-MM-DD",
+JSON结构要求（不要输任何多余文字）：
+{{
+"date":"{today_str}",
 "daily_summary": "一句话总结今日核心洞察",
 "categories": [
-  {
+  {{
     "name": "气体探测",
     "market_overview": "一段市场趋势总结",
-    "policies": [{"standard": "标准号", "status": "状态", "content": "核心内容"}],
-    "market_data": [{"value": "数字", "label": "指标", "trend": "up"}],
-    "products": [{"brand": "品牌", "region": "国内/国外", "items": ["产品动态"]}]
-  },
-  {"name": "火焰探测", "market_overview": "...", "policies": [], "market_data": [], "products": []},
-  {
+    "policies": [{{"standard": "标准号", "status": "状态", "content": "核心内容"}}],
+    "market_data": [{{"value": "数字", "label": "指标", "trend": "up"}}],
+    "products": [{{"brand": "品牌", "region": "国内/国外", "items": ["产品动态"]}}]
+  }},
+  {{"name": "火焰探测", "market_overview": "...", "policies": [], "market_data": [], "products": []}},
+  {{
     "name": "垂直领域",
     "segments": [
-      {"title": "储能行业", "icon": "🔋", "color": "green", "points": ["要点1", "要点2"]},
-      {"title": "数据中心", "icon": "🖥️", "color": "orange", "points": ["要点1"]},
-      {"title": "船舶行业", "icon": "🚢", "color": "blue", "points": ["要点1"]}
+      {{"title": "储能行业", "icon": "🔋", "color": "green", "points": ["要点1"]}},
+      {{"title": "数据中心", "icon": "🖥️", "color": "orange", "points": ["要点1"]}},
+      {{"title": "船舶行业", "icon": "🚢", "color": "blue", "points": ["要点1"]}}
     ]
-  },
-  {
+  }},
+  {{
     "name": "气体及火焰传感器", 
-    "market_overview": "传感器上游市场概况...", 
+    "market_overview": "传感器市场概况...", 
     "policies": [], 
     "market_data": [], 
     "products": [
-       // 特别注意：必须重点提取并列出以下传感器巨头的动态（如果有新闻的话）：
-       // Citytech, Alphasense, Membrane, 盛密科技, 汉威科技等。如果没有相关新闻，则留空。
+       // 重点提取：Citytech, Alphasense, Membrane, 盛密科技, 汉威等。没有就留空。
     ] 
-  }
+  }}
 ]
-}
-如果没有相关内容，policies/market_data可以为空数组[]，但 products 和 market_overview 必须有内容。只输出JSON。"""
+}}
+如果没有相关内容，policies/market_data可以为空数组[]，但 products 和 market_overview 必须有内容。"""
+    
     body = json.dumps({"model": "deepseek-chat", "messages": [{"role":"system","content":prompt}, {"role":"user","content":json.dumps(raw_data, ensure_ascii=False)[:20000]}], "temperature": 0.2}).encode()
     req = urllib.request.Request("https://api.deepseek.com/v1/chat/completions", data=body, headers={"Authorization":"Bearer "+DEEPSEEK_KEY, "Content-Type":"application/json"})
     with urllib.request.urlopen(req, timeout=120) as r:
@@ -151,18 +156,28 @@ JSON结构：
 
 def ask_deepseek_weekly(today, current_news_raw):
     history_text = ""
+    # 【修复历史读取 Bug】兼容最新的研报格式
     for i in range(1, 8):
-        d = (datetime.date.today() - datetime.timedelta(days=i)).isoformat()
+        d = (get_bj_time().date() - datetime.timedelta(days=i)).isoformat()
         path = f"briefs/{d}.json"
         if os.path.exists(path):
             try:
                 with open(path, "r", encoding="utf-8") as f:
                     hist_data = json.load(f)
+                    # 提取 market_overview
                     for cat in hist_data.get("categories", []):
-                        for sec in cat.get("sections", []):
-                            for item in sec.get("items", []):
-                                history_text += f"- {item.get('headline','')}: {item.get('detail','')}\n"
+                        if cat.get("market_overview"):
+                            history_text += f"- {cat.get('name')}概况: {cat.get('market_overview')}\n"
+                        # 提取 products
+                        for prod in cat.get("products", []):
+                            for item in prod.get("items", []):
+                                history_text += f"- {prod.get('brand')}: {item}\n"
+                        # 提取垂直领域 segments
+                        for seg in cat.get("segments", []):
+                            for pt in seg.get("points", []):
+                                history_text += f"- {seg.get('title')}: {pt}\n"
             except: pass
+    
     if len(history_text) < 500:
         for n in current_news_raw: history_text += f"- {n.get('title','')}: {n.get('snippet','')}\n"
 
@@ -200,10 +215,10 @@ def extract_tenders(tender_raw_data):
     except: return []
 
 def main():
-    today = datetime.date.today().isoformat()
+    today = get_bj_time().date().isoformat()
     news_raw = []
     
-    print("1. 抓取全网新闻、公众号与传感器巨头...")
+    print("1. 抓取全网新闻与公众号...")
     for q in CORE_COMPANIES:
         res = google_news_search(q)
         if not res: res = tianapi_search(q)
