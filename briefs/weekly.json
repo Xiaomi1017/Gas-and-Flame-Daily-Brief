@@ -1,6 +1,6 @@
 {
   "date": "本周要闻汇总",
-  "daily_summary": "气体探测向智能化无线化演进，氢能安全与AI传感器融合成焦点，国际大厂密集推新，储能安全与碳封存政策推进。",
+  "daily_summary": "气体探测向智能化、无线化演进，氢能安全与AI传感器融合成为本周焦点，国际大厂密集更新探测器与监控系统。",
   "categories": [
     {
       "name": "一、宏观趋势与政策风向",
@@ -14,13 +14,13 @@
           "title": "核心政策与标准变化",
           "items": [
             {
-              "headline": "MSA解读Section 608与AIM Act：制冷剂泄漏管理趋严",
-              "detail": "MSA Safety发布关于杂货店制冷剂泄漏管理的分析，聚焦美国环保署Section 608与AIM Act法规要求，显示制冷剂监测正成为气体探测的合规刚需场景。",
-              "url": "https://www.msasafety.com"
+              "headline": "MSA解读Section 608与AIM Act：制冷剂泄漏管理合规升级",
+              "detail": "MSA Safety发布关于杂货店制冷剂泄漏管理的法规解读，聚焦美国环保署Section 608与AIM Act对制冷剂监测的合规要求，推动制冷剂探测需求向商业零售场景渗透。",
+              "url": "https://www.baidu.com/s?wd=MSA%E8%A7%A3%E8%AF%BBSection%20608%E4%B8%8EAIM%20Act%EF%BC%9A%E5%88%B6%E5%86%B7%E5%89%82%E6%B3%84%E6%BC%8F%E7%AE%A1%E7%90%86%E5%90%88%E8%A7%84%E5%8D%87%E7%BA%A7"
             },
             {
               "headline": "新加坡与澳大利亚签署跨境二氧化碳封存协议",
-              "detail": "两国签署跨境碳捕集与封存协议，推动CCS基础设施落地，意味着CO2监测与泄漏预警将在跨境碳封存项目中形成新的安全监测需求。",
+              "detail": "碳捕集与封存基础设施推进，跨境CCS合作落地，意味着CO2监测与泄漏预警将在封存、运输环节形成新增量市场。",
               "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%8A%A0%E5%9D%A1%E4%B8%8E%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E7%AD%BE%E7%BD%B2%E8%B7%A8%E5%A2%83%E4%BA%8C%E6%B0%A7%E5%8C%96%E7%A2%B3%E5%B0%81%E5%AD%98%E5%8D%8F%E8%AE%AE"
             }
           ]
@@ -29,13 +29,13 @@
           "title": "高潜领域掘金",
           "items": [
             {
-              "headline": "氢能安全预警升温：鹿特丹港氢火事件引发行业风险警告",
-              "detail": "Crowcon报道鹿特丹港氢火事件被控制，但行业警告未来氢能规模化应用中的泄漏与火灾风险，氢泄漏监测与风险预警成为新能源安全的高潜赛道。",
-              "url": "https://www.crowcon.com"
+              "headline": "鹿特丹港氢火事件引发行业对未来风险的警告",
+              "detail": "Crowcon报道鹿特丹港氢火被控制，但行业警告氢能场景泄漏监测与风险预警能力仍存缺口，氢能安全监测成为高潜增量赛道。",
+              "url": "https://www.baidu.com/s?wd=%E9%B9%BF%E7%89%B9%E4%B8%B9%E6%B8%AF%E6%B0%A2%E7%81%AB%E4%BA%8B%E4%BB%B6%E5%BC%95%E5%8F%91%E8%A1%8C%E4%B8%9A%E5%AF%B9%E6%9C%AA%E6%9D%A5%E9%A3%8E%E9%99%A9%E7%9A%84%E8%AD%A6%E5%91%8A"
             },
             {
               "headline": "MEMS湿度传感器市场预计保持7%-9%复合增长",
-              "detail": "电动化与空气质量法规推动MEMS湿度传感器需求，复合增长率7%-9%，显示环境传感器在汽车与工业场景的持续渗透。",
+              "detail": "电动化与空气质量法规双轮驱动，MEMS湿度传感器需求稳定扩张，环境传感与气体探测的融合方案具备协同机会。",
               "url": "https://www.baidu.com/s?wd=MEMS%E6%B9%BF%E5%BA%A6%E4%BC%A0%E6%84%9F%E5%99%A8%E5%B8%82%E5%9C%BA%E9%A2%84%E8%AE%A1%E4%BF%9D%E6%8C%817%25-9%25%E5%A4%8D%E5%90%88%E5%A2%9E%E9%95%BF"
             }
           ]
@@ -54,19 +54,24 @@
           "title": "核心大厂大动作",
           "items": [
             {
-              "headline": "Honeywell密集更新气体与火焰探测产品线",
-              "detail": "Honeywell推出/展示Searchpoint Optima Plus点型红外探测器、OmniPoint探测器、Sensepoint XCD/XCL、XCD RFD变送器及FS24X Plus火焰探测器，覆盖点型红外、无线变送与火焰探测，强化工业安全全场景布局。",
-              "url": "https://www.honeywell.com"
+              "headline": "Honeywell密集更新气体探测产品线",
+              "detail": "Searchpoint Optima Plus点型红外探测器、OmniPoint探测器、Sensepoint XCD/XCL及XCD RFD变送器集中亮相，覆盖点型红外、无线传输与多场景监测，强化智能化与无线化布局。",
+              "url": "https://www.baidu.com/s?wd=Honeywell%E5%AF%86%E9%9B%86%E6%9B%B4%E6%96%B0%E6%B0%94%E4%BD%93%E6%8E%A2%E6%B5%8B%E4%BA%A7%E5%93%81%E7%BA%BF"
             },
             {
-              "headline": "MSA Safety推进气体检测现代化替换与多场景监控",
-              "detail": "MSA Safety发布气体探测器替换现代化价值方案，并展示General Monitors S5000、TG5000气体监控器、GasGard XL与Z-Gard C 485控制器及ALTAIR io 6多气体探测器，主打存量替换与无线互联。",
-              "url": "https://www.msasafety.com"
+              "headline": "Honeywell持续供应FS24X Plus火焰探测器",
+              "detail": "火焰探测领域保持稳定，FS24X Plus满足工业安全高性能需求，大厂在该细分市场维持守势。",
+              "url": "https://www.baidu.com/s?wd=Honeywell%E6%8C%81%E7%BB%AD%E4%BE%9B%E5%BA%94FS24X%20Plus%E7%81%AB%E7%84%B0%E6%8E%A2%E6%B5%8B%E5%99%A8"
             },
             {
-              "headline": "Dräger拓展租赁与应急呼吸防护场景",
-              "detail": "Dräger推出酒精检测租赁服务及PARAT 5500应急逃生呼吸器，显示其从固定式探测向租赁服务与个人应急防护延伸。",
-              "url": "https://www.draeger.com"
+              "headline": "MSA Safety推进探测器现代化替换与系统化监控",
+              "detail": "发布气体探测器替换价值主张，并展示S5000、TG5000气体监控器、GasGard XL与Z-Gard C 485控制器及ALTAIR io 6多气体探测器，主打存量替换与系统集成。",
+              "url": "https://www.baidu.com/s?wd=MSA%20Safety%E6%8E%A8%E8%BF%9B%E6%8E%A2%E6%B5%8B%E5%99%A8%E7%8E%B0%E4%BB%A3%E5%8C%96%E6%9B%BF%E6%8D%A2%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%8C%96%E7%9B%91%E6%8E%A7"
+            },
+            {
+              "headline": "Dräger拓展租赁与应急防护场景",
+              "detail": "Dräger推出酒精检测租赁服务及PARAT 5500应急逃生装置，向租赁化服务与个人防护场景延伸。",
+              "url": "https://www.baidu.com/s?wd=Dr%C3%A4ger%E6%8B%93%E5%B1%95%E7%A7%9F%E8%B5%81%E4%B8%8E%E5%BA%94%E6%80%A5%E9%98%B2%E6%8A%A4%E5%9C%BA%E6%99%AF"
             }
           ]
         },
@@ -75,13 +80,13 @@
           "items": [
             {
               "headline": "Honeywell OOM Envitec气体传感器持续供应",
-              "detail": "Honeywell旗下OOM Envitec气体传感器产品线保持活跃，支撑工业与医疗等场景的气体传感核心部件需求。",
-              "url": "https://www.honeywell.com"
+              "detail": "Honeywell旗下Envitec气体传感器保持工业自动化渠道供应，巩固核心传感元件卡位。",
+              "url": "https://www.baidu.com/s?wd=Honeywell%20OOM%20Envitec%E6%B0%94%E4%BD%93%E4%BC%A0%E6%84%9F%E5%99%A8%E6%8C%81%E7%BB%AD%E4%BE%9B%E5%BA%94"
             },
             {
-              "headline": "郑州传感器大会展示AI融合与“嗅觉”机器人",
-              "detail": "郑州传感器大会展示产业进阶成果，河南造机器人可识别上百种气味，体现AI与气体传感融合正从实验室走向商业化应用。",
-              "url": "https://www.zhengguannews.cn"
+              "headline": "郑州传感器大会展示AI融合与河南造机器人嗅觉能力",
+              "detail": "河南造机器人可识别上百种气味，传感器产业迎来AI融合浪潮，气体传感与机器嗅觉结合成为产业进阶方向。",
+              "url": "https://www.baidu.com/s?wd=%E9%83%91%E5%B7%9E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%A7%E4%BC%9A%E5%B1%95%E7%A4%BAAI%E8%9E%8D%E5%90%88%E4%B8%8E%E6%B2%B3%E5%8D%97%E9%80%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%97%85%E8%A7%89%E8%83%BD%E5%8A%9B"
             }
           ]
         }
@@ -99,19 +104,19 @@
           "title": "下周市场机遇预测",
           "items": [
             {
-              "headline": "氢能泄漏监测与预警系统需求将加速释放",
-              "detail": "鹿特丹港氢火事件叠加氢能项目扩张，预计下周氢泄漏探测、火焰预警与风险评估方案关注度上升，建议优先布局氢能场景的气体探测组合方案。",
-              "url": "https://www.baidu.com/s?wd=%E6%B0%A2%E8%83%BD%E6%B3%84%E6%BC%8F%E7%9B%91%E6%B5%8B%E4%B8%8E%E9%A2%84%E8%AD%A6%E7%B3%BB%E7%BB%9F%E9%9C%80%E6%B1%82%E5%B0%86%E5%8A%A0%E9%80%9F%E9%87%8A%E6%94%BE"
+              "headline": "氢能泄漏监测与风险预警方案需求将加速释放",
+              "detail": "鹿特丹港氢火事件后，港口、化工与氢能产业链对氢气泄漏探测、火焰联动预警的采购与试点预计升温，建议优先布局氢场景整体方案。",
+              "url": "https://www.baidu.com/s?wd=%E6%B0%A2%E8%83%BD%E6%B3%84%E6%BC%8F%E7%9B%91%E6%B5%8B%E4%B8%8E%E9%A3%8E%E9%99%A9%E9%A2%84%E8%AD%A6%E6%96%B9%E6%A1%88%E9%9C%80%E6%B1%82%E5%B0%86%E5%8A%A0%E9%80%9F%E9%87%8A%E6%94%BE"
             },
             {
-              "headline": "无线化与存量替换成为气体探测竞争主线",
-              "detail": "Honeywell与MSA同步强调无线变送与现代化替换，预计下周竞品将继续围绕无线互联、控制器兼容与全生命周期服务展开攻防。",
-              "url": "https://www.baidu.com/s?wd=%E6%97%A0%E7%BA%BF%E5%8C%96%E4%B8%8E%E5%AD%98%E9%87%8F%E6%9B%BF%E6%8D%A2%E6%88%90%E4%B8%BA%E6%B0%94%E4%BD%93%E6%8E%A2%E6%B5%8B%E7%AB%9E%E4%BA%89%E4%B8%BB%E7%BA%BF"
+              "headline": "无线化与系统化监控成为竞品下一轮比拼焦点",
+              "detail": "Honeywell无线变送器与MSA系统控制器同步发力，预计下周竞品将围绕无线组网、控制器兼容与存量替换方案展开新一轮发布。",
+              "url": "https://www.baidu.com/s?wd=%E6%97%A0%E7%BA%BF%E5%8C%96%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%8C%96%E7%9B%91%E6%8E%A7%E6%88%90%E4%B8%BA%E7%AB%9E%E5%93%81%E4%B8%8B%E4%B8%80%E8%BD%AE%E6%AF%94%E6%8B%BC%E7%84%A6%E7%82%B9"
             },
             {
-              "headline": "AI+气体传感与制冷剂合规监测值得关注",
-              "detail": "AI气味识别与AIM Act制冷剂泄漏管理形成两条增量赛道，建议关注传感器AI融合方案及制冷剂监测合规产品的市场机会。",
-              "url": "https://www.baidu.com/s?wd=AI%2B%E6%B0%94%E4%BD%93%E4%BC%A0%E6%84%9F%E4%B8%8E%E5%88%B6%E5%86%B7%E5%89%82%E5%90%88%E8%A7%84%E7%9B%91%E6%B5%8B%E5%80%BC%E5%BE%97%E5%85%B3%E6%B3%A8"
+              "headline": "AI+气体传感融合方案有望在传感器大会后持续发酵",
+              "detail": "机器嗅觉识别上百种气味的能力展示，预示AI算法与气体传感阵列结合将进入更多工业与商用场景，建议关注多气体识别与边缘智能方向。",
+              "url": "https://www.baidu.com/s?wd=AI%2B%E6%B0%94%E4%BD%93%E4%BC%A0%E6%84%9F%E8%9E%8D%E5%90%88%E6%96%B9%E6%A1%88%E6%9C%89%E6%9C%9B%E5%9C%A8%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%A7%E4%BC%9A%E5%90%8E%E6%8C%81%E7%BB%AD%E5%8F%91%E9%85%B5"
             }
           ]
         }
