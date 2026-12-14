@@ -1,6 +1,7 @@
 import os, json, re, datetime, time
 import urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
+import email.utils # 专门用于解析老外新闻的时间戳
 
 TIANAPI_KEY = os.environ.get("TIANAPI_KEY","")
 DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY","")
@@ -14,7 +15,6 @@ CN_QUERIES = [
     "气体探测 政策 标准", "气体传感器 MEMS", "Citytech 气体传感器", "Alphasense 气体传感器", "盛密科技 气体传感器"
 ]
 
-# 🌟【终极修改】放弃强搜官网，改用更宽泛的英文关键词 + 直连外网通稿社
 EN_QUERIES = [
     "Honeywell gas detection new release",
     "MSA Safety gas detector",
@@ -28,14 +28,10 @@ EN_QUERIES = [
     "Semiconductor gas detection"
 ]
 
-# 🌟【新增】直接抓取欧美企业新闻通稿库的 RSS（纯正一手英文原文）
 GLOBAL_RSS_FEEDS = [
-    # Business Wire 的工业制造与科技版块 (经常有大厂通稿)
     "https://feed.businesswire.com/rss/home/?rss=G22",
     "https://feed.businesswire.com/rss/home/?rss=G11",
-    # PR Newswire 的能源与科技版块
     "https://www.prnewswire.com/rss/news-releases-list.rss",
-    # 行业顶级媒体
     "https://www.gasworld.com/rss/"
 ]
 
@@ -68,21 +64,36 @@ def google_news_search(q, is_en=False):
                     for item in root.findall('.//item')[:10]]
     except Exception: return []
 
-# 🌟【新增】直连外网 RSS 抓取函数
+# 🌟【核心修复】外网 RSS 抓取，加入时间校验和双重关键词过滤
 def fetch_global_rss(url):
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'})
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
             root = ET.fromstring(r.read())
             items = []
-            for item in root.findall('.//item')[:10]:
+            now_utc = datetime.datetime.now(datetime.timezone.utc)
+            
+            for item in root.findall('.//item')[:20]: # 多抓一点，后面再过滤
                 title = item.find('title').text if item.find('title') is not None else ""
                 link = item.find('link').text if item.find('link') is not None else ""
                 desc = item.find('description').text if item.find('description') is not None else ""
+                pub_date_str = item.find('pubDate').text if item.find('pubDate') is not None else ""
+                
+                # 1. 时间过滤（防止抓到陈年老新闻）
+                is_recent = True
+                if pub_date_str:
+                    try:
+                        pub_date = email.utils.parsedate_to_datetime(pub_date_str)
+                        days_diff = (now_utc - pub_date).days
+                        if days_diff > 30: # 超过30天的不要
+                            is_recent = False
+                    except: pass
+                
                 if desc: desc = re.sub('<[^<]+>', '', desc)[:200]
-                # 过滤一下，只保留可能跟气体/传感器/消防有关的
-                text_to_check = (title + desc).lower()
-                if any(kw in text_to_check for kw in ['gas', 'sensor', 'detector', 'safety', 'flame', 'fire', 'hazard']):
+                text_to_check = (title + " " + desc).lower()
+                
+                # 2. 关键词过滤（只保留跟行业相关的）
+                if is_recent and any(kw in text_to_check for kw in ['gas', 'sensor', 'detector', 'safety', 'flame', 'fire', 'hazard']):
                     if link: 
                         items.append({"title": title, "link": link, "snippet": desc})
             return items
@@ -294,11 +305,11 @@ def main():
         print(f" - 英文词 '{q}' 抓到 {len(res)} 条数据")
         time.sleep(1) 
         
-    print("3. 直连海外企业通稿社 RSS (绝对一手英文原文)...")
+    print("3. 直连海外企业通稿社 RSS (带时间与关键词双重过滤)...")
     for feed_url in GLOBAL_RSS_FEEDS:
         res = fetch_global_rss(feed_url)
         news_raw += res
-        print(f" - RSS源 '{feed_url}' 命中 {len(res)} 条相关英文通稿")
+        print(f" - RSS源 '{feed_url}' 过滤后保留 {len(res)} 条最新英文通稿")
         time.sleep(1)
 
     print("4. 抓取公众号与招投标...")
