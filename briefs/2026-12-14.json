@@ -1,13 +1,23 @@
 {
   "date": "2026-12-14",
-  "daily_summary": "2026传感器大会在郑州开幕，聚焦智能传感与AI融合；气体探测领域市场报告与新品动态活跃，BESS消防安全受关注。",
+  "daily_summary": "2026传感器大会在郑州开幕，传感器产业冲刺万亿级市场；气体传感器市场预计2035年达37.8亿美元，BESS储能消防安全与船舶IMO新规成为气体探测增长新引擎。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "全球气体探测市场持续增长，技术创新聚焦热插拔、低总拥有成本与智能化管理；加拿大有毒气体探测器市场预计至2035年保持增长；BESS消防安全成为热点，Honeywell、Siemens等头部企业引领。",
+      "market_overview": "全球气体探测市场持续扩张，气体传感器行业预计2035年达37.8亿美元。船舶领域IMO新规推动船用气体探测需求升级；储能BESS消防安全成为气体探测新兴增长点，Honeywell、Siemens、Fike等头部企业加速布局。新一代气体探测器向热插拔、低TCO、App智能管理方向演进。",
       "policies": [],
       "market_data": [],
       "products": [
+        {
+          "brand": "Honeywell",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Top 10 BESS Fire Safety Companies in 2027: Honeywell, Siemens, Fike and Battery Storage Protection Technologies",
+              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa2RSM2VuazZWVGxZTzcwYnFtZGJzb3hqU01RMm1iOGozc3pLaVFMOWlkdHl2a0ZJZU90S3MxVER2VkprbG9nRnlUSTRVaC1zclB6c3RmN25VUzV0QmZlQTA2NV85cnFrb2NTYXUtbEZibGtSSkVLaUFhTDRNMWd6bTNkTHJSUjRPRndsUjFlQWNQVmhBNVlPQkxQOGpmdTRySVZvbnVUSVpKNF9QdjRobXJxdkZSM0VMR0FnenF3Zmc1dTBQRUoyUS1tSDc3bHdIby1ybmc4VFlfcVFnWXlFTDBzNVQwOS0zOENQVFFn?oc=5"
+            }
+          ]
+        },
         {
           "brand": "Conspec Controls",
           "region": "国外",
@@ -29,12 +39,30 @@
           ]
         },
         {
-          "brand": "Microwatt Controls",
+          "brand": "GHGSat",
           "region": "国外",
           "items": [
             {
-              "text": "Microwatt Controls: Connecting Industrial Innovation With Safer, Smarter Field Operations",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVVliZi1kTHR6MXJROTE4S1NXaFc1RW55c1JLejNhaDhId0UzUmI5c2FxWWNNbWtXd1RreUNnVzdXTEhyWXdKUEplWkNxZlZ1YmhRbVRuVXktWjNZZ256eC1PLWdzZWRaRzFUOHVhcXNhNWktRWJwZHZRU3hNeWdqdGRwUVMtdmNpMFlHMkIwUFFHbnd3a08wakFNV1ktNWNhM2RTVWxuaWFFWGYyN2RobmhDUU5Hc0Zo?oc=5"
+              "text": "EPA approves GHGSat’s aerial methane detection technology for oil and gas inspections",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrQk8yaUVpUEdBalBrMnNBekpMcW41R09aeF9JTGVfNGhsZTBXU3Jva0NrQjFoSFVmbkdNZGljSnFFcXJvT0lHUXM0WE9hemNtS1VxY3JIWllpQ2RsRjNMbTAwQWxCa25EWDNuUFJIMVA0T3dKS1V2VE9fWndJWFU?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "行业动态",
+          "region": "国外",
+          "items": [
+            {
+              "text": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
+            },
+            {
+              "text": "Taking a smarter approach to gas safety",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM29JR0VJSHN4V1R4WU1OUlJXTUNVaXBpdFB6WlB4ZUxsUXh4Y1NHSE5aZklaWnN3ek1uVWNMM2lRcWVBcTlIS0JKOEE5X1JZVXl4ZDZWRzFUVlhtcTJZZm5Hc1NoZnJGNGo5YTVRWTBTbllabnFxOVc4am9pWktCSmZtTGNkSTMwekE4bUV3d2xQLVkyaFZKRHJZVmxiYU0?oc=5"
+            },
+            {
+              "text": "What changing IMO requirements mean for marine gas detection",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUh3RzB5MEhrQUlwOXpDODVzZ0NNX3l3N3R6eng2azVOUDlTTkJBYVJlYk1uRlBtczZFcHJPdWtfMjQ5R3NGVkQ4SlptbFNNMVJrbjZlamVHa1k3bElxck5DTzc4N0FuVlZ1dk16ZHNzWGQ3YXB4dktKMG02YmstM1h5UXVOSE1HdG9Ba0ZzLTlJMnc1RHRYdnU0RTRXNmFLTXdfd2x3?oc=5"
             }
           ]
         }
@@ -44,17 +72,27 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "火焰探测领域，BESS消防安全市场活跃，Honeywell、Siemens、Fike等企业入选Top 10；FLIR将在IMC 2026展示监测解决方案。",
+      "market_overview": "火焰探测领域向AI智能监控与多技术融合方向发展。韩国工业园区建设有毒气体传感器与AI火灾监控网络，摄像头及 allied technologies 在野火监测中应用拓展。储能BESS消防安全带动火焰探测需求增长。",
       "policies": [],
       "market_data": [],
       "products": [
         {
-          "brand": "FLIR",
+          "brand": "Korea Industrial Complex Corporation",
           "region": "国外",
           "items": [
             {
-              "text": "FLIR to showcase monitoring solutions at IMC 2026",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
+              "text": "South Korea's Korea Industrial Complex Corporation Builds Toxic-Gas Sensors and AI Fire Monitoring Networks at Eumseong, Busan Industrial Parks",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxSzR6TFdaTU5aTXdxZk9udUZjdVUySlZlVHVHb1pXT09LNGU1QmFwRVQwTDcxaXNEdWJkb1BnQlFSaEhKR1N5cV9HdGhfeDJYUUJnZnNoT2g1VjBIS2x4NzVITmtLaXdJWmdZWmlHc1pQMks0SFE?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "行业动态",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Using cameras and allied technologies",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEUVRzQ1ZkNm9GczFYbG9rWnFvM0V2bjBHQmZDNEtVSmdVMGlqam1YMzBHZEFOcHl4QjR2ZC1BSXBLTl9lb0xSZkVJOWJBY2FaSmk5U09nRC1WZ3NzeWlZejdUczlzVFlIQnVYcDZVSDQwZw?oc=5"
             }
           ]
         }
@@ -74,7 +112,8 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "Top 10 BESS Fire Safety Companies in 2027: Honeywell, Siemens, Fike and Battery Storage Protection Technologies - GreentechLead"
+            "Top 10 BESS Fire Safety Companies in 2027: Honeywell, Siemens, Fike and Battery Storage Protection Technologies 发布，储能消防安全竞争格局成型",
+            "BESS消防安全成为气体及火焰探测的重要增量市场，头部企业加速布局电池储能保护技术"
           ]
         },
         {
@@ -82,7 +121,8 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "HVAC Sensors for Data Center Market Size, Share| Growth 2034 - Fortune Business Insights"
+            "HVAC Sensors for Data Center Market Size, Share, Growth 2034 报告发布，数据中心暖通传感器市场受关注",
+            "数据中心散热与环境监测需求推动传感器市场扩容"
           ]
         },
         {
@@ -90,51 +130,65 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "What changing IMO requirements mean for marine gas detection - Cyprus Shipping News"
+            "What changing IMO requirements mean for marine gas detection：IMO新规变化推动船用气体探测需求升级",
+            "船用气体探测合规要求趋严，为气体探测厂商带来新机遇"
           ]
         },
         {
           "title": "半导体行业",
           "icon": "💻",
           "color": "purple",
-          "points": []
+          "points": [
+            "Membrane-based gas separation demonstrated for propylene recovery and carbon capture，膜法气体分离技术进展",
+            "2026传感器大会聚焦传感产业与人工智能融合，半导体及MEMS传感技术受关注"
+          ]
         }
       ],
       "sections": []
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场预计2035年达37.8亿美元；MEMS湿度传感器受电动化与空气质量法规推动，复合增长率7%-9%；新型石英-PZT双共振LITES技术提升气体传感灵敏度；多功能纤维状太阳能电池实现能量收集与气体检测一体化。",
+      "market_overview": "传感器产业冲刺万亿级市场，2026传感器大会在郑州开幕，赛迪报告发布。MEMS湿度传感器市场预计2035年前以7%—9%复合增长，电动化与空气质量法规为主要驱动力。气体传感器行业2035年预计达37.8亿美元。新型石英-PZT双共振LITES技术提升气体传感灵敏度，纤维状太阳能电池实现能量收集与气体检测多功能集成。",
       "policies": [],
       "market_data": [],
       "products": [
         {
-          "brand": "EurekAlert!",
+          "brand": "行业动态",
+          "region": "国内",
+          "items": [
+            {
+              "text": "2026传感器大会在郑州开幕",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlU3I1YmlydFNwaXBWZUlxRThiLUdiWElCSzIzenNZa1VaVWQxQm1DRnR4LU9HSUJFdHpadDNQeF9CbGQ5Wnd2dkpPaDJIMU81Ql9QRy1wZWdzbTZqQXJMVVp3RlNRc25ZNmpOMTlVNzI?oc=5"
+            },
+            {
+              "text": "探馆2026传感器大会：给机器人装上“感官”，让产业长出“智慧”",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zek9YVnBFb1Z4VjE0aEJqcTJ1VUhncjVEcTU3VnV5MVZtdW5UNDZmR0c4ZFBMZlc5SnJCRmxZbVhSUGlPbDJtQlRTeXVqWlJrTDdj?oc=5"
+            },
+            {
+              "text": "探馆传感器大会｜河南造机器人长“嗅觉”，可识别上百种气味",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HTktkSGVqSkJPZFNyNXAyeFBEdjhlSnlyWVVwM1hqWFV1THZ0amJtWDk1Mk9qZ2Z3NlZfYlRLbEg4Z2VubmVEX09OM1dFbUhaYlNOdm5FMV8?oc=5"
+            },
+            {
+              "text": "赛迪报告发布！传感器产业冲刺万亿级市场，郑州实力出圈",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PN0lIWmpZOVg3LTN6LVcycnN1QmxoU3lJZWVmcFgzazNMYzdnaGJmSkVObzlWbGU4aTloZTViSjFheW81aDBhal9NQWRpQmt2Z0E?oc=5"
+            },
+            {
+              "text": "郑州传感产业向“新”而行，链接人工智能新赛道",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sMHBfRDJSa2xxeGRyYTZ2WTJQdmJsSTZaX2FGMTBuWHBMOGQ0a0FXSGxFLTdpNlk1bVQyeDhUSXJReGVQejRoeTFaekthWUJDcmtV?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "技术前沿",
           "region": "国外",
           "items": [
             {
               "text": "Quartz-PZT dual-resonance enhanced LITES for high-sensitivity gas sensing",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwRGFKMGhQemVSTl9XSi16SUk1Q2dQNnZsb1RxUTY4dkxOZVhsLUcxbnlOYzRhdFYxUUlmTUJ4SUQ3UmNEbUhXYUtrc1pkREJMMm9hTVRLNnE1bkV1?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "AZoM",
-          "region": "国外",
-          "items": [
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb1ZCYkw2UlBwZTdmYnhicVBkSm8tNGlMdk9OVkxIekpuTTVITGhoSmVtWklNRzUwclZCdlVnNkJ6SldEalF0blgyUU5xQTJHWjdSN0FZci1lZENjSldyN1BWeW1zNXJYR2hCdWhqTGFLOUwyaXBtYW9GcUhHaW52UG1Yck10dlpsODlSb1dKWF9LY1lCSHpVbHViTGxsUkpNeW1VS0traHpRM1J4NTh0UnZkQk1YVWdJMXBqRFhYYndQTFB5RmxEb1gyaw?oc=5"
+            },
             {
               "text": "Multifunctional Fiber-Shaped Solar Cells for Energy Harvesting and Gas Detection",
               "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tb0FTNlNXZG9QeGlPbHZhNFRlSE9lbzBiWHpvUUlQbm9Yc1dRUjI2ZlRQS29GdkJiNkVyVTY1aS1RZTJXMGZBSmFGUl9HeDJzcloxZWh3?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "SUCH",
-          "region": "国外",
-          "items": [
-            {
-              "text": "SUCH Expands Multi-Category Sensor Solutions and Technical Services for Diverse Applications",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUHNIdm0tWW5ObGVMZkFGR0ZMZGFIdkJTLXRpVi1qUUFpWGhMX0NzZXgwcmhfVDVxdmx4Wk96YmRBUnhDQkVoUTQ5SnpHWUJFUjJwbGJWTDlJcFZIcl80dnNQNlN2X1hQWXlCUTNmZjBRRnl0dU1GazM5TW0tTUlrSnJpN3JHNl9JYXFRY1VyVzlWeHJWOUVELUxTVkxkeWVPU1I1RjYwT21sQXFPN1Z6ZUR6QnpiRjg?oc=5"
             }
           ]
         }
