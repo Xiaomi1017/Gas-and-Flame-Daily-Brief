@@ -14,28 +14,29 @@ CN_QUERIES = [
     "气体探测 政策 标准", "气体传感器 MEMS", "Citytech 气体传感器", "Alphasense 气体传感器", "盛密科技 气体传感器"
 ]
 
-# 🌟【核心强化】使用 Google 的 site: 高级语法，定向轰炸外网官网和垂直媒体！放宽到近30天！
+# 🌟【终极修改】放弃强搜官网，改用更宽泛的英文关键词 + 直连外网通稿社
 EN_QUERIES = [
-    # 1. 大厂官网直接定向抓取
-    "site:honeywell.com gas detection OR gas sensor",
-    "site:msasafety.com gas detector OR flame detector",
-    "site:draeger.com gas detection",
-    "site:teledyne.com gas detection OR gas sensor",
-    "site:crowcon.com gas detector",
-    "site:new-cosmos.co.jp gas detector",
-    
-    # 2. 全球垂直行业媒体定向抓取
-    "site:gasworld.com gas detection",
-    "site:ishn.com gas detection",
-    "site:processingmagazine.com gas detection",
-    "site:controleng.com gas sensor",
-    
-    # 3. 核心大厂英文搜索（短词+30天）
-    "Honeywell gas detector new release",
-    "MSA Safety gas detection",
+    "Honeywell gas detection new release",
+    "MSA Safety gas detector",
     "Draeger gas detection",
+    "Teledyne gas detection",
+    "Crowcon gas detector",
     "Alphasense gas sensor",
-    "Membrane gas sensor"
+    "Membrane gas sensor",
+    "Industrial gas detection system",
+    "Flame detector new product",
+    "Semiconductor gas detection"
+]
+
+# 🌟【新增】直接抓取欧美企业新闻通稿库的 RSS（纯正一手英文原文）
+GLOBAL_RSS_FEEDS = [
+    # Business Wire 的工业制造与科技版块 (经常有大厂通稿)
+    "https://feed.businesswire.com/rss/home/?rss=G22",
+    "https://feed.businesswire.com/rss/home/?rss=G11",
+    # PR Newswire 的能源与科技版块
+    "https://www.prnewswire.com/rss/news-releases-list.rss",
+    # 行业顶级媒体
+    "https://www.gasworld.com/rss/"
 ]
 
 TARGET_ACCOUNTS = [
@@ -52,7 +53,6 @@ WECHAT_QUERIES = [f"{account} 气体 传感器 安全" for account in TARGET_ACC
 TENDER_QUERIES = ["气体探测器 招标", "气体检测 中标", "火焰探测器 招标", "储能 气体探测 招标", "汉威 气体检测 中标", "特安 气体探测器 中标", "半导体 气体检测 招标"]
 
 def google_news_search(q, is_en=False):
-    # 英文搜索放宽到近30天，并多抓取（num=10）
     if is_en:
         url = f"https://news.google.com/rss/search?q={urllib.parse.quote(q + ' when:30d')}&hl=en-US&gl=US&ceid=US:en"
     else:
@@ -65,8 +65,30 @@ def google_news_search(q, is_en=False):
             return [{"title": item.find('title').text if item.find('title') is not None else "", 
                      "link": item.find('link').text if item.find('link') is not None else "", 
                      "snippet": re.sub('<[^<]+>', '', item.find('description').text if item.find('description') is not None else "")[:200]} 
-                    for item in root.findall('.//item')[:10]] # 多抓取
+                    for item in root.findall('.//item')[:10]]
     except Exception: return []
+
+# 🌟【新增】直连外网 RSS 抓取函数
+def fetch_global_rss(url):
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            root = ET.fromstring(r.read())
+            items = []
+            for item in root.findall('.//item')[:10]:
+                title = item.find('title').text if item.find('title') is not None else ""
+                link = item.find('link').text if item.find('link') is not None else ""
+                desc = item.find('description').text if item.find('description') is not None else ""
+                if desc: desc = re.sub('<[^<]+>', '', desc)[:200]
+                # 过滤一下，只保留可能跟气体/传感器/消防有关的
+                text_to_check = (title + desc).lower()
+                if any(kw in text_to_check for kw in ['gas', 'sensor', 'detector', 'safety', 'flame', 'fire', 'hazard']):
+                    if link: 
+                        items.append({"title": title, "link": link, "snippet": desc})
+            return items
+    except Exception as e:
+        print(f"外网 RSS 抓取失败: {url}, 错误: {e}")
+        return []
 
 def tianapi_search(q):
     url = "https://apis.tianapi.com/generalnews/index?" + urllib.parse.urlencode({"key": TIANAPI_KEY, "word": q, "num": 5})
@@ -265,14 +287,21 @@ def main():
         news_raw += res
         time.sleep(1)
 
-    print("2. 使用 Site 定向轰炸外网官网和垂直媒体 (近30天)...")
+    print("2. 抓取海外谷歌英文新闻...")
     for q in EN_QUERIES:
         res = google_news_search(q, is_en=True)
         news_raw += res
-        print(f" - 英文定向词 '{q}' 抓到 {len(res)} 条外网数据")
-        time.sleep(1) # 稍微停顿，防止 Google 封禁
+        print(f" - 英文词 '{q}' 抓到 {len(res)} 条数据")
+        time.sleep(1) 
         
-    print("3. 抓取公众号与招投标...")
+    print("3. 直连海外企业通稿社 RSS (绝对一手英文原文)...")
+    for feed_url in GLOBAL_RSS_FEEDS:
+        res = fetch_global_rss(feed_url)
+        news_raw += res
+        print(f" - RSS源 '{feed_url}' 命中 {len(res)} 条相关英文通稿")
+        time.sleep(1)
+
+    print("4. 抓取公众号与招投标...")
     for q in WECHAT_QUERIES:
         news_raw += sogou_wechat_search(q)
         time.sleep(3)
@@ -282,7 +311,7 @@ def main():
     
     os.makedirs("briefs", exist_ok=True)
 
-    print("4. 生成今日研报...")
+    print("5. 生成今日研报...")
     daily_brief = ask_deepseek_daily(news_raw)
     daily_brief = force_urls(daily_brief) 
     daily_brief["date"] = today
