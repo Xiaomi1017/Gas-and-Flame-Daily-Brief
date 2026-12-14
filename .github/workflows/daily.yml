@@ -1,10 +1,10 @@
 name: daily-brief
 on:
   schedule:
-    - cron: '0 23 * * *'  # 每天 UTC 23:00 (北京时间早上 7:00) 自动运行
-    - cron: '0 4 * * *'   # 每天 UTC 04:00 (北京时间中午 12:00) 自动运行
-    - cron: '0 9 * * *'   # 每天 UTC 09:00 (北京时间下午 17:00) 自动运行
-  workflow_dispatch: {}   # 保留手动触发按钮
+    - cron: '50 22 * * *'   # 北京时间 06:50 (UTC 22:50)，避开整点拥堵，7点前出结果
+    - cron: '50 3 * * *'    # 北京时间 11:50 (UTC 03:50)，12点前出结果
+    - cron: '50 8 * * *'    # 北京时间 16:50 (UTC 08:50)，17点前出结果
+  workflow_dispatch: {}
 
 permissions:
   contents: write
