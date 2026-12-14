@@ -1,10 +1,10 @@
 {
   "date": "2026-12-14",
-  "daily_summary": "2026传感器大会在郑州开幕，聚焦万亿级传感器市场与AI融合；Honeywell、MSA、Dräger等国际巨头密集展示气体与火焰探测产品线；工业气体领域e-methanol、碳封存、氦气勘探等新能源动态活跃。",
+  "daily_summary": "Honeywell and Dräger showcase gas and flame detection portfolios; BESS fire safety and industrial gas investments highlight vertical opportunities.",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "国际气体探测巨头Honeywell、MSA Safety、Dräger持续迭代固定式与便携式气体探测产品组合，覆盖红外点式、多气体、采样系统及控制器全链条，行业向智能化、数据化运维升级。",
+      "market_overview": "Honeywell and Dräger continue to lead with advanced gas detection solutions; procurement comparisons and leak detection expansions indicate active market competition.",
       "policies": [],
       "market_data": [],
       "products": [
@@ -23,48 +23,6 @@
             {
               "text": "Sensepoint XCL Gas Detector - Honeywell",
               "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZy1ETGxUQmRJSnVpNzJOUXBtM2VqX0JGbTRRYUY0c2ZINzJfbTlBcy13bzBVNWFmSGprRWo2cHI4dUNFeEUxb1FmbUNZUTEyRWx2Z3Q5bHdORDJZWWZEQjlLcFRMSlg5R1QtZndDUW9ZSDZTOGl3WElTM2M2YzYyS2xWbmtiWW1ObTZ4a0pEUUlCWGpsRXdHTDBQT1c5aVp0ZzhkdlVoQ05lRUR4cGpxRlVTdWRibWdyTTZTa2pkNXhqdFNvTjdqaXhGZDBFdkMydC0yUkRmWHh4VnFtUzVlQzZSNUhWNXBwenc?oc=5"
-            },
-            {
-              "text": "XCD RFD Transmitter - Honeywell",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ1VET1ZhVDM4Y21pTkxvU01ZSzFfOFJSaTM4Xzc4eWkxeUFRbU1OMWwzTFlCTFM1OFEtQ2JXUHV5MTAxYUJDN25RdW9XMzgxQkVWNlVnYnFaTjFjUlhqX3U3RmtkTXF5MlNCOUZBMU5qcnR3aUJreWowNUs5dS1MVlZxR09Jd01FRDlTUVpWVkZ1VmFCQURqaTdSRm5lZXBsb1h3TUsyWkoyckhUV2NEVllDdU9TWFFWRkpnOThB?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "MSA Safety",
-          "region": "国外",
-          "items": [
-            {
-              "text": "Gas Detector Replacement: Modernization That Delivers More Value - MSA Safety",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHRmSjlBZlc2QlhTRkpCLXZ4U0ZRNWd1WW91blpPZEdJb25ma1dWc0V3bkpaUTJDc2hDeVp3UlFlNW1oaDhxWG5fYVZNb2hJbWdXZHA1OVhBLTczeUxnZ2RNM0xqbDRSTENMejhFVE1zY2l6cy1fTEJkNGtyWUlVY09pMHNKQ1dmSkJNdHlYZ1F3YzB0X1l5azJyZzZZVG16UU1fcFNkUVduakp6aGZURA?oc=5"
-            },
-            {
-              "text": "General Monitors® S5000 Gas Monitor - MSA Safety | Brazil",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUDdScm9jclBORFFvSEFkeWMzMmF0OWxaeE8xVHNBRTBmeE1GZU9qanhXcVVrZm9WWVlaX3kwdzZsaFVTMDB5eklqcmVYOXAwZVZkSHU2SFlHbzRDTHpqdkNYeHcyVTRxN1Z3VE1UZ3A2T21KaFAtTlBaSEFJMzRjWXU4Q29yMGNsYmxkN3VIdXM3SF9IZk1xdWg0cnhSZncwTS1EZklCUEJqUnpwNVhjTk56UDdCS29DUzdkeTNUWEx6M2R6akdGSzZBR21faWlkODRnRGZRQQ?oc=5"
-            },
-            {
-              "text": "ALTAIR io™ 6 Multigas Detector | MSA Safety | Italy",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcXZ3eVozend2QUZjWmt2WEJaM0tQSnUtZ1Q2RlJET05WZ2phdUpDSGIwY2dOMVdhUmVxamlKaDdUNENoTkU3Ql81ZkxrWWVsSzVlY0JxSjBfamxjU1BwQjc5MEktbnRZLUhjLWJrU1FxTjRaYm9IMHZDY2xJd3lCNjJnM1pYdDZUcjl6Vlg3Rmdoa3N1OWZ1QlpfT2NLTXlndEc0NUtKUjA4cVVBR3o0N3h6cHZmNlBNb0NYZ3dJaw?oc=5"
-            },
-            {
-              "text": "GasGard® XL Controller - MSA Safety | Brazil",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVGhMWm84SkdrLXRsRThhQnd6SC1xb0NEZGRyVVp0bWF5emE2Q2c0RURMdGUybmRZWVRZU3BMQ2JJSjR2QVg0ZGQ4OGU4dS1hOWVndlJ6TVROY2RKbTlIQWZCTmRuWmZOYjA4eGFtMXhtMm9JaVZzT25hLW5kNzVoUTZEWE91dnQxYU5mUHh2VlZaOW5qZDFIajdiRDR4d0RfM3A5OU9nZWN0ZDBzY3UxQThPRVpPTkt5bHc0Q09wVjU?oc=5"
-            },
-            {
-              "text": "TG5000 Gas Monitor - MSA Safety",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSml0S3BENTBvd0I3TjVSV1RYS3llM3hQZlJNVmtxUU1vYWl1U1BvNVNSeW9ORnFrbXNlSTJISC1OQ3c4N1dCbVQwY2JjbnNNb3BHSkk1OFpVTFF6OG1ubUhtX0VEUnhSUElHLTBiZ3dBbldMMk9yc003ZF8xR3hqcnhiWTlkMEU4MWdiOXFxZkpIY3hXQUg1UXhhdEtQbG4wVlhRLXZrbw?oc=5"
-            },
-            {
-              "text": "Z-Gard® COmbo Gas Monitor - MSA Safety",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVzRSNlI0RmZlSHhjMGRCZWMwWFNwSnFFa2FETFpnUEV1T3BVeVZidXFlOUs1aFVQYVVSVmxvUDZ3aUZ5OG42am00MDVkaGd1SEZ5Vno2Snpha1praExrbTR0LUp0dV9wbDRLLXJBbzZyeVZiZ2dUeHpOeVM3X2pmNlczaXlMZkczeWRUcmdCZ0xRaXJobU11U2p0NGNLQ0NaNmh6QTREbmtQOEZ4cWhFdGEtVldsaHZJREI5QjM2QWROYXl4RE9F?oc=5"
-            },
-            {
-              "text": "MultiGard™ 5000 Multipoint Gas Sampling System - MSA Safety",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeDJoSk5sTml3WndwN180VzkzMkNBWDhaZTBfTGZfdTBtY284WlJVZU5iRHJkMjdLRnhlaGVhTzM2TUVrLVc1ZExUd3l0aDdqcHkzZ2xBc3hac09Ra19YcUt0QTdKQ2dlaTdUWlhZQWtqUG1aRld4bXlqZjBzZFd1N3FPN3d1Y3NSRWMwYk1GVXdLUFd0ZjBsMlMyZ2NzZlYxdnZSMU5nLUxXTk5fRHk1QnJ5NzU2cEVIZHFZQTNTd2lmZ3czRlZSYUdCVTkwUQ?oc=5"
-            },
-            {
-              "text": "Z-Gard® C 485 Controller - MSA Safety",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVWt3aHlDUWZ5MGw1TjV0dmRCb05iRlZUdUVCNjRSX2R0RkZza3ZRcmZOdjVQdFlFdEVLYTE3RlpFQ3FlQzNoY1NLbGtFLS1JYXUzWDR2Z0dCenR5MlR5cUplX3puVWYycUxOM2MxV2Y5cXgtNmNkQWYzVmxsNWRQZzRpZWNHMDZxMUtyUGpCM0R6bjMtXzNSRmxXQ1dPYl9uWlBZemVtdGtGVjN1TnN5ZGtSZlRhNldKNXJ2NGVYOWU3YmM?oc=5"
             }
           ]
         },
@@ -75,10 +33,16 @@
             {
               "text": "Alcohol Detection for Hire - Dräger Rentalshop",
               "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MNjVBZW1CcGd5aC0wdzIyMG94ckdPQ0R3cUJCY1BRaWVVMDVEZWxoQ0twMlNDeDlHQ1VHLWZUY1R2d2VOVUdobDlzODJoQTlaRWtJMVZlQWtxb0VLMEdKOXdRYmZ4cWtYOHo1ang0a090aHpxdlMzdC1zZw?oc=5"
-            },
+            }
+          ]
+        },
+        {
+          "brand": "WITT",
+          "region": "国外",
+          "items": [
             {
-              "text": "Dräger PARAT 5500 - Dräger",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTdk9uVW9rZDRLU2JoV3NIdEl6VkU5YThzZzF6ZDYwV2tVSHlJUmE5OGhKTENKWkloZU9kTHNLUnZjX0JaNDdqSFhjOU5OVzd4SjQ5SGtXc3loeDFXWGJhR1hB?oc=5"
+              "text": "WITT expands leak detection portfolio with non-destructive CONTURA system - Processing Magazine",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPb0g4QnluX2dObDFDZHQtekVuOVoyWHlKd0tFblhMRXJFV2h4blBacHVXUXFtcDVHb0VzTEJkTk5XSUtKNkp6MWlqcUJKUl9qem83TUVoUWhURWw0bmhzNUhNVzlNZWNUeTEzSmVPLTY5V3BJSHV0Z2ZxSVpjcnVxdkVFWmtXZDluQlFJZFBueXZGbi1jQ0ZPN2JWb3JndW5NQnR4OGJpbzB0SXBpRHFjNzFZaC1WNjVhNlp6VmM5MUp5VFpEVkU1ZVh1SXhCc2c?oc=5"
             }
           ]
         }
@@ -88,7 +52,7 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "火焰探测领域以Honeywell FS24X Plus与MSA FL5000 MSIR为代表的多光谱红外火焰探测器持续迭代，VESDA吸气式感烟探测系统向智能化、网络化方向演进。",
+      "market_overview": "Honeywell's FS24X Plus flame detector and VESDA-E VES address industrial fire safety needs; BESS fire safety rankings highlight competitive landscape.",
       "policies": [],
       "market_data": [],
       "products": [
@@ -103,16 +67,6 @@
             {
               "text": "Intelligent VESDA-E VES Honeywell 2nd Gen. FlashScan SLC with VESDAnet - ANZ - Honeywell",
               "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQUnNpbmJzcm5aQUNnY1dlaTRqTHVONGp3QTdEWXN5eGhBcEtHNlBLdDFvbk40QjdUc3RlcmM2dDdCbm03VVR2WTJmbTZQZXh2Tll4U0dqekIycnpBekpzRWJ0dXh4Z2hPY1VwVEx3UnlPZkkxWTg0eVBnUndwcHpya1N4d3NPQW04MU5CcElBZmRkbURkUC00UGpvVTA0Zmd5dmpKRk5UWHpaaGVQaEsyX1gyaWhwSFRSODZMWTNCQlF6T25qRTFQc2tacVhnbTY3Q0t5TnNMcTZwMU1PT3pXTjBUM2RRT2NvOEFweU9yYlM5X3JSS3ZqMEJaNkE2ZEpoZ0RXZVA1NFBCNGI1Uk5Hd2w1UG9ZN1VPMEl3bXpFVnBmeENfMjZsTVVkdmpIR2J1Qzd1MUpGcmRxbHdsYUVwcW1SZTdTNTJm?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "MSA Safety",
-          "region": "国外",
-          "items": [
-            {
-              "text": "FL5000 MSIR Flame Detector - MSA Safety",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORkYxNzRpNzhmVVVjNi1uN2t4SGZmdm9QdnRWa2pUcHcxUGx5NXRLQV9FM21PV2ZIRjB3Y0lsR2t1d05TTXBCTDNEZ0R1TV9YT1VfMG1CTG5mWTVneHFJV2R3TUl4dElhbnRUTVVibHpJdkdnUm5ja3kxdWhTVnY1V2llVDZHMm1JRHhqaWFnNDdPbEZoTlJ1TE15Yjh0MzBxZHp4UGU2ZkZoOWE5RGotSDQ3bGw2WmxrdENZSkxZMkxsdFNN?oc=5"
             }
           ]
         }
@@ -132,42 +86,33 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "‘World’s largest’ e-methanol plant goes live in China — 全球最大电制甲醇工厂在中国投产，储能与绿色燃料产业链加速扩张（gasworld）",
-            "German steelmaker commissions second pilot plant for hydrogen and CO2 separation — 德国钢企启用第二套氢能与CO2分离中试装置，工业脱碳与气体分离需求提升（gasworld）"
+            "Top 10 BESS Fire Safety Companies in 2027: Honeywell, Siemens, Fike and Battery Storage Protection Technologies - GreentechLead"
           ]
         },
         {
           "title": "数据中心",
           "icon": "🖥️",
           "color": "orange",
-          "points": [
-            "2026传感器大会在郑州开幕，院士专家和龙头企业共话“感知世界 智创未来” — 传感器与AI、数据中心感知基础设施融合成为大会焦点（EE Times China）",
-            "郑州传感产业向“新”而行，链接人工智能新赛道 — 传感产业对接AI算力与数据中心应用场景（EE Times China）"
-          ]
+          "points": []
         },
         {
           "title": "船舶行业",
           "icon": "🚢",
           "color": "blue",
-          "points": [
-            "Singapore and Australia ink binding cross-border CO2 storage deal — 新澳签署跨境CO2封存约束性协议，航运碳捕集与船载气体监测需求受关注（gasworld）"
-          ]
+          "points": []
         },
         {
           "title": "半导体行业",
           "icon": "💻",
           "color": "purple",
-          "points": [
-            "Large-scale liquid argon project aims to advance knowledge of the universe — 大型液氩项目推进，高纯工业气体与半导体级气体供应链受关注（gasworld）",
-            "Air Water eyes $186m Indian industrial gas investments through 2031 — Air Water计划至2031年在印度投资1.86亿美元工业气体，电子特气布局加速（gasworld）"
-          ]
+          "points": []
         }
       ],
       "sections": []
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "2026传感器大会在郑州开幕，赛迪报告指出传感器产业冲刺万亿级市场；MEMS湿度传感器受电动化与空气质量法规驱动，预计2035年前维持7%—9%复合增长；河南造机器人实现“嗅觉”识别上百种气味，气体传感与AI融合加速。",
+      "market_overview": "Honeywell's OOM Envitec gas sensors and process instrumentation advancements drive sensor market; membrane gas separation research indicates evolving applications.",
       "policies": [],
       "market_data": [],
       "products": [
@@ -178,20 +123,6 @@
             {
               "text": "OOM Envitec Gas Sensors - Industrial Automation | Honeywell",
               "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaE9XbkZYalNmLW05TmpieHVsNWVoY1l5WGxBQ2ZRTkZ1WTh1Mm5HeXFxR3h6NVdoajB3RmVKUG45X0JZVm03N2VHX0tHbUFuS1BseHBvZGlYdW4zM3Fka09hRjgwcjNvUXpoMWdKRzdjRjlFc25QX1RzaWYzMHppM2JfZU1VMndFektiT09lQ3hudlVkQ2NJQWZKVHdwaW1LMVVxbFFiS1Z0UTNLbXBlM2tRbHhnQQ?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "河南本土企业",
-          "region": "国内",
-          "items": [
-            {
-              "text": "探馆传感器大会｜河南造机器人长 “嗅觉”，可识别上百种气味 - 正观新闻",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HTktkSGVqSkJPZFNyNXAyeFBEdjhlSnlyWVVwM1hqWFV1THZ0amJtWDk1Mk9qZ2Z3NlZfYlRLbEg4Z2VubmVEX09OM1dFbUhaYlNOdm5FMV8?oc=5"
-            },
-            {
-              "text": "2026传感器大会在郑州举行，“郑州传感”产业提速 - www.caiwennews.com",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tMkwxTWVESDBteGEtVGFCRDlEQWFjUjlyRmJ2WmV5eVVmdVZoLUp6NF9FRjNZUnVIRDBLYy1RMWVVSkkteXdGVkxYWThoUEtNRWdjSmQzY3h5dDIw?oc=5"
             }
           ]
         }
