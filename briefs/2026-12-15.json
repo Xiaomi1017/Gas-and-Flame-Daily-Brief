@@ -1,12 +1,16 @@
 {
   "date": "2026-12-15",
-  "daily_summary": "传感器产业冲刺万亿级市场，2026传感器大会在郑州开幕；气体传感器市场预计2035年达37.8亿美元；储能、船舶、数据中心等垂直领域安全监测需求持续升温。",
+  "daily_summary": "2026传感器大会在郑州开幕，气体传感器市场预计2035年达37.8亿美元，储能消防与船舶气体检测需求受法规驱动持续升温，汉威科技与华为、Royal Gas签署阿联酋城市燃气AI合作备忘录。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "气体探测市场持续增长，MarketsandMarkets预测气体传感器行业到2035年将达37.8亿美元。新一代气体探测器具备热插拔能力、更低总拥有成本（TCO）和App指尖管理功能。加拿大有毒气体探测器市场、巴西替换传感器滤芯市场等区域市场受到关注。汉威科技与华为阿联酋、Royal Gas签署谅解备忘录，以AI智能体服务阿联酋城市燃气。",
+      "market_overview": "气体探测行业保持稳健增长，MarketsandMarkets预测气体传感器市场2035年将达37.8亿美元；加拿大有毒气体探测器市场与巴西替换传感器滤芯市场均发布至2035年预测报告；新一代气体探测器向热插拔、低TCO与App管理方向发展，工业安全智能化趋势明显。",
       "policies": [],
       "market_data": [
+        {
+          "value": "",
+          "label": ""
+        },
         {
           "value": "",
           "label": ""
@@ -67,25 +71,19 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "火焰探测领域，储能电池安全（BESS）成为重要应用场景，Honeywell、Siemens、Fike等企业入选2027年BESS消防安全十大公司。FLIR将在IMC 2026展示监测解决方案。韩国Roze AI的AI-IoT火灾探测器获韩国消防厅长官奖。美国消费品安全委员会宣布召回超过21万台一氧化碳和天然气复合探测器。",
+      "market_overview": "储能系统（BESS）消防安全成为火焰探测增长最快的细分场景，Honeywell、Siemens、Fike等厂商领跑；韩国产业园区部署有毒气体传感器与AI火灾监测网络；FLIR将在IMC 2026展示监测解决方案；家用烟雾探测器市场持续更新换代。",
       "policies": [],
       "market_data": [
+        {
+          "value": "",
+          "label": ""
+        },
         {
           "value": "",
           "label": ""
         }
       ],
       "products": [
-        {
-          "brand": "",
-          "region": "",
-          "items": []
-        },
-        {
-          "brand": "",
-          "region": "",
-          "items": []
-        },
         {
           "brand": "",
           "region": "",
@@ -113,7 +111,8 @@
           "color": "green",
           "points": [
             "印度电池储能市场深度研究：建设需求、商业模式与产业链机会 - 维度网",
-            "Top 10 BESS Fire Safety Companies in 2027: Honeywell, Siemens, Fike and Battery Storage Protection Technologies - GreentechLead"
+            "Top 10 BESS Fire Safety Companies in 2027: Honeywell, Siemens, Fike and Battery Storage Protection Technologies - GreentechLead",
+            "Repurposed EV Batteries Enter Commercial Energy Storage Market With UL-Certified System - EnergyTech"
           ]
         },
         {
@@ -122,7 +121,8 @@
           "color": "orange",
           "points": [
             "2026传感器大会在郑州开幕，院士专家和龙头企业共话“感知世界 智创未来” - 电子工程专辑EE Times China",
-            "郑州传感产业向“新”而行，链接人工智能新赛道 - 电子工程专辑EE Times China"
+            "郑州传感产业向“新”而行，链接人工智能新赛道 - 电子工程专辑EE Times China",
+            "赛迪报告发布！传感器产业冲刺万亿级市场，郑州实力出圈 - 大河财立方"
           ]
         },
         {
@@ -130,7 +130,8 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "What changing IMO requirements mean for marine gas detection - Cyprus Shipping News"
+            "What changing IMO requirements mean for marine gas detection - Cyprus Shipping News",
+            "India's First Hydrogen-Powered Train: Advancing Green Rail Mobility - Press Information Bureau"
           ]
         },
         {
@@ -138,6 +139,7 @@
           "icon": "💻",
           "color": "purple",
           "points": [
+            "South Korea's Korea Industrial Complex Corporation Builds Toxic-Gas Sensors and AI Fire Monitoring Networks at Eumseong, Busan Industrial Parks - BigGo Finance",
             "Membrane-based gas separation demonstrated for propylene recovery and carbon capture - ChemEngOnline",
             "Quartz-PZT dual-resonance enhanced LITES for high-sensitivity gas sensing - The Clarion-Ledger"
           ]
@@ -147,13 +149,9 @@
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器行业预计2035年达37.8亿美元。MEMS湿度传感器市场受电动化与空气质量法规推动，预计7%—9%复合增长。赛迪报告显示传感器产业冲刺万亿级市场。汉威科技与华为阿联酋、Royal Gas签署谅解备忘录，以AI智能体服务阿联酋城市燃气。2026传感器大会在郑州开幕，河南造机器人可识别上百种气味。",
+      "market_overview": "气体传感器市场2035年预计达37.8亿美元；MEMS湿度传感器受电动化与空气质量法规推动，预计7%—9%复合增长；汉威科技与华为阿联酋、Royal Gas签署谅解备忘录，以AI智能体服务阿联酋城市燃气；2026传感器大会在郑州开幕，河南造机器人可识别上百种气味；纤维状太阳能电池实现能量收集与气体检测一体化；石英-PZT双谐振LITES技术提升气体传感灵敏度。",
       "policies": [],
       "market_data": [
-        {
-          "value": "",
-          "label": ""
-        },
         {
           "value": "",
           "label": ""
