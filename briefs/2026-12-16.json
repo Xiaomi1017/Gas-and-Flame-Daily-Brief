@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-16",
+  "daily_summary": "气体探测领域聚焦储能安全与传感器市场增长，火焰探测暂无重大动态，垂直领域关注储能、数据中心、船舶和半导体，气体传感器市场预计2035年达37.8亿美元。",
+  "categories": [
+    {
+      "name": "气体探测",
+      "market_overview": "气体探测市场持续增长，储能安全、氢气泄漏检测和海洋气体检测成为热点，多家企业推出新一代探测器并达成重要合同。",
+      "policies": [],
+      "market_data": [
+        {
+          "value": "$3.78 billion",
+          "label": "Gas Sensor Industry worth by 2035"
+        }
+      ],
+      "products": [
+        {
+          "brand": "MSA",
+          "region": "国外",
+          "items": [
+            {
+              "text": "MSA, \"largest ALTAIR io 6 contract to date\"",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWJ5WGtOTnU2Xy1QUURJUlB0M28wT20wTmQ0Z2VqNFJIYURIeDFKb1BXZWZ2TndZWEtyaTQxYUI5RkY4WGN0UUxOdzI2ekJnUUdCS0FwbU1uYktOcVpXejhDUFNES0FJWElsc29aV2EtdjlUUTlrWXVYVzkwSkdtM0ZiOGk5THQwbzFFSFY1UHpaMEw3YWM5LVd6UXU4U2hq?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Conspec Controls",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Conspec Controls Announces UL 2075 Listing for Optio™ PGM CO / NO2 Gas Monitor and Primus™ V Controller",
+              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc2cxR3B0UUtXenlsUDVJenpLVVk3c0pQYmFMM1hKakViSkx4QURzN2lYU1VvNEFCT2NBd0dXQnh1Tkc4cnJvZzJjcXNoc3RzWlB3UkdCemNvLVpkaHp3S0xLRlZYQ0RmRW53T2NXcGZYd0tVd3BldHI2VWZidmMtM0JaSng2cEJCVjlZaGxNanRCMzVURzlRY0xTSmhBQmlhSk5JUS03LXl2eFRnb3JraUFCa0xJMFV6eEZCakptTnNYbGhieEgzZ1ZMSW81VjZNM25SckxtVExtSkFQRzQ2cURneFBYOTRpVVlxb0xpM3pldDA?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Interscan",
+          "region": "国外",
+          "items": [
+            {
+              "text": "When Hydrazine Monitoring Requires a Closer Look: Interscan Announces Educational Webinar",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMkFtbmtQSXltRlVDY2hiem5ZM2M0TGswTzRySTRRemhhSXkyRThxb1d4SS03TkdIMHZMWkN2MVVkNDY4WTF2aUV0TUtfMFdEV1A4RFRnZ0Ntb2huVDk4eGYxMldzbXlRb0VyTU5Cc28tX055UEZYRGVHZWtJcWpDR1U1VGRVSmh2WVNuOVczRUJzQzJfUmIycGhrdGdZVzdnU"
+            }
+          ]
+        },
+        {
+          "brand": "Uniphos Envirotronic",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Uniphos Envirotronic Earns Forbes India DGEMS 2026 Recognition for Safety Innovation",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnZHMThpb1NhQzhhdjdxZVQzcmV6a2dwTXBadUtJRTFhTXlJejJhdFkwMlgwdU9QZF96VXV4T0k1QmFkeG5JVXV2ZzlMNGRmT1VMdmlmdVBoOUw0WFZ3MjNBbUNGTWx3RUY4Z2RCV0Vub3AyYWpFa1RrZVFxek9pU3dfa0VKNk00R3BvRTAyZ1pUSXMzN2l4emhoVWRqOFRYYzhWZXgwaW82cnhQcHI4MUpLZ1U5LXc5RkhqUlROYVVWZw?oc=5"
+            }
+          ]
+        }
+      ],
+      "segments": [],
+      "sections": []
+    },
+    {
+      "name": "火焰探测",
+      "market_overview": "火焰探测领域暂无重大政策或市场数据更新，但储能消防安全成为关注焦点，相关企业排名发布。",
+      "policies": [],
+      "market_data": [],
+      "products": [],
+      "segments": [],
+      "sections": []
+    },
+    {
+      "name": "垂直领域",
+      "market_overview": "",
+      "policies": [],
+      "market_data": [],
+      "products": [],
+      "segments": [
+        {
+          "title": "储能行业",
+          "icon": "🔋",
+          "color": "green",
+          "points": [
+            "印度电池储能市场深度研究：建设需求、商业模式与产业链机会",
+            "Top 10 BESS Fire Safety Companies in 2027: Honeywell, Siemens, Fike and Battery Storage Protection Technologies"
+          ]
+        },
+        {
+          "title": "数据中心",
+          "icon": "🖥️",
+          "color": "orange",
+          "points": [
+            "Honeywell Technologies and Binghamton University to team on sensor development for data centers"
+          ]
+        },
+        {
+          "title": "船舶行业",
+          "icon": "🚢",
+          "color": "blue",
+          "points": [
+            "What changing IMO requirements mean for marine gas detection"
+          ]
+        },
+        {
+          "title": "半导体行业",
+          "icon": "💻",
+          "color": "purple",
+          "points": [
+            "MEMS和半导体：从研究基础到掌握越南技术的雄心壮志。"
+          ]
+        }
+      ],
+      "sections": []
+    },
+    {
+      "name": "气体及火焰传感器",
+      "market_overview": "气体传感器市场预计2035年达到37.8亿美元，电化学气体传感器需求上升，MEMS湿度传感器市场受电动化和空气质量法规推动增长。",
+      "policies": [],
+      "market_data": [
+        {
+          "value": "$3.78 billion",
+          "label": "Gas Sensor Industry worth by 2035"
+        },
+        {
+          "value": "7%—9%",
+          "label": "MEMS湿度传感器复合年增长率（2035年展望）"
+        }
+      ],
+      "products": [
+        {
+          "brand": "汉威",
+          "region": "国内",
+          "items": [
+            {
+              "text": "华为阿联酋、Royal Gas与汉威签署谅解备忘录：AI智能体服务阿联酋城市燃气",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS2hDZnRhMk5ySVRTSFJNZ3RMeUZJTUNXZUViTEgwWWJnRmNTejlvOC00NjVfLVY1Ym1SS0hCUUo3U1J4cUlkUlJxSWlxRHZxRmxpQ2plTFQ0VElJUmNldzhpN2UxbjB5RkoyVjdIbmYyQlVicVNhZUl3S3YzUG01YVVWWFJwOWk2cFdvM3NvWG5ncUtsbElYbGtMXy1NdGt5YWJYdXJKUG90M21ZSHI1STEyVG1UY2dnZnJQZjVJRXg2SzRwRjJJdVlBVkJfcWQ4dFln?oc=5"
+            }
+          ]
+        }
+      ],
+      "segments": [],
+      "sections": []
+    }
+  ]
+}
