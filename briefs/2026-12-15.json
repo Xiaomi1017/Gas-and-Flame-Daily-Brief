@@ -1,56 +1,83 @@
 {
   "date": "2026-12-15",
-  "daily_summary": "2026传感器大会在郑州开幕，气体传感器市场预计2035年达37.8亿美元，储能消防与船舶气体检测需求受政策驱动，汉威科技与华为等签署阿联酋燃气AI合作备忘录。",
+  "daily_summary": "气体传感器市场2035年将达37.8亿美元，储能消防与船舶IMO新规驱动安全监测需求，传感器大会聚焦AI与机器人感知。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "气体探测行业持续增长，工业安全与智慧城市需求推动技术创新，AI与物联网集成成为趋势。",
-      "policies": [],
+      "market_overview": "全球气体传感器市场预计2035年达37.8亿美元，加拿大有毒气体探测器市场持续增长，巴西替换传感器滤芯市场受关注。储能消防、船舶IMO新规及工业安全智能化推动需求，热插拔与App管理成为新品趋势。",
+      "policies": [
+        {
+          "standard": "IMO requirements for marine gas detection",
+          "status": "更新中",
+          "content": "国际海事组织（IMO）对船舶气体探测提出新要求，影响船用气体检测设备配置与操作。"
+        }
+      ],
       "market_data": [
         {
-          "value": "",
-          "label": ""
-        },
-        {
-          "value": "",
-          "label": ""
+          "value": "$3.78 billion",
+          "label": "全球气体传感器市场规模（2035年预测）"
         }
       ],
       "products": [
         {
-          "brand": "",
-          "region": "",
-          "items": []
+          "brand": "MSA",
+          "region": "国外",
+          "items": [
+            {
+              "text": "MSA, \"largest ALTAIR io 6 contract to date\"",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWJ5WGtOTnU2Xy1QUURJUlB0M28wT20wTmQ0Z2VqNFJIYURIeDFKb1BXZWZ2TndZWEtyaTQxYUI5RkY4WGN0UUxOdzI2ekJnUUdCS0FwbU1uYktOcVpXejhDUFNES0FJWElsc29aV2EtdjlUUTlrWXVYVzkwSkdtM0ZiOGk5THQwbzFFSFY1UHpaMEw3YWM5LVd6UXU4U2hq?oc=5"
+            }
+          ]
         },
         {
-          "brand": "",
-          "region": "",
-          "items": []
+          "brand": "Conspec Controls",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Conspec Controls Announces UL 2075 Listing for Optio™ PGM CO / NO2 Gas Monitor and Primus™ V Controller",
+              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc2cxR3B0UUtXenlsUDVJenpLVVk3c0pQYmFMM1hKakViSkx4QURzN2lYU1VvNEFCT2NBd0dXQnh1Tkc4cnJvZzJjcXNoc3RzWlB3UkdCemNvLVpkaHp3S0xLRlZYQ0RmRW53T2NXcGZYd0tVd3BldHI2VWZidmMtM0JaSng2cEJCVjlZaGxNanRCMzVURzlRY0xTSmhBQmlhSk5JUS03LXl2eFRnb3JraUFCa0xJMFV6eEZCakptTnNYbGhieEgzZ1ZMSW81VjZNM25SckxtVExtSkFQRzQ2cURneFBYOTRpVVlxb0xpM3pldDA?oc=5"
+            }
+          ]
         },
         {
-          "brand": "",
-          "region": "",
-          "items": []
+          "brand": "Forensics Detectors",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Forensics Detectors Introduces Marine Gas Detector 5 in 1 for Confined Space Gas Monitoring",
+              "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPa19QRnJER0UyS0c5MGk5TDV6OXZyZ1RIV0xDSDh2Z3NyU2RRV09zMWtyeUszMjYwSVFlR0k3WG1PQUM3aHRTR1F3Q3U3MzBIMzl3RWhtLVM4SGc4dzE0VUU4QkF2Z2lrUEJHdzFqcERfN2JrMmFTTGpsSzBXcjkxcnhPQlBsZWRZRFVHeFY3aDdlcTVVLWNUOFFDUDEyMnlsVnV3c2ZzdS1qOWk3TFl5MUNQNGYxLVJuNzExX0JzcmttM3VuaTZ6N0l2SG1fTng1Q0FWMmJLVWJhS1RIQUx1QVF2TWxzQk1ZclJFN1NTdDdfRzZDR0tBNQ?oc=5"
+            }
+          ]
         },
         {
-          "brand": "",
-          "region": "",
-          "items": []
+          "brand": "Uniphos Envirotronic",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Uniphos Envirotronic Earns Forbes India DGEMS 2026 Recognition for Safety Innovation",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnZHMThpb1NhQzhhdjdxZVQzcmV6a2dwTXBadUtJRTFhTXlJejJhdFkwMlgwdU9QZF96VXV4T0k1QmFkeG5JVXV2ZzlMNGRmT1VMdmlmdVBoOUw0WFZ3MjNBbUNGTWx3RUY4Z2RCV0Vub3AyYWpFa1RrZVFxek9pU3dfa0VKNk00R3BvRTAyZ1pUSXMzN2l4emhoVWRqOFRYYzhWZXgwaW82cnhQcHI4MUpLZ1U5LXc5RkhqUlROYVVWZw?oc=5"
+            }
+          ]
         },
         {
-          "brand": "",
-          "region": "",
-          "items": []
+          "brand": "Honeywell",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Honeywell Technologies selected to help Phelan Green accelerate eSAF production with end-to-end modular solution",
+              "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMDlIU2xKbXJLQWNjSThiSHA4ZnZHdGIycGRuSFhwemV6cHRac1JlVTN4aDRvb041bDhBS3ZEclNxUVIwTC1LeXhVVFBTQTZ4WnpPcm5RY3BDTHY4UWd3Umo4aVNQbENpU3g2cXEyd1RvZGVHYUpXZ3Qxc2dnbFh1TFBjRWtfSGtVaHkxVVBtVHdxMi10OGJELW15ajlCQXlZUExCblNJcGl3eUlhM1dHRVhhc3kxeWZfZTNaREk5RTJ5Nm80RFVMZGtOZ1pSZ01HY0pmeGEtclpMVjRmZGZLUk9KN3dsWDJWdzZ2cTU1aFM4bmtFSWtlaFd6ZTliaGJFZ3c?oc=5"
+            }
+          ]
         },
         {
-          "brand": "",
-          "region": "",
-          "items": []
-        },
-        {
-          "brand": "",
-          "region": "",
-          "items": []
+          "brand": "Teledyne",
+          "region": "国外",
+          "items": [
+            {
+              "text": "List of 27 Acquisitions by Teledyne (Dec 2026)",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSlpfd3Z5ZnFJQTF3ei1LcjM1cXBURUhCU1hvMmtha2dndndXOEx0eV9yUlJNMEZZLWxPV2tLeElsSmNjSFVVbGtrWWQyVU9xRHhyZ1R3emhXYkhQTjR5WElKbHFLLU1jMUlweHE4Z0ZOQl9JMDN5RldoVFhMNGpWNFNmMTk0SEdCdXY4bG56ZC1nenNYVVcxXzIwYXdrSHZabVFBT1FrSQ?oc=5"
+            }
+          ]
         }
       ],
       "segments": [],
@@ -58,24 +85,19 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "火焰探测技术向智能化、多光谱融合方向发展，储能与工业消防需求增长，FLIR等企业展示先进监测方案。",
+      "market_overview": "储能电池安全与工业火灾监测需求上升，FLIR等企业展示新型监测方案，韩国工业园区部署AI火灾监控网络。",
       "policies": [],
       "market_data": [],
       "products": [
         {
-          "brand": "",
-          "region": "",
-          "items": []
-        },
-        {
-          "brand": "",
-          "region": "",
-          "items": []
-        },
-        {
-          "brand": "",
-          "region": "",
-          "items": []
+          "brand": "FLIR",
+          "region": "国外",
+          "items": [
+            {
+              "text": "FLIR to showcase monitoring solutions at IMC 2026",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
+            }
+          ]
         }
       ],
       "segments": [],
@@ -93,8 +115,8 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "印度电池储能市场深度研究：建设需求、商业模式与产业链机会 - 维度网 (https://news.google.com/rss/articles/CBMiWEFVX3lxTE12ZzAyMUhZUXo4dHpzcHVZeTNtc0Y4OTQwRWlOTThUeWxqQkFmbXRJcF9NUlJNNkJQREdBcTVWZGdqWDZNSlh1MjRwbWJ5UDc2N2NYTkV3Qjc?oc=5)",
-            "Top 10 BESS Fire Safety Companies in 2027: Honeywell, Siemens, Fike and Battery Storage Protection Technologies - GreentechLead (https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa2RSM2VuazZWVGxZTzcwYnFtZGJzb3hqU01RMm1iOGozc3pLaVFMOWlkdHl2a0ZJZU90S3MxVER2VkprbG9nRnlUSTRVaC1zclB6c3RmN25VUzV0QmZlQTA2NV85cnFrb2NTYXUtbEZibGtSSkVLaUFhTDRNMWd6bTNkTHJSUjRPRndsUjFlQWNQVmhBNVlPQkxQOGpmdTRySVZvbnVUSVpKNF9QdjRobXJxdkZSM0VMR0FnenF3Zmc1dTBQRUoyUS1tSDc3bHdIby1ybmc4VFlfcVFnWXlFTDBzNVQwOS0zOENQVFFn?oc=5)"
+            "印度电池储能市场建设需求与商业模式受关注，产业链机会显现。",
+            "2027年BESS消防安全十大公司包括Honeywell、Siemens、Fike等，电池储能保护技术持续创新。"
           ]
         },
         {
@@ -102,7 +124,7 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "Microwatt Controls: Connecting Industrial Innovation With Safer, Smarter Field Operations - EnergyNow (https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVVliZi1kTHR6MXJROTE4S1NXaFc1RW55c1JLejNhaDhId0UzUmI5c2FxWWNNbWtXd1RreUNnVzdXTEhyWXdKUEplWkNxZlZ1YmhRbVRuVXktWjNZZ256eC1PLWdzZWRaRzFUOHVhcXNhNWktRWJwZHZRU3hNeWdqdGRwUVMtdmNpMFlHMkIwUFFHbnd3a08wakFNV1ktNWNhM2RTVWxuaWFFWGYyN2RobmhDUU5Hc0Zo?oc=5)"
+            "数据中心气体探测与火灾监测需求随算力增长而提升，智能化方案受青睐。"
           ]
         },
         {
@@ -110,8 +132,7 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "What changing IMO requirements mean for marine gas detection - Cyprus Shipping News (https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUh3RzB5MEhrQUlwOXpDODVzZ0NNX3l3N3R6eng2azVOUDlTTkJBYVJlYk1uRlBtczZFcHJPdWtfMjQ5R3NGVkQ4SlptbFNNMVJrbjZlamVHa1k3bElxck5DTzc4N0FuVlZ1dk16ZHNzWGQ3YXB4dktKMG02YmstM1h5UXVOSE1HdG9Ba0ZzLTlJMnc1RHRYdnU0RTRXNmFLTXdfd2x3?oc=5)",
-            "Forensics Detectors Introduces Marine Gas Detector 5 in 1 for Confined Space Gas Monitoring - FinancialContent (https://news.google.com/rss/articles/CBMi-AFBVV95cUxPa19QRnJER0UyS0c5MGk5TDV6OXZyZ1RIV0xDSDh2Z3NyU2RRV09zMWtyeUszMjYwSVFlR0k3WG1PQUM3aHRTR1F3Q3U3MzBIMzl3RWhtLVM4SGc4dzE0VUU4QkF2Z2lrUEJHdzFqcERfN2JrMmFTTGpsSzBXcjkxcnhPQlBsZWRZRFVHeFY3aDdlcTVVLWNUOFFDUDEyMnlsVnV3c2ZzdS1qOWk3TFl5MUNQNGYxLVJuNzExX0JzcmttM3VuaTZ6N0l2SG1fTng1Q0FWMmJLVWJhS1RIQUx1QVF2TWxzQk1ZclJFN1NTdDdfRzZDR0tBNQ?oc=5)"
+            "IMO新规改变船用气体探测要求，Forensics Detectors推出五合一船舶气体检测仪。"
           ]
         },
         {
@@ -119,7 +140,7 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "Membrane-based gas separation demonstrated for propylene recovery and carbon capture - ChemEngOnline (https://news.google.com/rss/articles/CBMitgFBVV95cUxPc3lrZ2hQVml6azdtOWhaYmZSWW9aNWpBMGxxbmZSRHgxNXFDczh1QUV0TnN0N19LUmlBT0JRRG5QRnRDck8tNEVsRkFuNi1mLVRoUlNpTGlDb09ySjVzcFNsUWVFR01fZzZ1OXoxbm9UZzliUjFYRFRoQnlRVHNXTWlqREsxT2lwMV9VbURBaFEwbUZhdWgtamxvTVVZQk14QlJaa2RMRjI2VHVtSXJaTTNPd2xSdw?oc=5)"
+            "半导体制造对有毒气体监测精度要求高，AI与传感器融合提升安全水平。"
           ]
         }
       ],
@@ -127,38 +148,28 @@
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场预计2035年达37.8亿美元，MEMS与AI技术推动创新，汉威科技等企业拓展国际合作。",
+      "market_overview": "气体传感器市场2035年将达37.8亿美元，MEMS湿度传感器受电动化与空气质量法规推动年复合增长7%-9%。2026传感器大会展示机器人嗅觉、AI感知等创新，产业冲刺万亿级市场。",
       "policies": [],
       "market_data": [
         {
-          "value": "",
-          "label": ""
+          "value": "$3.78 billion",
+          "label": "全球气体传感器市场规模（2035年）"
         },
         {
-          "value": "",
-          "label": ""
+          "value": "7%-9% CAGR",
+          "label": "MEMS湿度传感器市场复合增长率（至2035年）"
         }
       ],
       "products": [
         {
-          "brand": "",
-          "region": "",
-          "items": []
-        },
-        {
-          "brand": "",
-          "region": "",
-          "items": []
-        },
-        {
-          "brand": "",
-          "region": "",
-          "items": []
-        },
-        {
-          "brand": "",
-          "region": "",
-          "items": []
+          "brand": "汉威科技",
+          "region": "国内",
+          "items": [
+            {
+              "text": "华为阿联酋、Royal Gas与汉威签署谅解备忘录：AI智能体服务阿联酋城市燃气",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS2hDZnRhMk5ySVRTSFJNZ3RMeUZJTUNXZUViTEgwWWJnRmNTejlvOC00NjVfLVY1Ym1SS0hCUUo3U1J4cUlkUlJxSWlxRHZxRmxpQ2plTFQ0VElJUmNldzhpN2UxbjB5RkoyVjdIbmYyQlVicVNhZUl3S3YzUG01YVVWWFJwOWk2cFdvM3NvWG5ncUtsbElYbGtMXy1NdGt5YWJYdXJKUG90M21ZSHI1STEyVG1UY2dnZnJQZjVJRXg2SzRwRjJJdVlBVkJfcWQ4dFln?oc=5"
+            }
+          ]
         }
       ],
       "segments": [],
