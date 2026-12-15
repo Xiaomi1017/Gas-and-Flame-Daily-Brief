@@ -230,7 +230,7 @@ function switchTab(index) {
 function renderTenders() {
   const content = document.getElementById('categoryContent');
   if (!globalTenders || globalTenders.length === 0) {
-    content.innerHTML = '<div class="card">暂无招投标信息。</div>';
+    content.innerHTML = '<div class="card">近3个月暂未抓取到新的招投标（政务网反爬可能导致抓取为空）。</div>';
     return;
   }
   let html = '<div class="section-title"><span class="icon orange">📋</span> 招投标商机（近3个月）</div>';
@@ -307,7 +307,7 @@ function renderCategoryData(dataObj, catIndex) {
     return;
   }
 
-  if (cat.market_overview) {
+  if (cat.market_overview && String(cat.market_overview).trim()) {
     html += `<div class="section-title"><span class="icon green">📊</span> 市场概况</div><div class="card">${String(cat.market_overview)}</div>`;
   }
 
@@ -320,36 +320,47 @@ function renderCategoryData(dataObj, catIndex) {
     html += `</table></div>`;
   }
 
-  if (cat.market_data && Array.isArray(cat.market_data) && cat.market_data.length > 0) {
+  // 只有存在有效 value 和 label 才渲染市场数据，避免空白框
+  const validData = (cat.market_data || []).filter(d => d && String(d.value||'').trim() && String(d.label||'').trim());
+  if (validData.length > 0) {
     html += `<div class="section-title"><span class="icon blue">📈</span> 市场数据</div><div class="card"><div class="data-grid">`;
-    cat.market_data.forEach(d => {
-      if (!d || typeof d !== 'object') return;
-      html += `<div class="data-box"><div class="val">${d.value || ''}</div><div class="lbl">${d.label || ''}</div></div>`;
+    validData.forEach(d => {
+      html += `<div class="data-box"><div class="val">${d.value}</div><div class="lbl">${d.label}</div></div>`;
     });
     html += `</div></div>`;
   }
 
-  if (cat.products && Array.isArray(cat.products) && cat.products.length > 0) {
+  // 只有有效品牌和有效正文才渲染产品动态，过滤“未知品牌”空卡
+  const validProducts = [];
+  (cat.products || []).forEach(prod => {
+    if (!prod || typeof prod !== 'object') return;
+    const brand = String(prod.brand || '').trim();
+    const items = (prod.items || []).filter(item => {
+      if (item && typeof item === 'object') return String(item.text || '').trim().length > 0;
+      return String(item || '').trim().length > 0;
+    });
+    if (brand && items.length > 0) {
+      validProducts.push({brand, region: String(prod.region || ''), items});
+    }
+  });
+
+  if (validProducts.length > 0) {
     html += `<div class="section-title"><span class="icon purple">📦</span> 产品更新动态</div>`;
-    cat.products.forEach(prod => {
-      if (!prod || typeof prod !== 'object') return;
+    validProducts.forEach(prod => {
       const tagClass = prod.region === '国内' ? 'cn' : 'global';
-      html += `<div class="brand-group"><div class="brand-header">${prod.brand || '未知品牌'} <span class="tag ${tagClass}">${prod.region || ''}</span></div><ul class="brand-items">`;
-      if (prod.items && Array.isArray(prod.items)) {
-        prod.items.forEach(item => {
-          if (item === null || item === undefined) return;
-          let text = typeof item === 'object' ? String(item.text || '') : String(item);
-          if (!text) return;
-          let url = typeof item === 'object' && item.url ? String(item.url) : "";
-          if (!url) url = `https://www.baidu.com/s?wd=${encodeURIComponent(text)}`;
-          html += `<li><a href="${url}" target="_blank">${text} <span class="ext-icon">↗</span></a></li>`;
-        });
-      }
+      html += `<div class="brand-group"><div class="brand-header">${prod.brand} <span class="tag ${tagClass}">${prod.region}</span></div><ul class="brand-items">`;
+      prod.items.forEach(item => {
+        let text = typeof item === 'object' ? String(item.text || '') : String(item);
+        if (!text.trim()) return;
+        let url = typeof item === 'object' && item.url ? String(item.url) : "";
+        if (!url) url = `https://www.baidu.com/s?wd=${encodeURIComponent(text)}`;
+        html += `<li><a href="${url}" target="_blank">${text} <span class="ext-icon">↗</span></a></li>`;
+      });
       html += `</ul></div>`;
     });
   }
 
-  content.innerHTML = html;
+  content.innerHTML = html || '<div class="card">该板块暂无有效数据。</div>';
 }
 
 init();
