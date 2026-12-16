@@ -1,37 +1,22 @@
 {
   "date": "本周要闻汇总",
-  "daily_summary": "气体探测市场向智能化、无线化、AI融合加速演进，储能消防与氢能安全成为火焰及气体探测双引擎，头部厂商密集布局BESS消防与智能监测生态。",
+  "daily_summary": "本周传感器与气体检测领域活跃，2026传感器大会在郑州开幕，MEMS和气体传感器市场增长预期强劲，多家公司发布新品或达成合作。",
   "categories": [
     {
       "name": "一、宏观趋势与政策风向",
-      "market_overview": "暂无详细概述。",
-      "policies": [],
-      "market_data": [],
-      "products": [],
-      "segments": [],
       "sections": [
         {
           "title": "核心政策与标准变化",
           "items": [
             {
-              "headline": "IMO新规变化对船舶气体探测的影响",
-              "detail": "国际海事组织（IMO）要求持续更新，对船舶气体探测系统提出更高合规标准，推动船用气体检测设备升级换代。",
-              "url": "Cyprus Shipping News"
+              "headline": "IMO requirements changing for marine gas detection",
+              "detail": "Cyprus Shipping News discusses the implications of changing IMO requirements for marine gas detection.",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUh3RzB5MEhrQUlwOXpDODVzZ0NNX3l3N3R6eng2azVOUDlTTkJBYVJlYk1uRlBtczZFcHJPdWtfMjQ5R3NGVkQ4SlptbFNNMVJrbjZlamVHa1k3bElxck5DTzc4N0FuVlZ1dk16ZHNzWGQ3YXB4dktKMG02YmstM1h5UXVOSE1HdG9Ba0ZzLTlJMnc1RHRYdnU0RTRXNmFLTXdfd2x3?oc=5"
             },
             {
-              "headline": "Conspec Controls Optio™ PGM CO/NO2气体监测器及Primus™ V控制器获UL 2075认证",
-              "detail": "UL 2075认证落地，标志着CO/NO2气体监测产品符合北美安全标准，为进入住宅及商业安全市场铺路。",
-              "url": "https://www.baidu.com/s?wd=Conspec%20Controls%20Optio%E2%84%A2%20PGM%20CO/NO2%E6%B0%94%E4%BD%93%E7%9B%91%E6%B5%8B%E5%99%A8%E5%8F%8APrimus%E2%84%A2%20V%E6%8E%A7%E5%88%B6%E5%99%A8%E8%8E%B7UL%202075%E8%AE%A4%E8%AF%81"
-            },
-            {
-              "headline": "新加坡与澳大利亚签署跨境二氧化碳封存协议",
-              "detail": "碳捕集与封存（CCS）基础设施推进，带动CO2监测与泄漏预警需求，为气体探测开辟新场景。",
-              "url": "gasworld"
-            },
-            {
-              "headline": "MSA Safety解读Section 608与AIM Act对制冷剂泄漏管理的要求",
-              "detail": "美国环保法规对制冷剂泄漏管理提出更严格规定，推动商用制冷场景气体检测设备需求增长。",
-              "url": "MSA Safety"
+              "headline": "Certified vs Uncertified: Why China Leading Wifi Smoke Detector Factory ARIZA Prioritizes TUV EN 14604 Standards",
+              "detail": "The National Law Review highlights the importance of TUV EN 14604 certification for smoke detectors, featuring ARIZA.",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNlItaE1teFpzcmp3cVlPS2pvWXFXbkVHZ1FKV0M4MTkxa3FxZjlRRHZ0N2xqVWZjRXBxZkR1SFdpTm01WGMxYWk2NnoxcmRzeW5yLVpwOGFLVDBvcmZSUDFKbmsyMkRyN191T2pjczBVZ2x2UmVMUU5PMGR3Nnd3a2tfODMyRmx0VjJvU3ZRdFdqOUtYejVfWUc2YUlqQ2FmdGtkNG1DU2VMbnlKVlJWU2lTR0lSV0U?oc=5"
             }
           ]
         },
@@ -39,34 +24,44 @@
           "title": "高潜领域掘金",
           "items": [
             {
-              "headline": "印度电池储能市场深度研究：建设需求、商业模式与产业链机会",
-              "detail": "印度BESS市场进入高速建设期，储能消防配套需求同步释放，为火焰及气体探测厂商提供新兴市场入口。",
-              "url": "https://www.baidu.com/s?wd=%E5%8D%B0%E5%BA%A6%E7%94%B5%E6%B1%A0%E5%82%A8%E8%83%BD%E5%B8%82%E5%9C%BA%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6%EF%BC%9A%E5%BB%BA%E8%AE%BE%E9%9C%80%E6%B1%82%E3%80%81%E5%95%86%E4%B8%9A%E6%A8%A1%E5%BC%8F%E4%B8%8E%E4%BA%A7%E4%B8%9A%E9%93%BE%E6%9C%BA%E4%BC%9A"
+              "headline": "India battery energy storage market deep research: construction demand, business models and industry chain opportunities",
+              "detail": "Dimension Network provides an in-depth study on India's battery energy storage market, covering demand, business models, and supply chain opportunities.",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12ZzAyMUhZUXo4dHpzcHVZeTNtc0Y4OTQwRWlOTThUeWxqQkFmbXRJcF9NUlJNNkJQREdBcTVWZGdqWDZNSlh1MjRwbWJ5UDc2N2NYTkV3Qjc?oc=5"
             },
             {
-              "headline": "加拿大有毒气体探测器市场预计至2035年保持增长",
-              "detail": "工业安全法规驱动下，加拿大有毒气体探测器市场持续扩张，替换与新建需求并存。",
-              "url": "https://www.baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%9C%89%E6%AF%92%E6%B0%94%E4%BD%93%E6%8E%A2%E6%B5%8B%E5%99%A8%E5%B8%82%E5%9C%BA%E9%A2%84%E8%AE%A1%E8%87%B32035%E5%B9%B4%E4%BF%9D%E6%8C%81%E5%A2%9E%E9%95%BF"
+              "headline": "MEMS humidity sensor market outlook 2035: electrification and air quality regulations drive 7%-9% CAGR",
+              "detail": "IndexBox reports that the MEMS humidity sensor market is expected to grow at a 7%-9% CAGR through 2035, driven by electrification and air quality regulations.",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObFc3U2licUNLV3pNcENJV0c0NXJfQjQtOWtYSTlhRWRDQ2JLQkxHQmlmNjJIaWRPc1A1eVZ6UUxqeWJ0UXdGQ0gtS29WS1RBTEFSeTNlb1lpTnhkbFplRWZuNlJrQWEwckFIRmFpTmdYWkNlWUpqcjVVcG5rS3hkRGg5b3FBYmo0WWtlcTU3S0h1UUtjSG1TdXNfdEt2VjhVZ0JpaHN6aWtMZ24tVXJTaTFaajdhRjVvcEh1aG1YZDQtM3RBeUxZWUZOMkNGRVdYNEtzX3pB?oc=5"
             },
             {
-              "headline": "巴西替换传感器滤芯市场呈现扩张态势",
-              "detail": "存量设备维护需求推动巴西传感器滤芯替换市场增长，售后市场成为气体探测厂商新利润点。",
-              "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%A5%BF%E6%9B%BF%E6%8D%A2%E4%BC%A0%E6%84%9F%E5%99%A8%E6%BB%A4%E8%8A%AF%E5%B8%82%E5%9C%BA%E5%91%88%E7%8E%B0%E6%89%A9%E5%BC%A0%E6%80%81%E5%8A%BF"
+              "headline": "Gas Sensor Industry worth $3.78 billion by 2035",
+              "detail": "MarketsandMarkets forecasts the gas sensor industry to reach $3.78 billion by 2035.",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xR1ZqcUtBV1FfTTVrbE1Kd01wWEpWY1JNMWpHUTdJUFhhWlpaQnFUMnk5emFyT2lLWjhPSmJlN2d0RWhncjlfNlJ0NlhvTWN5UnUzNmRtbGdrRU52bUw5cWJHa0E4Wk9jR2hfQThkMA?oc=5"
             },
             {
-              "headline": "数据中心气体探测与火焰探测应用需求持续增长",
-              "detail": "数据中心关键设施安全保障需求上升，气体与火焰探测成为数据中心消防与安全系统标配。",
-              "url": "https://www.baidu.com/s?wd=%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E6%B0%94%E4%BD%93%E6%8E%A2%E6%B5%8B%E4%B8%8E%E7%81%AB%E7%84%B0%E6%8E%A2%E6%B5%8B%E5%BA%94%E7%94%A8%E9%9C%80%E6%B1%82%E6%8C%81%E7%BB%AD%E5%A2%9E%E9%95%BF"
+              "headline": "Electrochemical Gas Sensor for Co Market Demand Rises Toward 2035 as Safety Rules Support Adoption",
+              "detail": "IndexBox states that demand for electrochemical gas sensors for CO is rising toward 2035, supported by safety regulations.",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOakdXZktkcDF2S1JBSEJCTUMtc2hMTXU4TDJwXzZhM2FJeGtKWmJrSEw2ODlkWktrUFZndWNaS1RVN0h3UVgzVjRyaE45OGZqNFQyY2lqN0RUVDk1alA5cEp5QmZnQWtveGFPV0pLQUxFbUdYMUNxTVRlaDhFQWNxV0RYeEJvalZWQ2VzZWx5ZW5MMWZPV0d6QjI2OFZPMU1tc0VFeTc1RHVib2Q0b2NJNms3YUlSdTdJUEliWWNuUWZDTmpXSVk0?oc=5"
             },
             {
-              "headline": "氢能安全受关注：鹿特丹港氢火事件引发行业对未来风险的警告",
-              "detail": "鹿特丹港氢火事件凸显氢能泄漏监测与火灾预警的紧迫性，氢能经济安全需求加速气体探测技术迭代。",
-              "url": "Crowcon Detection Instruments Limited"
+              "headline": "Greenhouse Gas Monitoring Market Size, Share | Growth [2034]",
+              "detail": "Fortune Business Insights provides market size, share, and growth projections for greenhouse gas monitoring through 2034.",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGRiOWdoaU10VDZZbk00Q0d0bE5hajQ0QVpUTUlHQXZpbjBIRWhueVE1cUhIcWZlQ0Y0SGFQZ0xSQ0pnRkVYTC1iZ1pPQTF1SmNrNW52VVhCaURoUUl4YVhybGt1Y0xWWTRvd0FneFpGelhCNHNmT1hFenJ2dFIwaTUzejNmQQ?oc=5"
             },
             {
-              "headline": "韩国工业园区部署有毒气体传感器与AI火灾监测网络",
-              "detail": "韩国产业园区公社在阴城、釜山工业园区建设有毒气体传感器与AI火灾监测网络，AI+气体探测融合应用落地。",
-              "url": "Korea Industrial Complex Corporation"
+              "headline": "Oil & Gas Inspection Drone Market Size, Forecasts Report 2026-2035",
+              "detail": "Global Market Insights forecasts the oil & gas inspection drone market from 2026 to 2035.",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmZEeDhEeGRFY3RCUHdPbkNweVNvdXlMU0doTHNuUy1aVzRQMnlSdmZTZGNHR29oejFmLXktcGtCRk1rLU1BMm1rc2FVQ3hISkJIdHFtZlhYUTB0VDFHcDlldDJoc0c4QVdySEdkYnNpY1NFb2hQeTdCcFRSdzA0X0lfV2xnMnBfbGlN?oc=5"
+            },
+            {
+              "headline": "Methane Detection and Monitoring Market Size, Share & Growth, 2026-2035",
+              "detail": "SNS Insider provides market size, share, and growth analysis for methane detection and monitoring from 2026 to 2035.",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGVqQnV5aUJhZk4xSk93OGZ2SGwzakpySUtEbzFtbVhUcVJmbW12WDNlcDFCaFhNUXJHTUdlVjg4b0VDbTJTbERaaGJEN21CWHdvcVFWeWxwb0tFeFlrYUhJT2RWWVdTYlFwa3BzTmhjczJwRDNrTnQtdDZsYmY2NFRTOW11VkU?oc=5"
+            },
+            {
+              "headline": "Hydrogen Palladium Membrane Purifiers Market in Australia: Size, Trends and Forecast to 2035",
+              "detail": "IndexBox analyzes the Australian market for hydrogen palladium membrane purifiers, including size, trends, and forecasts to 2035.",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTVVcGQ1dHhEbk1wVXFZUlJKQ0JyNXJEd2k0OUZ4MDBpTC12bW8xV21EVURXbGl5djF0ZzRQUV91LUlMRVBEUzNic2c4MkZwUlBJS0VrR1lhY2YyT3E2THIxMGJYZUkzUTJjX1FtUmJ6aEZQWVhFVjVRMXVQNmdXeFhpaGtRMWZWaEN4QWN3VDdJNVlXOWRnckt6ZHdFYi10bWhoNFpManFjRlNPdE1MYlRac3hBbTR3M3lsOUJkVWdTaGF2QW40?oc=5"
             }
           ]
         }
@@ -74,44 +69,34 @@
     },
     {
       "name": "二、大厂竞品攻防战",
-      "market_overview": "暂无详细概述。",
-      "policies": [],
-      "market_data": [],
-      "products": [],
-      "segments": [],
       "sections": [
         {
           "title": "核心大厂大动作",
           "items": [
             {
-              "headline": "华为阿联酋、Royal Gas与汉威签署谅解备忘录：AI智能体服务阿联酋城市燃气",
-              "detail": "汉威科技携手华为与Royal Gas，以AI智能体切入阿联酋城市燃气安全监测，标志中国气体探测企业AI出海取得突破。",
-              "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E9%98%BF%E8%81%94%E9%85%8B%E3%80%81Royal%20Gas%E4%B8%8E%E6%B1%89%E5%A8%81%E7%AD%BE%E7%BD%B2%E8%B0%85%E8%A7%A3%E5%A4%87%E5%BF%98%E5%BD%95%EF%BC%9AAI%E6%99%BA%E8%83%BD%E4%BD%93%E6%9C%8D%E5%8A%A1%E9%98%BF%E8%81%94%E9%85%8B%E5%9F%8E%E5%B8%82%E7%87%83%E6%B0%94"
+              "headline": "Honeywell Technologies and Binghamton University to team on sensor development for data centers",
+              "detail": "Honeywell Technologies collaborates with Binghamton University to develop sensors for data centers.",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTQ4TDlIRmRHQmYyZ0hEbmt5XzJlYkc2YXVVdDUyS3FVRDl4blVKak9vTDdmSktVdnZxSXlJN3BIcHpVUnVFSWhKTF9oZXVVWmg5SUtxbkZTNUtsdFRWTnFUY3hiaTU2Z0oyellZblQ4X2VRWlNFMFVjUXJVVTJPZ2U0NU1ZYnhvWEpXUlJGZXowQ3lZbTVuWFBrVC05VC0tMjRqSUhoX29UZDlhVW93WHF1MlhBQlhManI3cUJHODZoYWNvOEwtaWcwSFM0WXIyREV5NDdoX0dtcHJjdWxzMEdsLUEtcExyQkh3?oc=5"
             },
             {
-              "headline": "MSA赢得迄今最大ALTAIR io 6合同",
-              "detail": "MSA ALTAIR io 6多气体检测器获迄今最大单笔合同，无线互联与云管理能力获市场认可。",
-              "url": "MSA"
+              "headline": "MSA, \"largest ALTAIR io 6 contract to date\"",
+              "detail": "MSA announces its largest contract to date for the ALTAIR io 6 gas detector.",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWJ5WGtOTnU2Xy1QUURJUlB0M28wT20wTmQ0Z2VqNFJIYURIeDFKb1BXZWZ2TndZWEtyaTQxYUI5RkY4WGN0UUxOdzI2ekJnUUdCS0FwbU1uYktOcVpXejhDUFNES0FJWElsc29aV2EtdjlUUTlrWXVYVzkwSkdtM0ZiOGk5THQwbzFFSFY1UHpaMEw3YWM5LVd6UXU4U2hq?oc=5"
             },
             {
-              "headline": "Honeywell、Siemens、Fike入选2027年BESS消防安全前十强",
-              "detail": "BESS消防安全市场头部格局初定，Honeywell、Siemens、Fike与Battery Storage Protection Technologies领跑储能消防赛道。",
-              "url": "GreentechLead"
+              "headline": "FLIR to showcase monitoring solutions at IMC 2026",
+              "detail": "FLIR will present its monitoring solutions at the International Maintenance Conference (IMC) 2026.",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
             },
             {
-              "headline": "Honeywell被选中助力Phelan Green加速eSAF生产",
-              "detail": "Honeywell端到端模块化解决方案赋能可持续航空燃料生产，拓展工业安全与过程控制在新能源领域的应用。",
-              "url": "Honeywell"
+              "headline": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
+              "detail": "AZoSensors reports on new-generation gas detectors featuring hot-swap capability, lower TCO, and app-based management.",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
             },
             {
-              "headline": "FLIR将在IMC 2026展示监测解决方案",
-              "detail": "FLIR携新型监测方案亮相IMC 2026，聚焦工业与储能场景的红外火焰探测与气体成像技术。",
-              "url": "https://www.baidu.com/s?wd=FLIR%E5%B0%86%E5%9C%A8IMC%202026%E5%B1%95%E7%A4%BA%E7%9B%91%E6%B5%8B%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88"
-            },
-            {
-              "headline": "Uniphos Envirotronic获福布斯印度DGEMS 2026安全创新认可",
-              "detail": "Uniphos Envirotronic凭借安全创新获福布斯印度DGEMS 2026认可，印度本土气体探测品牌影响力提升。",
-              "url": "https://www.baidu.com/s?wd=Uniphos%20Envirotronic%E8%8E%B7%E7%A6%8F%E5%B8%83%E6%96%AF%E5%8D%B0%E5%BA%A6DGEMS%202026%E5%AE%89%E5%85%A8%E5%88%9B%E6%96%B0%E8%AE%A4%E5%8F%AF"
+              "headline": "Uniphos Envirotronic Earns Forbes India DGEMS 2026 Recognition for Safety Innovation",
+              "detail": "Uniphos Envirotronic receives Forbes India DGEMS 2026 recognition for its safety innovation.",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnZHMThpb1NhQzhhdjdxZVQzcmV6a2dwTXBadUtJRTFhTXlJejJhdFkwMlgwdU9QZF96VXV4T0k1QmFkeG5JVXV2ZzlMNGRmT1VMdmlmdVBoOUw0WFZ3MjNBbUNGTWx3RUY4Z2RCV0Vub3AyYWpFa1RrZVFxek9pU3dfa0VKNk00R3BvRTAyZ1pUSXMzN2l4emhoVWRqOFRYYzhWZXgwaW82cnhQcHI4MUpLZ1U5LXc5RkhqUlROYVVWZw?oc=5"
             }
           ]
         },
@@ -119,39 +104,24 @@
           "title": "传感器巨头动态",
           "items": [
             {
-              "headline": "Honeywell密集展示气体与火焰探测产品矩阵",
-              "detail": "Honeywell集中推广Searchpoint Optima Plus红外点式气体探测器、OmniPoint™、Sensepoint XCD/XCL、XCD RFD变送器及FS24X Plus火焰探测器，覆盖工业全场景。",
-              "url": "Honeywell"
+              "headline": "Hanwei Technology: sensor leader, performance and robot skin outlook",
+              "detail": "Phoenix Network analyzes Hanwei Technology's performance and its prospects in robot skin sensors.",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zVDlJU3dnd0NmUlUxMHFJaHp3M2RzRGxnR0w4VElHRnYyRnl0d2tObXQ3VFBzSHZTRU8ySUxob25ZRDlQbUJiY3VKN1Jkd2dS?oc=5"
             },
             {
-              "headline": "MSA Safety推进气体探测器现代化替换与制冷剂泄漏管理方案",
-              "detail": "MSA推广Gas Detector Replacement现代化升级方案，并展示General Monitors S5000、TG5000、GasGard XL控制器及Z-Gard C 485控制器等全系产品。",
-              "url": "MSA Safety"
+              "headline": "2026 Sensor Conference opens in Zhengzhou, academicians and experts discuss 'Sensing the World, Smartly Creating the Future'",
+              "detail": "EE Times China reports on the opening of the 2026 Sensor Conference in Zhengzhou, where academicians and industry leaders discussed sensing technologies.",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZa0xGV0R4MjNubzAyYTNBdXZRV25mc216aU5HaHJzVVNYd1NkanhqOFlxNGE0LVE5ZU5IUUlOWlRpb0VjaXI3NmFrLTY3MGhRVzM0?oc=5"
             },
             {
-              "headline": "Dräger拓展租赁与个人防护产品线",
-              "detail": "Dräger推出酒精检测租赁服务及PARAT 5500逃生呼吸器，延伸安全防护产品组合。",
-              "url": "Dräger"
+              "headline": "MEMS Industry Innovation Development Forum held in Zhengzhou",
+              "detail": "EE Times China covers the MEMS Industry Innovation Development Forum in Zhengzhou.",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxd3JWQWV3ZWNtVk5ud2hnVFRfUXJGT0tiaDVmaVhETjRNUG83NjlEOExZXzZrNHJXZGNETW1BalJERDFidVhXVWVhblBtYVlBXzdR?oc=5"
             },
             {
-              "headline": "ICP DAS USA推出互联DLW站点助力工业设施监测空气质量与危险气体",
-              "detail": "ICP DAS USA以互联DLW站点方案帮助工业设施同步监测空气质量、危险气体与气象参数，强化物联网监测能力。",
-              "url": "ICP DAS USA"
-            },
-            {
-              "headline": "Interscan宣布肼监测教育网络研讨会",
-              "detail": "Interscan聚焦肼（Hydrazine）监测特殊需求，通过教育研讨会强化细分领域专业品牌认知。",
-              "url": "Interscan"
-            },
-            {
-              "headline": "Microwatt Controls连接工业创新与更安全智能的现场运营",
-              "detail": "Microwatt Controls强调以智能现场运营方案提升工业安全与效率。",
-              "url": "Microwatt Controls"
-            },
-            {
-              "headline": "SUCH扩展多品类传感器解决方案与技术服务",
-              "detail": "SUCH拓展多品类传感器产品线与技术服务，覆盖多样化应用场景。",
-              "url": "SUCH"
+              "headline": "MEMS and semiconductors: from research foundation to Vietnam's ambition to master technology",
+              "detail": "Vietnam.vn discusses Vietnam's ambitions in MEMS and semiconductor technology, from research to mastery.",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeHM3RmRTMmZCY2pxTE14MlJ2V2ZVXzFkYU5qQ3p1TV8ya0x0TTBrSVVVNVplMEwwb2pKTG9OQ3dOYlh1dmVpZWFEeTdJd25zbGFUaXFOU0pLdWlvTHZuZ2laazFDU2JDeGRERGdEOG5zdzZWZHBzN0V4SmNGaFVwTWNfRlZ0aFVUX19EanNvWFc2ZUNOeENjVTgzMUJzb2xwSXd1UVhpbw?oc=5"
             }
           ]
         }
@@ -159,51 +129,10 @@
     },
     {
       "name": "三、技术演进与下周预测",
-      "market_overview": "暂无详细概述。",
-      "policies": [],
-      "market_data": [],
-      "products": [],
-      "segments": [],
       "sections": [
         {
           "title": "下周市场机遇预测",
-          "items": [
-            {
-              "headline": "新一代气体探测器强调热插拔、低总拥有成本与App管理",
-              "detail": "热插拔传感器、低TCO与手机App指尖管理成为新一代气体探测器核心卖点，预计将加速存量设备替换周期。",
-              "url": "https://www.baidu.com/s?wd=%E6%96%B0%E4%B8%80%E4%BB%A3%E6%B0%94%E4%BD%93%E6%8E%A2%E6%B5%8B%E5%99%A8%E5%BC%BA%E8%B0%83%E7%83%AD%E6%8F%92%E6%8B%94%E3%80%81%E4%BD%8E%E6%80%BB%E6%8B%A5%E6%9C%89%E6%88%90%E6%9C%AC%E4%B8%8EApp%E7%AE%A1%E7%90%86"
-            },
-            {
-              "headline": "石英-PZT双共振LITES技术提升气体传感灵敏度",
-              "detail": "石英-PZT双共振增强型LITES技术实现高灵敏度气体传感，为下一代高精度探测器提供技术路径。",
-              "url": "https://www.baidu.com/s?wd=%E7%9F%B3%E8%8B%B1-PZT%E5%8F%8C%E5%85%B1%E6%8C%AFLITES%E6%8A%80%E6%9C%AF%E6%8F%90%E5%8D%87%E6%B0%94%E4%BD%93%E4%BC%A0%E6%84%9F%E7%81%B5%E6%95%8F%E5%BA%A6"
-            },
-            {
-              "headline": "多功能纤维状太阳能电池实现能量收集与气体检测一体化",
-              "detail": "纤维状太阳能电池集成能量收集与气体检测功能，为自供电、可穿戴气体传感开辟新方向。",
-              "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%8A%9F%E8%83%BD%E7%BA%A4%E7%BB%B4%E7%8A%B6%E5%A4%AA%E9%98%B3%E8%83%BD%E7%94%B5%E6%B1%A0%E5%AE%9E%E7%8E%B0%E8%83%BD%E9%87%8F%E6%94%B6%E9%9B%86%E4%B8%8E%E6%B0%94%E4%BD%93%E6%A3%80%E6%B5%8B%E4%B8%80%E4%BD%93%E5%8C%96"
-            },
-            {
-              "headline": "MEMS湿度传感器复合增长7%-9%，电动化与空气质量法规驱动",
-              "detail": "MEMS湿度传感器市场受电动化与空气质量法规推动，预计保持7%-9%复合增长，汽车与楼宇场景为主要增量。",
-              "url": "https://www.baidu.com/s?wd=MEMS%E6%B9%BF%E5%BA%A6%E4%BC%A0%E6%84%9F%E5%99%A8%E5%A4%8D%E5%90%88%E5%A2%9E%E9%95%BF7%25-9%25%EF%BC%8C%E7%94%B5%E5%8A%A8%E5%8C%96%E4%B8%8E%E7%A9%BA%E6%B0%94%E8%B4%A8%E9%87%8F%E6%B3%95%E8%A7%84%E9%A9%B1%E5%8A%A8"
-            },
-            {
-              "headline": "气体传感器市场预计2035年达37.8亿美元",
-              "detail": "电化学传感器需求受安全法规推动，气体传感器整体市场至2035年预计达37.8亿美元，工业安全与新能源为主要驱动力。",
-              "url": "https://www.baidu.com/s?wd=%E6%B0%94%E4%BD%93%E4%BC%A0%E6%84%9F%E5%99%A8%E5%B8%82%E5%9C%BA%E9%A2%84%E8%AE%A12035%E5%B9%B4%E8%BE%BE37.8%E4%BA%BF%E7%BE%8E%E5%85%83"
-            },
-            {
-              "headline": "2026传感器大会在郑州开幕，产业冲刺万亿级市场",
-              "detail": "郑州传感器大会展示产业进阶成果，河南造机器人可识别上百种气味，AI融合与机器人嗅觉成为产业新增长极。",
-              "url": "正观新闻"
-            },
-            {
-              "headline": "MEMS与半导体：越南技术自主雄心",
-              "detail": "越南加大MEMS与半导体技术研发投入，从研究基础向技术掌握迈进，或成区域传感器产业链新变量。",
-              "url": "https://www.baidu.com/s?wd=MEMS%E4%B8%8E%E5%8D%8A%E5%AF%BC%E4%BD%93%EF%BC%9A%E8%B6%8A%E5%8D%97%E6%8A%80%E6%9C%AF%E8%87%AA%E4%B8%BB%E9%9B%84%E5%BF%83"
-            }
-          ]
+          "items": []
         }
       ]
     }

@@ -1,38 +1,24 @@
 {
   "date": "2026-12-16",
-  "daily_summary": "气体传感器市场2035年将达37.8亿美元，印度储能与数据中心安全需求升温，IMO新规推动船舶气体检测升级，汉威科技与华为合作拓展阿联酋燃气AI应用。",
+  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，IMO新规推动船舶气体检测升级，2026传感器大会在郑州开幕聚焦MEMS与机器人嗅觉。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "全球气体传感器市场预计2035年达37.8亿美元，电化学CO传感器需求受安全法规推动增长；甲烷检测市场持续扩大，氢能泄漏检测设备在加拿大等市场受关注；印度储能市场建设带动BESS消防安全需求，数据中心传感器开发合作增多；船舶领域IMO新规推动气体检测升级。",
+      "market_overview": "气体传感器行业持续增长，安全法规与工业需求驱动市场扩张；新一代气体探测器强调热插拔、低总拥有成本与App管理；电化学CO传感器需求受安全规则支撑；甲烷检测市场亦呈现增长态势。",
       "policies": [
         {
-          "standard": "IMO requirements for marine gas detection",
+          "standard": "IMO requirements",
           "status": "更新中",
-          "content": "国际海事组织（IMO）对船舶气体检测提出新要求，影响船用气体探测设备配置与合规性。"
+          "content": "国际海事组织（IMO）要求变化对船舶气体检测提出新要求，推动船用气体检测系统升级。"
         }
       ],
       "market_data": [
         {
-          "value": "$3.78 billion by 2035",
-          "label": "全球气体传感器市场规模预测"
-        },
-        {
-          "value": "7%—9% CAGR",
-          "label": "MEMS湿度传感器市场复合增长率（至2035年）"
+          "value": "$3.78 billion",
+          "label": "气体传感器行业2035年市场规模"
         }
       ],
       "products": [
-        {
-          "brand": "汉威科技",
-          "region": "国内",
-          "items": [
-            {
-              "text": "华为阿联酋、Royal Gas与汉威签署谅解备忘录：AI智能体服务阿联酋城市燃气",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS2hDZnRhMk5ySVRTSFJNZ3RMeUZJTUNXZUViTEgwWWJnRmNTejlvOC00NjVfLVY1Ym1SS0hCUUo3U1J4cUlkUlJxSWlxRHZxRmxpQ2plTFQ0VElJUmNldzhpN2UxbjB5RkoyVjdIbmYyQlVicVNhZUl3S3YzUG01YVVWWFJwOWk2cFdvM3NvWG5ncUtsbElYbGtMXy1NdGt5YWJYdXJKUG90M21ZSHI1STEyVG1UY2dnZnJQZjVJRXg2SzRwRjJJdVlBVkJfcWQ4dFln?oc=5"
-            }
-          ]
-        },
         {
           "brand": "MSA",
           "region": "国外",
@@ -40,36 +26,6 @@
             {
               "text": "MSA, \"largest ALTAIR io 6 contract to date\"",
               "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWJ5WGtOTnU2Xy1QUURJUlB0M28wT20wTmQ0Z2VqNFJIYURIeDFKb1BXZWZ2TndZWEtyaTQxYUI5RkY4WGN0UUxOdzI2ekJnUUdCS0FwbU1uYktOcVpXejhDUFNES0FJWElsc29aV2EtdjlUUTlrWXVYVzkwSkdtM0ZiOGk5THQwbzFFSFY1UHpaMEw3YWM5LVd6UXU4U2hq?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "Conspec Controls",
-          "region": "国外",
-          "items": [
-            {
-              "text": "Conspec Controls Announces UL 2075 Listing for Optio™ PGM CO / NO2 Gas Monitor and Primus™ V Controller",
-              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc2cxR3B0UUtXenlsUDVJenpLVVk3c0pQYmFMM1hKakViSkx4QURzN2lYU1VvNEFCT2NBd0dXQnh1Tkc4cnJvZzJjcXNoc3RzWlB3UkdCemNvLVpkaHp3S0xLRlZYQ0RmRW53T2NXcGZYd0tVd3BldHI2VWZidmMtM0JaSng2cEJCVjlZaGxNanRCMzVURzlRY0xTSmhBQmlhSk5JUS03LXl2eFRnb3JraUFCa0xJMFV6eEZCakptTnNYbGhieEgzZ1ZMSW81VjZNM25SckxtVExtSkFQRzQ2cURneFBYOTRpVVlxb0xpM3pldDA?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "WITT Gas Controls",
-          "region": "国外",
-          "items": [
-            {
-              "text": "WITT Gas Controls Introduces Non-Destructive Packaging Leak Detection System",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ0ppSk1DZE5hbjhnTG0xZ1NFWkQxYjRtTTZTVlZEd0RQc3QwMHViTlN0aFlaNHV1RS0walVPNl9NWlRHdG13bWxxUExnc0JYS1BpZlNsTllVZXl6WElpZGhPa0YtdDcxajZSdV9QSGZVWFhaaGVOajRGemJoM3dCb3pNa1VXdnJteUtHMnYteGJKYXp3ODR5cC1lZzB4eXdkQU9SUjdxanlDam9SUUJJSDhmU0tFeWpXWmxF?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "Forensics Detectors",
-          "region": "国外",
-          "items": [
-            {
-              "text": "Forensics Detectors Introduces Marine Gas Detector 5 in 1 for Confined Space Gas Monitoring",
-              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOb2VSNER5UU12YVhQa0h4QUYwR1EwdFJlT19pbDFaVXBxSzdwSWp6RVVnRHY4VlNISkZteXdSdmVtbmNXNnNTbWVoMWdBYjB0VVVNMlBmZEQ2QXZZNVg0MVRJV2liV2c5OVBGMFNPbVJtWm9TTmlFSnFKR2R4R3ZIRkRLc3F1Zmhkc3JTWGwtUEhaYmxhdmVzRXFSZXc5Q0dtOUI3YjF2R3VxanU5QVRHVXc5Y0Z3WnJReWJmR1ZYTVZXNTdBM0xiR2lWSHdWRFBWR2F5eW15M2NBU2p5NWs4WlNaZUc3WkVnMlE?oc=5"
             }
           ]
         },
@@ -84,23 +40,27 @@
           ]
         },
         {
-          "brand": "Teledyne",
+          "brand": "未指明",
           "region": "国外",
           "items": [
             {
-              "text": "List of 27 Acquisitions by Teledyne (Dec 2026)",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSlpfd3Z5ZnFJQTF3ei1LcjM1cXBURUhCU1hvMmtha2dndndXOEx0eV9yUlJNMEZZLWxPV2tLeElsSmNjSFVVbGtrWWQyVU9xRHhyZ1R3emhXYkhQTjR5WElKbHFLLU1jMUlweHE4Z0ZOQl9JMDN5RldoVFhMNGpWNFNmMTk0SEdCdXY4bG56ZC1nenNYVVcxXzIwYXdrSHZabVFBT1FrSQ?oc=5"
+              "text": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
             }
           ]
         }
-      ],
-      "segments": [],
-      "sections": []
+      ]
     },
     {
       "name": "火焰探测",
-      "market_overview": "FLIR将在IMC 2026展示监测解决方案，BESS消防安全领域Honeywell、Siemens、Fike等企业受关注，火焰探测在储能安全中重要性提升。",
-      "policies": [],
+      "market_overview": "火焰探测领域关注烟雾探测器标准与认证，以及基于摄像头的野火监测技术；FLIR将在IMC 2026展示监测解决方案。",
+      "policies": [
+        {
+          "standard": "TUV EN 14604",
+          "status": "认证标准",
+          "content": "WiFi烟雾探测器工厂ARIZA强调TUV EN 14604标准认证的重要性，区分认证与非认证产品。"
+        }
+      ],
       "market_data": [],
       "products": [
         {
@@ -112,25 +72,29 @@
               "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
             }
           ]
+        },
+        {
+          "brand": "ARIZA",
+          "region": "国内",
+          "items": [
+            {
+              "text": "Certified vs Uncertified: Why China Leading Wifi Smoke Detector Factory ARIZA Prioritizes TUV EN 14604 Standards",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNlItaE1teFpzcmp3cVlPS2pvWXFXbkVHZ1FKV0M4MTkxa3FxZjlRRHZ0N2xqVWZjRXBxZkR1SFdpTm01WGMxYWk2NnoxcmRzeW5yLVpwOGFLVDBvcmZSUDFKbmsyMkRyN191T2pjczBVZ2x2UmVMUU5PMGR3Nnd3a2tfODMyRmx0VjJvU3ZRdFdqOUtYejVfWUc2YUlqQ2FmdGtkNG1DU2VMbnlKVlJWU2lTR0lSV0U?oc=5"
+            }
+          ]
         }
-      ],
-      "segments": [],
-      "sections": []
+      ]
     },
     {
       "name": "垂直领域",
-      "market_overview": "",
-      "policies": [],
-      "market_data": [],
-      "products": [],
       "segments": [
         {
           "title": "储能行业",
           "icon": "🔋",
           "color": "green",
           "points": [
-            "印度电池储能市场深度研究：建设需求、商业模式与产业链机会",
-            "Top 10 BESS Fire Safety Companies in 2027: Honeywell, Siemens, Fike and Battery Storage Protection Technologies"
+            "印度电池储能市场深度研究：建设需求、商业模式与产业链机会。",
+            "Reolum selects EH2 for 200 MW electrolyzer in Spain，涉及氢能储能。"
           ]
         },
         {
@@ -138,7 +102,7 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "Honeywell Technologies and Binghamton University to team on sensor development for data centers"
+            "Honeywell Technologies and Binghamton University to team on sensor development for data centers。"
           ]
         },
         {
@@ -146,8 +110,7 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "What changing IMO requirements mean for marine gas detection",
-            "Forensics Detectors Introduces Marine Gas Detector 5 in 1 for Confined Space Gas Monitoring"
+            "What changing IMO requirements mean for marine gas detection，IMO新规影响船用气体检测。"
           ]
         },
         {
@@ -156,40 +119,43 @@
           "color": "purple",
           "points": [
             "MEMS和半导体：从研究基础到掌握越南技术的雄心壮志。",
-            "MEMS产业创新发展论坛在郑州举行"
+            "MEMS产业创新发展论坛在郑州举行。"
           ]
         }
-      ],
-      "sections": []
+      ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场2035年将达37.8亿美元；电化学CO传感器需求受安全法规推动；MEMS湿度传感器市场预计7%-9%复合增长；甲烷检测市场持续扩大；氢能泄漏检测设备在加拿大市场受关注；替换传感器滤芯市场在巴西有增长潜力；红外泄漏检测器在加拿大市场有前景。",
+      "market_overview": "MEMS湿度传感器市场预计2035年前以7%-9%复合增长，受电动化与空气质量法规推动；电化学CO气体传感器需求上升；2026传感器大会展示机器人嗅觉等创新应用。",
       "policies": [],
       "market_data": [
         {
-          "value": "$3.78 billion by 2035",
-          "label": "气体传感器行业市场规模"
-        },
-        {
-          "value": "7%—9% CAGR",
-          "label": "MEMS湿度传感器市场复合增长率（至2035年）"
+          "value": "7%—9%",
+          "label": "MEMS湿度传感器复合年增长率（至2035年）"
         }
       ],
       "products": [
         {
-          "brand": "Honeywell",
-          "region": "国外",
+          "brand": "汉威",
+          "region": "国内",
           "items": [
             {
-              "text": "Honeywell Technologies and Binghamton University to team on sensor development for data centers",
-              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTQ4TDlIRmRHQmYyZ0hEbmt5XzJlYkc2YXVVdDUyS3FVRDl4blVKak9vTDdmSktVdnZxSXlJN3BIcHpVUnVFSWhKTF9oZXVVWmg5SUtxbkZTNUtsdFRWTnFUY3hiaTU2Z0oyellZblQ4X2VRWlNFMFVjUXJVVTJPZ2U0NU1ZYnhvWEpXUlJGZXowQ3lZbTVuWFBrVC05VC0tMjRqSUhoX29UZDlhVW93WHF1MlhBQlhManI3cUJHODZoYWNvOEwtaWcwSFM0WXIyREV5NDdoX0dtcHJjdWxzMEdsLUEtcExyQkh3?oc=5"
+              "text": "汉威科技：传感器龙头，业绩与机器人皮肤怎么看",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zVDlJU3dnd0NmUlUxMHFJaHp3M2RzRGxnR0w4VElHRnYyRnl0d2tObXQ3VFBzSHZTRU8ySUxob25ZRDlQbUJiY3VKN1Jkd2dS?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "未指明",
+          "region": "国内",
+          "items": [
+            {
+              "text": "探馆传感器大会｜河南造机器人长 “嗅觉”，可识别上百种气味",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HTktkSGVqSkJPZFNyNXAyeFBEdjhlSnlyWVVwM1hqWFV1THZ0amJtWDk1Mk9qZ2Z3NlZfYlRLbEg4Z2VubmVEX09OM1dFbUhaYlNOdm5FMV8?oc=5"
             }
           ]
         }
-      ],
-      "segments": [],
-      "sections": []
+      ]
     }
   ]
 }
