@@ -1,21 +1,21 @@
 {
   "date": "2026-12-16",
-  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，IMO新规推动船舶气体检测升级，2026传感器大会在郑州开幕聚焦MEMS与机器人嗅觉。",
+  "daily_summary": "气体探测市场受安全法规和氢能经济推动增长，传感器产业冲刺万亿级市场，储能消防与数据中心监测成为垂直领域热点。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "气体传感器行业持续增长，安全法规与工业需求驱动市场扩张；新一代气体探测器强调热插拔、低总拥有成本与App管理；电化学CO传感器需求受安全规则支撑；甲烷检测市场亦呈现增长态势。",
+      "market_overview": "全球气体探测器市场持续增长，项目采购注重供应商综合能力，新一代探测器强调热插拔与低总拥有成本；IMO海洋气体检测要求变化带来新机遇；甲烷监测法规趋严推动需求。",
       "policies": [
         {
           "standard": "IMO requirements",
           "status": "更新中",
-          "content": "国际海事组织（IMO）要求变化对船舶气体检测提出新要求，推动船用气体检测系统升级。"
+          "content": "国际海事组织（IMO）对海洋气体检测的要求发生变化，影响船舶气体检测设备配置。"
         }
       ],
       "market_data": [
         {
-          "value": "$3.78 billion",
-          "label": "气体传感器行业2035年市场规模"
+          "value": "$3.78 billion by 2035",
+          "label": "Gas Sensor Industry market size"
         }
       ],
       "products": [
@@ -40,12 +40,28 @@
           ]
         },
         {
-          "brand": "未指明",
+          "brand": "未具名",
           "region": "国外",
           "items": [
             {
+              "text": "Gas Detector Suppliers Ranked: A Project Procurement Comparison",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTNmLTcxdUJkS0NDRGRwbDFHejlicDlMc0I0Z0tNZHY4bU44b2djWllyWDlVRGs3MGtmYjRZWktWdUo1WTJNQm1PbXJuTkI4RUZFN0lmRGdyUkFjWm44NzRDdWlOYzRpMkUwVE93R09heHRJZU16b09pOHdrcjZNdVFPSlRvMFg0bzVJREtqenFLVGNyV2I3ZFd4QXJ4T3JqUFRNemhxdXZvaFpXQ2c?oc=5"
+            },
+            {
               "text": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
               "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
+            },
+            {
+              "text": "What changing IMO requirements mean for marine gas detection",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUh3RzB5MEhrQUlwOXpDODVzZ0NNX3l3N3R6eng2azVOUDlTTkJBYVJlYk1uRlBtczZFcHJPdWtfMjQ5R3NGVkQ4SlptbFNNMVJrbjZlamVHa1k3bElxck5DTzc4N0FuVlZ1dk16ZHNzWGQ3YXB4dktKMG02YmstM1h5UXVOSE1HdG9Ba0ZzLTlJMnc1RHRYdnU0RTRXNmFLTXdfd2x3?oc=5"
+            },
+            {
+              "text": "Methane Detection and Monitoring Market Size, Share & Growth, 2026-2035",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGVqQnV5aUJhZk4xSk93OGZ2SGwzakpySUtEbzFtbVhUcVJmbW12WDNlcDFCaFhNUXJHTUdlVjg4b0VDbTJTbERaaGJEN21CWHdvcVFWeWxwb0tFeFlrYUhJT2RWWVdTYlFwa3BzTmhjczJwRDNrTnQtdDZsYmY2NFRTOW11VkU?oc=5"
+            },
+            {
+              "text": "Methane Emission Measurement Analyzers Market 2035 Outlook: Tighter Methane Monitoring Rules Drive Demand",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd3NfRGFzNGFpU2lScjA2LWFrbXZFMDBNSXQ0LTdEQTZ5dlJyUnJlX3A4YkFraXExY1M3Vk5XSHRDOWg0bF9WcFdnQlpGWDdVOGhOSjBYRl9NYzRHRkpNNUs3ZmUzUVZDSEhWcmFMUDZoNnR0SVhNZEgwQTAxLU0teS1YQ1psbGtpM2NCX3F3NVNEUFdVNFJMeE9DOC01Y1BqRGFsVkRiNWV4ZEowWXF5NnhuQXI5T3pNdUg4MDFaSmw2dVRQTlFSRkpYd25IXzA?oc=5"
             }
           ]
         }
@@ -53,14 +69,8 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "火焰探测领域关注烟雾探测器标准与认证，以及基于摄像头的野火监测技术；FLIR将在IMC 2026展示监测解决方案。",
-      "policies": [
-        {
-          "standard": "TUV EN 14604",
-          "status": "认证标准",
-          "content": "WiFi烟雾探测器工厂ARIZA强调TUV EN 14604标准认证的重要性，区分认证与非认证产品。"
-        }
-      ],
+      "market_overview": "火焰探测与消防监测领域活跃，FLIR等企业展示监测解决方案，储能电池消防（BESS Fire Safety）成为关注焦点。",
+      "policies": [],
       "market_data": [],
       "products": [
         {
@@ -70,16 +80,6 @@
             {
               "text": "FLIR to showcase monitoring solutions at IMC 2026",
               "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "ARIZA",
-          "region": "国内",
-          "items": [
-            {
-              "text": "Certified vs Uncertified: Why China Leading Wifi Smoke Detector Factory ARIZA Prioritizes TUV EN 14604 Standards",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNlItaE1teFpzcmp3cVlPS2pvWXFXbkVHZ1FKV0M4MTkxa3FxZjlRRHZ0N2xqVWZjRXBxZkR1SFdpTm01WGMxYWk2NnoxcmRzeW5yLVpwOGFLVDBvcmZSUDFKbmsyMkRyN191T2pjczBVZ2x2UmVMUU5PMGR3Nnd3a2tfODMyRmx0VjJvU3ZRdFdqOUtYejVfWUc2YUlqQ2FmdGtkNG1DU2VMbnlKVlJWU2lTR0lSV0U?oc=5"
             }
           ]
         }
@@ -93,8 +93,8 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "印度电池储能市场深度研究：建设需求、商业模式与产业链机会。",
-            "Reolum selects EH2 for 200 MW electrolyzer in Spain，涉及氢能储能。"
+            "印度电池储能市场深度研究：建设需求、商业模式与产业链机会",
+            "Top 10 BESS Fire Safety Companies in 2027: Honeywell, Siemens, Fike and Battery Storage Protection Technologies"
           ]
         },
         {
@@ -102,7 +102,7 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "Honeywell Technologies and Binghamton University to team on sensor development for data centers。"
+            "Honeywell Technologies and Binghamton University to team on sensor development for data centers"
           ]
         },
         {
@@ -110,7 +110,7 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "What changing IMO requirements mean for marine gas detection，IMO新规影响船用气体检测。"
+            "What changing IMO requirements mean for marine gas detection"
           ]
         },
         {
@@ -119,19 +119,23 @@
           "color": "purple",
           "points": [
             "MEMS和半导体：从研究基础到掌握越南技术的雄心壮志。",
-            "MEMS产业创新发展论坛在郑州举行。"
+            "MEMS产业创新发展论坛在郑州举行"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "MEMS湿度传感器市场预计2035年前以7%-9%复合增长，受电动化与空气质量法规推动；电化学CO气体传感器需求上升；2026传感器大会展示机器人嗅觉等创新应用。",
+      "market_overview": "气体传感器市场预计2035年达37.8亿美元；MEMS湿度传感器受电动化与空气质量法规推动，复合增长率7%-9%；电化学CO传感器需求因安全法规上升；2026传感器大会在郑州开幕，产业冲刺万亿级市场。",
       "policies": [],
       "market_data": [
         {
-          "value": "7%—9%",
-          "label": "MEMS湿度传感器复合年增长率（至2035年）"
+          "value": "$3.78 billion by 2035",
+          "label": "Gas Sensor Industry market size"
+        },
+        {
+          "value": "7%—9% CAGR",
+          "label": "MEMS湿度传感器市场复合增长率（至2035）"
         }
       ],
       "products": [
@@ -146,12 +150,48 @@
           ]
         },
         {
-          "brand": "未指明",
+          "brand": "未具名",
           "region": "国内",
           "items": [
             {
+              "text": "2026传感器大会在郑州开幕",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlU3I1YmlydFNwaXBWZUlxRThiLUdiWElCSzIzenNZa1VaVWQxQm1DRnR4LU9HSUJFdHpadDNQeF9CbGQ5Wnd2dkpPaDJIMU81Ql9QRy1wZWdzbTZqQXJMVVp3RlNRc25ZNmpOMTlVNzI?oc=5"
+            },
+            {
+              "text": "聚智中原 感知未来——2026传感器大会在郑州开幕",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4d0VLMGhGMHp0bVFvdmpubFE2R3VRcUFfUjFrV2Z5UzVmeGZnMHM5SVV1TVhaZHhhMXYwZThrNE5QTUtFODBlOEJwWHRWUjBKWGNMWE1fUVR0TThaOW83NGJTamstd2MxWEt6enRLWU9BRVJZczlmZm5JNkM?oc=5"
+            },
+            {
+              "text": "探馆2026传感器大会：给机器人装上“感官”，让产业长出“智慧”",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zek9YVnBFb1Z4VjE0aEJqcTJ1VUhncjVEcTU3VnV5MVZtdW5UNDZmR0c4ZFBMZlc5SnJCRmxZbVhSUGlPbDJtQlRTeXVqWlJrTDdj?oc=5"
+            },
+            {
               "text": "探馆传感器大会｜河南造机器人长 “嗅觉”，可识别上百种气味",
               "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HTktkSGVqSkJPZFNyNXAyeFBEdjhlSnlyWVVwM1hqWFV1THZ0amJtWDk1Mk9qZ2Z3NlZfYlRLbEg4Z2VubmVEX09OM1dFbUhaYlNOdm5FMV8?oc=5"
+            },
+            {
+              "text": "赛迪报告发布！传感器产业冲刺万亿级市场，郑州实力出圈",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PN0lIWmpZOVg3LTN6LVcycnN1QmxoU3lJZWVmcFgzazNMYzdnaGJmSkVObzlWbGU4aTloZTViSjFheW81aDBhal9NQWRpQmt2Z0E?oc=5"
+            },
+            {
+              "text": "MEMS产业创新发展论坛在郑州举行",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxd3JWQWV3ZWNtVk5ud2hnVFRfUXJGT0tiaDVmaVhETjRNUG83NjlEOExZXzZrNHJXZGNETW1BalJERDFidVhXVWVhblBtYVlBXzdR?oc=5"
+            },
+            {
+              "text": "MEMS湿度传感器市场展望2035：电动化与空气质量法规推动7%—9%复合增长",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObFc3U2licUNLV3pNcENJV0c0NXJfQjQtOWtYSTlhRWRDQ2JLQkxHQmlmNjJIaWRPc1A1eVZ6UUxqeWJ0UXdGQ0gtS29WS1RBTEFSeTNlb1lpTnhkbFplRWZuNlJrQWEwckFIRmFpTmdYWkNlWUpqcjVVcG5rS3hkRGg5b3FBYmo0WWtlcTU3S0h1UUtjSG1TdXNfdEt2VjhVZ0JpaHN6aWtMZ24tVXJTaTFaajdhRjVvcEh1aG1YZDQtM3RBeUxZWUZOMkNGRVdYNEtzX3pB?oc=5"
+            },
+            {
+              "text": "2026传感器大会开幕，院士专家和龙头企业共话“感知世界 智创未来”",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZa0xGV0R4MjNubzAyYTNBdXZRV25mc216aU5HaHJzVVNYd1NkanhqOFlxNGE0LVE5ZU5IUUlOWlRpb0VjaXI3NmFrLTY3MGhRVzM0?oc=5"
+            },
+            {
+              "text": "MEMS和半导体：从研究基础到掌握越南技术的雄心壮志。",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeHM3RmRTMmZCY2pxTE14MlJ2V2ZVXzFkYU5qQ3p1TV8ya0x0TTBrSVVVNVplMEwwb2pKTG9OQ3dOYlh1dmVpZWFEeTdJd25zbGFUaXFOU0pLdWlvTHZuZ2laazFDU2JDeGRERGdEOG5zdzZWZHBzN0V4SmNGaFVwTWNfRlZ0aFVUX19EanNvWFc2ZUNOeENjVTgzMUJzb2xwSXd1UVhpbw?oc=5"
+            },
+            {
+              "text": "Electrochemical Gas Sensor for Co Market Demand Rises Toward 2035 as Safety Rules Support Adoption",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOakdXZktkcDF2S1JBSEJCTUMtc2hMTXU4TDJwXzZhM2FJeGtKWmJrSEw2ODlkWktrUFZndWNaS1RVN0h3UVgzVjRyaE45OGZqNFQyY2lqN0RUVDk1alA5cEp5QmZnQWtveGFPV0pLQUxFbUdYMUNxTVRlaDhFQWNxV0RYeEJvalZWQ2VzZWx5ZW5MMWZPV0d6QjI2OFZPMU1tc0VFeTc1RHVib2Q0b2NJNms3YUlSdTdJUEliWWNuUWZDTmpXSVk0?oc=5"
             }
           ]
         }
