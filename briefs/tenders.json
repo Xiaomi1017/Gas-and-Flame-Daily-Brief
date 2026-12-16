@@ -96,46 +96,58 @@
     "url": "https://www.example.com"
   },
   {
+    "date": "2025-07-14",
+    "title": "刚果（金）两省启动畜牧设备采购招标",
+    "detail": "刚果（金）两个省份启动畜牧设备采购招标。",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KblFia1hWVWRFQnN4UHNqOHZ1ankteklBNnJkSHk0di1QMjJiTXo2OXRkbjFxMW9QbW9KVElNOHZOR29YdGpIcmR1SlJta0Y4STFNNmppWmM?oc=5"
+  },
+  {
+    "date": "2025-07-14",
+    "title": "南非拟优先采购9600兆瓦储能及燃气发电容量",
+    "detail": "南非计划优先采购9600兆瓦储能及燃气发电容量。",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XSHBHOGpTbGNxclRWUjhHTU9JUnlGeC1yQ3hKYVVJREpPc3ZFNnF0ZE5IYXI5S1loLXFCSWZUaHREY0J5MERtM0Ewd0VtQXl3aVY1Y1c2aFk?oc=5"
+  },
+  {
+    "date": "2025-07-14",
+    "title": "沙特利雅得世博会智慧文化馆启动设计施工总包招标",
+    "detail": "沙特利雅得世博会智慧文化馆启动设计施工总承包招标。",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94cU5HRHhSNVkxek1FSWhsTHFtX25tRzRIaC1QNS1Bc1oxeWt4blVDQ3RFMUl1QVlwVkxkdjY1WXFTdGdTUTNtYk02bUJ2T205ODk1dmt5Tzc?oc=5"
+  },
+  {
+    "date": "2025-07-14",
+    "title": "华康洁净(301235):项目中标及收到中标通知书",
+    "detail": "华康洁净公告项目中标并收到中标通知书。",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WSFJQYmdNLVhITkY2T25vaE5ra3UyaG9oWjNJUUlSdU1sSmhiNm1EeTNOeUVvT3JTYm1fdmNrMHdLZEFEcWZDamo1RW9GRFhhT2FqcWpR?oc=5"
+  },
+  {
+    "date": "2025-07-14",
+    "title": "宁夏电力国能宁湘直流配套红寺堡150万千瓦新能源项目配套150MW/300MWh储能电站EPC工程公开招标公告发布",
+    "detail": "宁夏电力国能宁湘直流配套红寺堡150万千瓦新能源项目配套150MW/300MWh储能电站EPC工程公开招标公告发布。",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XQlljQk91YkN3M2hTY2tJUVBrd2F5b2ZXQTBiV2podFk3b3dNNF9iRWozT01GWkhyZkRBUzdJc1ByQjhvdVhYN3pBbDcwTGRBc0pwdVhFNWM0OVdod2xr?oc=5"
+  },
+  {
+    "date": "2025-07-14",
+    "title": "贵州300MW/600MWh储能EPC招标 自筹6.6亿元折合单价约1.1元/Wh",
+    "detail": "贵州300MW/600MWh储能EPC项目招标，自筹资金6.6亿元，折合单价约1.1元/Wh。",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EUWtibkZIdUdobmx0RURLYnBtUlFYWFJyOTliUE1NZnBiSFFaQWYtbGJPNXhZREJaRFdDSmwtOW5MTXgwamlXRUxaNW53aDA?oc=5"
+  },
+  {
+    "date": "2025-07-14",
+    "title": "中国能建葛洲坝27.54亿元中标道孚抽蓄下库工程",
+    "detail": "中国能建葛洲坝中标道孚抽水蓄能电站下库工程，中标金额27.54亿元。",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KaTh6cWF5WTJJc2huMHJIeXR2eWRaVEkxM2RCalFmZm1SNlNmSmxJTlBHODl1RDlMU1YtT21WdnFBbXFVVjBDUnRMclBIVzI0dUw1OGdQWWs?oc=5"
+  },
+  {
+    "date": "2025-07-14",
+    "title": "印度国家公路管理局招标改造13.6公里41号国道",
+    "detail": "印度国家公路管理局招标改造13.6公里41号国道。",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91Zm9SRVdRZjQ0eUN4MGc1Z1dPTEgwUGZ0U1E4UHFZYTZSVHBIZmxFSHA3bFBhdHZUVTBGYnN4ZzhRVnp3X0dQTTdNclNwSDZFUXNGdEQ5UDU?oc=5"
+  },
+  {
     "date": "2025-01-01",
     "title": "中国威胜控股中标巴西3.05亿元智能电表项目",
     "detail": "中国威胜控股中标巴西智能电表项目，金额3.05亿元。",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KeHZydVdaS19tMldOQ2syei01LWQ5bGxTTkUxeTU1TndYNzFaRGNOM2pFZ2NSaFc3anRNY19Kam9KNUJRMElIRHNSTUlxR1U2Uzh5U205WXg?oc=5"
-  },
-  {
-    "date": "2025-01-01",
-    "title": "刚果（金）两省启动畜牧设备采购招标",
-    "detail": "刚果（金）两省启动畜牧设备采购招标。",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KblFia1hWVWRFQnN4UHNqOHZ1ankteklBNnJkSHk0di1QMjJiTXo2OXRkbjFxMW9QbW9KVElNOHZOR29YdGpIcmR1SlJta0Y4STFNNmppWmM?oc=5"
-  },
-  {
-    "date": "2025-01-01",
-    "title": "南非拟优先采购9600兆瓦储能及燃气发电容量",
-    "detail": "南非拟优先采购9600兆瓦储能及燃气发电容量。",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XSHBHOGpTbGNxclRWUjhHTU9JUnlGeC1yQ3hKYVVJREpPc3ZFNnF0ZE5IYXI5S1loLXFCSWZUaHREY0J5MERtM0Ewd0VtQXl3aVY1Y1c2aFk?oc=5"
-  },
-  {
-    "date": "2025-01-01",
-    "title": "沙特利雅得世博会智慧文化馆启动设计施工总包招标",
-    "detail": "沙特利雅得世博会智慧文化馆启动设计施工总包招标。",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94cU5HRHhSNVkxek1FSWhsTHFtX25tRzRIaC1QNS1Bc1oxeWt4blVDQ3RFMUl1QVlwVkxkdjY1WXFTdGdTUTNtYk02bUJ2T205ODk1dmt5Tzc?oc=5"
-  },
-  {
-    "date": "2025-01-01",
-    "title": "华康洁净(301235):项目中标及收到中标通知书",
-    "detail": "华康洁净项目中标并收到中标通知书。",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WSFJQYmdNLVhITkY2T25vaE5ra3UyaG9oWjNJUUlSdU1sSmhiNm1EeTNOeUVvT3JTYm1fdmNrMHdLZEFEcWZDamo1RW9GRFhhT2FqcWpR?oc=5"
-  },
-  {
-    "date": "2025-01-01",
-    "title": "宁夏电力国能宁湘直流配套红寺堡150万千瓦新能源项目配套150MW/300MWh储能电站EPC工程公开招标公告发布",
-    "detail": "宁夏电力国能宁湘直流配套红寺堡150万千瓦新能源项目配套150MW/300MWh储能电站EPC工程公开招标。",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XQlljQk91YkN3M2hTY2tJUVBrd2F5b2ZXQTBiV2podFk3b3dNNF9iRWozT01GWkhyZkRBUzdJc1ByQjhvdVhYN3pBbDcwTGRBc0pwdVhFNWM0OVdod2xr?oc=5"
-  },
-  {
-    "date": "2025-01-01",
-    "title": "贵州300MW/600MWh储能EPC招标 自筹6.6亿元折合单价约1.1元/Wh",
-    "detail": "贵州300MW/600MWh储能EPC招标，自筹6.6亿元，折合单价约1.1元/Wh。",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EUWtibkZIdUdobmx0RURLYnBtUlFYWFJyOTliUE1NZnBiSFFaQWYtbGJPNXhZREJaRFdDSmwtOW5MTXgwamlXRUxaNW53aDA?oc=5"
   },
   {
     "date": "2025-01-01",
