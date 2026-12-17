@@ -1,6 +1,6 @@
 {
   "date": "本周要闻汇总",
-  "daily_summary": "本周全球能源转型与传感器技术双线并进：秘鲁、印度、美国储能市场持续扩张，传感器大会聚焦MEMS与机器人感知，气体传感器市场预计2035年达37.8亿美元，大厂合作与安全法规驱动创新。",
+  "daily_summary": "本周传感器与气体检测领域活跃，2026传感器大会在郑州开幕，MEMS产业论坛举行，多家企业发布新品或合作，气体传感器市场预计2035年达37.8亿美元。",
   "categories": [
     {
       "name": "一、宏观趋势与政策风向",
@@ -9,18 +9,23 @@
           "title": "核心政策与标准变化",
           "items": [
             {
-              "headline": "秘鲁公布110.83亿美元电力投资项目清单",
-              "detail": "秘鲁政府公布总额110.83亿美元的电力投资项目清单，涉及发电、输配电等领域，为储能与电力设备企业提供市场机会。",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaU0FsT0paY1Q5LUVVSVZBMDBLNTF4ekRNeTZIUkdKN3ktZzNrMUV3bXZ4WjdESVVucUk5VWFETkNTdTA5dlZMTks2X3k0dThKbi1IamZiNFY?oc=5"
+              "headline": "德国天然气市场运营商启动21.3吉瓦供气招标",
+              "detail": "德国天然气市场运营商启动21.3吉瓦供气招标，涉及天然气供应合同。",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iS2ZDZG50Uk5Yd0x4aE5wMzN2aE1yUDRQUlAyX1VsTFRNWUw3VWxfS0VEMnFNQ21rTU5IZmctSUtLYlJoeE1KYjJFYjlxMTViMXktRGpXZEI?oc=5"
             },
             {
               "headline": "美国电池储能装机五年增长逾17倍至56.6吉瓦",
-              "detail": "美国电池储能装机容量五年内增长超过17倍，达到56.6吉瓦，显示储能市场爆发式增长，政策与市场需求双重驱动。",
+              "detail": "美国电池储能装机容量五年内增长超过17倍，达到56.6吉瓦。",
               "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SSnBGa1dhX1MzYkh0MFowM0lXY1pBNV9zckR3X3N3T3pqbVRCWGJ6TG1lckFTVmZuTXcwamE3YWpuai1kdWNDWVBUcG5fd0ZHZFA1dGF4eFU?oc=5"
             },
             {
+              "headline": "法国纽克莱奥完成意大利10兆瓦铅冷堆原型主系统组装",
+              "detail": "法国纽克莱奥公司完成意大利10兆瓦铅冷堆原型的主系统组装。",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwYXZsOWpRbnUxaUgzSzJrcjd3TUlhdlA1bFI1dEVjNXF1MHptTzQxZS1ZWW84c0ZuTGVyU0RESmZ0anVPaFR5MmJaX1hvTXh5LWluNTJtNWM?oc=5"
+            },
+            {
               "headline": "What changing IMO requirements mean for marine gas detection",
-              "detail": "国际海事组织（IMO）要求变化对船舶气体检测提出新标准，影响海运安全设备市场，推动气体传感器技术升级。",
+              "detail": "国际海事组织（IMO）要求变化对船用气体检测的影响分析。",
               "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUh3RzB5MEhrQUlwOXpDODVzZ0NNX3l3N3R6eng2azVOUDlTTkJBYVJlYk1uRlBtczZFcHJPdWtfMjQ5R3NGVkQ4SlptbFNNMVJrbjZlamVHa1k3bElxck5DTzc4N0FuVlZ1dk16ZHNzWGQ3YXB4dktKMG02YmstM1h5UXVOSE1HdG9Ba0ZzLTlJMnc1RHRYdnU0RTRXNmFLTXdfd2x3?oc=5"
             }
           ]
@@ -29,34 +34,34 @@
           "title": "高潜领域掘金",
           "items": [
             {
-              "headline": "印度电池储能市场深度研究：建设需求、商业模式与产业链机会",
-              "detail": "印度电池储能市场深度研究发布，分析建设需求、商业模式及产业链机会，印度储能市场潜力巨大。",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12ZzAyMUhZUXo4dHpzcHVZeTNtc0Y4OTQwRWlOTThUeWxqQkFmbXRJcF9NUlJNNkJQREdBcTVWZGdqWDZNSlh1MjRwbWJ5UDc2N2NYTkV3Qjc?oc=5"
-            },
-            {
               "headline": "MEMS湿度传感器市场展望2035：电动化与空气质量法规推动7%—9%复合增长",
-              "detail": "MEMS湿度传感器市场预计2035年前以7%-9%复合增长率增长，电动化与空气质量法规是主要驱动力。",
+              "detail": "MEMS湿度传感器市场预计2035年前以7%-9%的复合年增长率增长，受电动化和空气质量法规推动。",
               "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObFc3U2licUNLV3pNcENJV0c0NXJfQjQtOWtYSTlhRWRDQ2JLQkxHQmlmNjJIaWRPc1A1eVZ6UUxqeWJ0UXdGQ0gtS29WS1RBTEFSeTNlb1lpTnhkbFplRWZuNlJrQWEwckFIRmFpTmdYWkNlWUpqcjVVcG5rS3hkRGg5b3FBYmo0WWtlcTU3S0h1UUtjSG1TdXNfdEt2VjhVZ0JpaHN6aWtMZ24tVXJTaTFaajdhRjVvcEh1aG1YZDQtM3RBeUxZWUZOMkNGRVdYNEtzX3pB?oc=5"
             },
             {
-              "headline": "Gas Sensor Market worth $3.78 billion by 2035",
-              "detail": "MarketsandMarkets报告显示，全球气体传感器市场预计2035年达到37.8亿美元，安全法规和工业需求推动增长。",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUEpfQVlubERiQ0RaVHNoZ3o4YVdqN3Z0QU11OFpmdWRCVDBmeVhfNFBvQl9aRUo1eEc5b20yT2dIN183eUZ0TDQtbFAzZmRDYXRqMzFrMXJWQ3lMaFREZVppU2hTLThGT0xsdEtVbGw3azN0MjRaMmxOSXFJc20tUV8tOXdrSlFyWWtHbENNOGlra09fdFRZMHRiLTdBQ3pHQU1yaTdldFVhVlVQNUFCSEpLZkhPN2d5cFNNVFpwalVQYThsVE4ycENYQ0ZHa3Z6R2xYa1dtSQ?oc=5"
+              "headline": "Gas Sensor Industry worth $3.78 billion by 2035",
+              "detail": "气体传感器行业预计到2035年价值37.8亿美元。",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xR1ZqcUtBV1FfTTVrbE1Kd01wWEpWY1JNMWpHUTdJUFhhWlpaQnFUMnk5emFyT2lLWjhPSmJlN2d0RWhncjlfNlJ0NlhvTWN5UnUzNmRtbGdrRU52bUw5cWJHa0E4Wk9jR2hfQThkMA?oc=5"
             },
             {
               "headline": "Electrochemical Gas Sensor for Co Market Demand Rises Toward 2035 as Safety Rules Support Adoption",
-              "detail": "电化学气体传感器（CO检测）市场需求至2035年持续上升，安全法规支持采用。",
+              "detail": "电化学一氧化碳传感器市场需求到2035年上升，安全法规支持采用。",
               "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOakdXZktkcDF2S1JBSEJCTUMtc2hMTXU4TDJwXzZhM2FJeGtKWmJrSEw2ODlkWktrUFZndWNaS1RVN0h3UVgzVjRyaE45OGZqNFQyY2lqN0RUVDk1alA5cEp5QmZnQWtveGFPV0pLQUxFbUdYMUNxTVRlaDhFQWNxV0RYeEJvalZWQ2VzZWx5ZW5MMWZPV0d6QjI2OFZPMU1tc0VFeTc1RHVib2Q0b2NJNms3YUlSdTdJUEliWWNuUWZDTmpXSVk0?oc=5"
             },
             {
               "headline": "Hydrogen Leak Testing Equipment Market in Canada: Size, Trends and Forecast to 2035",
-              "detail": "加拿大氢气泄漏检测设备市场至2035年规模、趋势与预测，氢能安全需求增长。",
+              "detail": "加拿大氢气泄漏检测设备市场规模、趋势及2035年预测。",
               "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSEh0a0tJX3ljWGU2bUV0VjFKRnhUMGpWbEFsTG5RNTZaRWJWMFA4UXVvQ0JhMi04MnlaZ0EtbjFONU5QSjcxeUdmZEJ3TWVJSHhNWlhoaXpRS21PcGZmQXVnWS1wMVR2SDUyTUNFbi0xcl9jNzJENkk3dHRlZDAzcHFKMTZGbFFXRVFIZ1dNaHl2Q0RQQnRONFdya0d5MUVwbFRZQVNpSERyLWxMc05sNG9lT2N6VnlWQWkw?oc=5"
             },
             {
               "headline": "Oil & Gas Inspection Drone Market Size, Forecasts Report 2026-2035",
-              "detail": "油气巡检无人机市场2026-2035年规模与预测，无人机在油气设施检测中应用扩大。",
+              "detail": "油气巡检无人机市场规模及2026-2035年预测报告。",
               "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmZEeDhEeGRFY3RCUHdPbkNweVNvdXlMU0doTHNuUy1aVzRQMnlSdmZTZGNHR29oejFmLXktcGtCRk1rLU1BMm1rc2FVQ3hISkJIdHFtZlhYUTB0VDFHcDlldDJoc0c4QVdySEdkYnNpY1NFb2hQeTdCcFRSdzA0X0lfV2xnMnBfbGlN?oc=5"
+            },
+            {
+              "headline": "Hydrogen Palladium Membrane Purifiers Market in Australia: Size, Trends and Forecast to 2035",
+              "detail": "澳大利亚氢钯膜纯化器市场规模、趋势及2035年预测。",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTVVcGQ1dHhEbk1wVXFZUlJKQ0JyNXJEd2k0OUZ4MDBpTC12bW8xV21EVURXbGl5djF0ZzRQUV91LUlMRVBEUzNic2c4MkZwUlBJS0VrR1lhY2YyT3E2THIxMGJYZUkzUTJjX1FtUmJ6aEZQWVhFVjVRMXVQNmdXeFhpaGtRMWZWaEN4QWN3VDdJNVlXOWRnckt6ZHdFYi10bWhoNFpManFjRlNPdE1MYlRac3hBbTR3M3lsOUJkVWdTaGF2QW40?oc=5"
             }
           ]
         }
@@ -69,39 +74,59 @@
           "title": "核心大厂大动作",
           "items": [
             {
+              "headline": "Meta大脑解码器仅凭30秒脑电重建视频！脑机接口再突破多股获融资客青睐(名单)",
+              "detail": "Meta大脑解码器仅凭30秒脑电信号重建视频，脑机接口技术突破，多只相关股票获融资客青睐。",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ESHY3b3QxSWw4YWNqcUR1Vi1pTnRxaEVwdHE4UlNCT3l3WWpZVTZIbFNRaGU2WFg0UnZsTTFhNEhhQm1sdENzU3FvSENTTk5TNXpEVHZhdllQOTI2Q1dDazBpME50TmdEeHFz?oc=5"
+            },
+            {
+              "headline": "赛力斯机器人，产业链相关8家核心头部企业梳理",
+              "detail": "赛力斯机器人产业链相关8家核心头部企业梳理。",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hRmdLVkpMMms0ZjhGdGJBNXdNYzhERVhpbnhGVmtpWnNKR2FqNzZlSnNoaWFoTHdkUXpLS25WT041NjNGWTY4QVpXUjZTM2djeTBuQWFqZHFGLWZuT0NEMEdsS0FWSVhJUWdWTnRnS0lOMWFSQlE?oc=5"
+            },
+            {
               "headline": "Honeywell Technologies and Binghamton University to team on sensor development for data centers",
-              "detail": "霍尼韦尔与宾汉姆顿大学合作开发数据中心传感器，聚焦能效与安全监测。",
-              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTQ4TDlIRmRHQmYyZ0hEbmt5XzJlYkc2YXVVdDUyS3FVRDl4blVKak9vTDdmSktVdnZxSXlJN3BIcHpVUnVFSWhKTF9oZeVVWmg5SUtxbkZTNUtsdFRWTnFUY3hiaTU2Z0oyellZblQ4X2VRWlNFMFVjUXJVVTJPZ2U0NU1ZYnhvWEpXUlJGZXowQ3lZbTVuWFBrVC05VC0tMjRqSUhoX29UZDlhVW93WHF1MlhBQlhManI3cUJHODZoYWNvOEwtaWcwSFM0WXIyREV5NDdoX0dtcHJjdWxzMEdsLUEtcExyQkh3?oc=5"
+              "detail": "霍尼韦尔技术与宾汉姆顿大学合作开发数据中心传感器。",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTQ4TDlIRmRHQmYyZ0hEbmt5XzJlYkc2YXVVdDUyS3FVRDl4blVKak9vTDdmSktVdnZxSXlJN3BIcHpVUnVFSWhKTF9oZXVVWmg5SUtxbkZTNUtsdFRWTnFUY3hiaTU2Z0oyellZblQ4X2VRWlNFMFVjUXJVVTJPZ2U0NU1ZYnhvWEpXUlJGZXowQ3lZbTVuWFBrVC05VC0tMjRqSUhoX29UZDlhVW93WHF1MlhBQlhManI3cUJHODZoYWNvOEwtaWcwSFM0WXIyREV5NDdoX0dtcHJjdWxzMEdsLUEtcExyQkh3?oc=5"
             },
             {
               "headline": "Honeywell partners with Binghamton University on data centers",
-              "detail": "霍尼韦尔与宾汉姆顿大学在数据中心传感器开发上合作，提升数据中心运营效率与安全性。",
+              "detail": "霍尼韦尔与宾汉姆顿大学合作开发数据中心传感器。",
               "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPXzREOTVDYW0yVFlrd3lPVXp2ZktndDJUa3A3MVpOd2JZOHpHamNWbU81Ul81WkY3NVhyRWYzWlBuRHpWNVFfbGhTa1lXZTRFRlRJTEFGcUpTWHR0cmNMUWpkNkE3V1ZRQnlBWnVRMTdVazlsNUhWbXpZUWZHSkhNUmpub2UzdEl4LWh5bUZiZkhrQzJZ?oc=5"
             },
             {
-              "headline": "Top 10 BESS Fire Safety Companies in 2027: Honeywell, Siemens, Fike and Battery Storage Protection Technologies",
-              "detail": "2027年储能系统消防安全十大公司包括霍尼韦尔、西门子、Fike等，储能安全市场受关注。",
-              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa2RSM2VuazZWVGxZTzcwYnFtZGJzb3hqU01RMm1iOGozc3pLaVFMOWlkdHl2a0ZJZU90S3MxVER2VkprbG9nRnlUSTRVaC1zclB6c3RmN25VUzV0QmZlQTA2NV85cnFrb2NTYXUtbEZibGtSSkVLaUFhTDRNMWd6bTNkTHJSUjRPRndsUjFlQWNQVmhBNVlPQkxQOGpmdTRySVZvbnVUSVpKNF9QdjRobXJxdkZSM0VMR0FnenF3Zmc1dTBQRUoyUS1tSDc3bHdIby1ybmc4VFlfcVFnWXlFTDBzNVQwOS0zOENQVFFn?oc=5"
-            },
-            {
               "headline": "MSA, \"largest ALTAIR io 6 contract to date\"",
-              "detail": "MSA获得迄今最大的ALTAIR io 6气体检测仪合同，显示工业安全设备需求强劲。",
+              "detail": "MSA获得迄今最大的ALTAIR io 6合同。",
               "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWJ5WGtOTnU2Xy1QUURJUlB0M28wT20wTmQ0Z2VqNFJIYURIeDFKb1BXZWZ2TndZWEtyaTQxYUI5RkY4WGN0UUxOdzI2ekJnUUdCS0FwbU1uYktOcVpXejhDUFNES0FJWElsc29aV2EtdjlUUTlrWXVYVzkwSkdtM0ZiOGk5THQwbzFFSFY1UHpaMEw3YWM5LVd6UXU4U2hq?oc=5"
             },
             {
-              "headline": "FLIR to showcase monitoring solutions at IMC 2026",
-              "detail": "FLIR将在IMC 2026展示监测解决方案，包括气体检测与热成像技术。",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
+              "headline": "Uniphos Envirotronic Earns Forbes India DGEMS 2026 Recognition for Safety Innovation",
+              "detail": "Uniphos Envirotronic因安全创新获得福布斯印度DGEMS 2026认可。",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnZHMThpb1NhQzhhdjdxZVQzcmV6a2dwTXBadUtJRTFhTXlJejJhdFkwMlgwdU9QZF96VXV4T0k1QmFkeG5JVXV2ZzlMNGRmT1VMdmlmdVBoOUw0WFZ3MjNBbUNGTWx3RUY4Z2RCV0Vub3AyYWpFa1RrZVFxek9pU3dfa0VKNk00R3BvRTAyZ1pUSXMzN2l4emhoVWRqOFRYYzhWZXgwaW82cnhQcHI4MUpLZ1U5LXc5RkhqUlROYVVWZw?oc=5"
+            },
+            {
+              "headline": "NORTH EAST BYLINES: Blyth gas safety firm undertakes nationwide demo tour",
+              "detail": "Blyth气体安全公司开展全国演示之旅。",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOW9zRVR3NXE2ai1wWG1MRU5rRjljVDh1T003b3BBUHR4OHVxMXMyMkZHRlZRd2xHVXVNSFJJYmM0eFJ3X191TnNaSFdxWTdvUHlYMlJLbjRMaHNrT3FDeUkyNjc4dGF6d0N6YlM2OVN2YjBQeU82ejJscVVLTVpDeVdvXzhiOEtSczF3QjEySHpzSDFqNV9kcnNTWi0?oc=5"
+            },
+            {
+              "headline": "Company carries out a nationwide gas safety demonstration tour",
+              "detail": "公司开展全国气体安全演示之旅。",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTEdWX096Qm16Z2NSREVuUVU1OW5SWFp4d3NYZ1MyZFhVY05tdmxuZG1lOUFDdjNGRGZ3TDhGRmFWa3RxQVFXOXpSSXVqV0NwckFaTmhIU2hONy10Y2RNbG1vUEE4aW52cmtyUzU2eTF1MDIyOEtqZktPTXBIYlUtYzVWOVQzMEtOc0luSXdzNktYV3JHSUlnTExwb0REbG15RWstbzVwWFZTakNaU2ZFSHhEbk1Kdw?oc=5"
             },
             {
               "headline": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
-              "detail": "新一代气体检测仪具备热插拔功能、更低总拥有成本（TCO）及通过App指尖管理，提升用户体验。",
+              "detail": "新一代气体检测器提供热插拔功能、更低总拥有成本（TCO）和通过App指尖管理。",
               "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
             },
             {
-              "headline": "Uniphos Envirotronic Earns Forbes India DGEMS 2026 Recognition for Safety Innovation",
-              "detail": "Uniphos Envirotronic因安全创新获得福布斯印度DGEMS 2026认可，彰显其在气体检测领域的创新。",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnZHMThpb1NhQzhhdjdxZVQzcmV6a2dwTXBadUtJRTFhTXlJejJhdFkwMlgwdU9QZF96VXV4T0k1QmFkeG5JVXV2ZzlMNGRmT1VMdmlmdVBoOUw0WFZ3MjNBbUNGTWx3RUY4Z2RCV0Vub3AyYWpFa1RrZVFxek9pU3dfa0VKNk00R3BvRTAyZ1pUSXMzN2l4emhoVWRqOFRYYzhWZXgwaW82cnhQcHI4MUpLZ1U5LXc5RkhqUlROYVVWZw?oc=5"
+              "headline": "FLIR to showcase monitoring solutions at IMC 2026",
+              "detail": "FLIR将在IMC 2026展示监控解决方案。",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
+            },
+            {
+              "headline": "Teledyne Flir launches new wide dynamic range infrared machine vision camera",
+              "detail": "Teledyne FLIR推出新型宽动态范围红外机器视觉相机。",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFZ1SF9JdmxNdXF0dTFxZHpBUzkzTVR0bEw0UDRaV2tVeEZ1SzhKSzRERW9aak53ODJXN2FZVGxnTDhCX0pmU0xnWmliaFNtRVVsYWlIbjE4R2kzal95a2EtX2lpblpuSGpkNGx3cWRXai1WbGJxaDBzc2RaUVRnRTZyZ2lyYWJqeFBXM0V3M3ZESHdkeUlCbER4RmJ1MUhycEV1VA?oc=5"
             }
           ]
         },
@@ -110,37 +135,37 @@
           "items": [
             {
               "headline": "2026传感器大会在郑州开幕",
-              "detail": "2026传感器大会在郑州开幕，聚焦传感器技术创新与产业应用。",
+              "detail": "2026传感器大会在郑州开幕。",
               "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlU3I1YmlydFNwaXBWZUlxRThiLUdiWElCSzIzenNZa1VaVWQxQm1DRnR4LU9HSUJFdHpadDNQeF9CbGQ5Wnd2dkpPaDJIMU81Ql9QRy1wZWdzbTZqQXJMVVp3RlNRc25ZNmpOMTlVNzI?oc=5"
             },
             {
               "headline": "聚智中原 感知未来——2026传感器大会在郑州开幕",
-              "detail": "2026传感器大会在郑州开幕，主题为“聚智中原 感知未来”，推动传感器产业交流合作。",
+              "detail": "2026传感器大会在郑州开幕，主题为聚智中原感知未来。",
               "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4d0VLMGhGMHp0bVFvdmpubFE2R3VRcUFfUjFrV2Z5UzVmeGZnMHM5SVV1TVhaZHhhMXYwZThrNE5QTUtFODBlOEJwWHRWUjBKWGNMWE1fUVR0TThaOW83NGJTamstd2MxWEt6enRLWU9BRVJZczlmZm5JNkM?oc=5"
             },
             {
               "headline": "探馆2026传感器大会：给机器人装上“感官”，让产业长出“智慧”",
-              "detail": "传感器大会展示机器人感知技术，为机器人安装“感官”，推动产业智能化。",
+              "detail": "探馆2026传感器大会，展示给机器人装上感官，让产业长出智慧。",
               "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zek9YVnBFb1Z4VjE0aEJqcTJ1VUhncjVEcTU3VnV5MVZtdW5UNDZmR0c4ZFBMZlc5SnJCRmxZbVhSUGlPbDJtQlRTeXVqWlJrTDdj?oc=5"
             },
             {
               "headline": "探馆传感器大会｜河南造机器人长 “嗅觉”，可识别上百种气味",
-              "detail": "河南造机器人具备嗅觉识别能力，可识别上百种气味，展示传感器在机器人领域的创新应用。",
+              "detail": "河南造机器人具备嗅觉，可识别上百种气味。",
               "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HTktkSGVqSkJPZFNyNXAyeFBEdjhlSnlyWVVwM1hqWFV1THZ0amJtWDk1Mk9qZ2Z3NlZfYlRLbEg4Z2VubmVEX09OM1dFbUhaYlNOdm5FMV8?oc=5"
             },
             {
               "headline": "MEMS产业创新发展论坛在郑州举行",
-              "detail": "MEMS产业创新发展论坛在郑州举行，探讨MEMS技术趋势与产业生态。",
+              "detail": "MEMS产业创新发展论坛在郑州举行。",
               "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxd3JWQWV3ZWNtVk5ud2hnVFRfUXJGT0tiaDVmaVhETjRNUG83NjlEOExZXzZrNHJXZGNETW1BalJERDFidVhXVWVhblBtYVlBXzdR?oc=5"
             },
             {
               "headline": "苏州工业园区蝉联“全国MEMS传感器十大园区”榜首",
-              "detail": "苏州工业园区再次位列全国MEMS传感器十大园区榜首，产业集聚效应显著。",
+              "detail": "苏州工业园区蝉联全国MEMS传感器十大园区榜首。",
               "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSaEVuaHZ3LXh3ZkdSc1Fub3lRMUVLb2dHdjhJYnhlM0ZDZ21fd0xTNWRPVS05c2pDaG13OEJjZmVRYnROMUh1NHE0RDVGd1JveXFz?oc=5"
             },
             {
               "headline": "MEMS和半导体：从研究基础到掌握越南技术的雄心壮志。",
-              "detail": "越南在MEMS和半导体领域从研究基础向技术自主迈进，展现雄心。",
+              "detail": "越南在MEMS和半导体领域从研究基础到掌握技术的雄心。",
               "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeHM3RmRTMmZCY2pxTE14MlJ2V2ZVXzFkYU5qQ3p1TV8ya0x0TTBrSVVVNVplMEwwb2pKTG9OQ3dOYlh1dmVpZWFEeTdJd25zbGFUaXFOU0pLdWlvTHZuZ2laazFDU2JDeGRERGdEOG5zdzZWZHBzN0V4SmNGaFVwTWNfRlZ0aFVUX19EanNvWFc2ZUNOeENjVTgzMUJzb2xwSXd1UVhpbw?oc=5"
             }
           ]
@@ -152,33 +177,7 @@
       "sections": [
         {
           "title": "下周市场机遇预测",
-          "items": [
-            {
-              "headline": "Meta大脑解码器仅凭30秒脑电重建视频！脑机接口再突破多股获融资客青睐(名单)",
-              "detail": "Meta大脑解码器实现仅凭30秒脑电重建视频，脑机接口技术突破，相关概念股获融资客青睐。",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ESHY3b3QxSWw4YWNqcUR1Vi1pTnRxaEVwdHE4UlNCT3l3WWpZVTZIbFNRaGU2WFg0UnZsTTFhNEhhQm1sdENzU3FvSENTTk5TNXpEVHZhdllQOTI2Q1dDazBpME50TmdEeHFz?oc=5"
-            },
-            {
-              "headline": "赛力斯机器人，产业链相关8家核心头部企业梳理",
-              "detail": "赛力斯机器人产业链8家核心头部企业梳理，机器人赛道热度持续。",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hRmdLVkpMMms0ZjhGdGJBNXdNYzhERVhpbnhGVmtpWnNKR2FqNzZlSnNoaWFoTHdkUXpLS25WT041NjNGWTY4QVpXUjZTM2djeTBuQWFqZHFGLWZuT0NEMEdsS0FWSVhJUWdWTnRnS0lOMWFSQlE?oc=5"
-            },
-            {
-              "headline": "Real-time water quality monitoring pilot gets under way across South Hams estuaries",
-              "detail": "南汉姆斯河口实时水质监测试点启动，环境监测传感器应用扩大。",
-              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQUtWRXlTMWtBME9nME93Y0l6M2V0QnFCckc3ZWEzWENRSHlFWU5ZZ0Q2RmhsclFvUzNvWGVVa2ZYcDkyaXRUd3h6S3RKNEdvamFxbmxaLXdmZzdmRWk4VVU4eGdLNDBvblZrSjdUS0YxbklOMmZXcnY2X1ZIS1NCR0QySmgwTlhKSjdvamd1NDZGWE9TQi01Ym04NFM3MmNDU3BsckM2NC1OdnMwaExnaWNtc0xYZTRQT2V1NkozNlZHNEM4eGIyWlkyOGQ3UmhVVkhYTVdBbmRwY0pYYVpLLU9GdVlIUW9jZm9OcGdUNk8?oc=5"
-            },
-            {
-              "headline": "Membrane-based gas separation demonstrated for propylene recovery and carbon capture",
-              "detail": "膜法气体分离技术用于丙烯回收和碳捕集，展示气体分离膜应用前景。",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc3lrZ2hQVml6azdtOWhaYmZSWW9aNWpBMGxxbmZSRHgxNXFDczh1QUV0TnN0N19LUmlBT0JRRG5QRnRDck8tNEVsRkFuNi1mLVRoUlNpTGlDb09ySjVzcFNsUWVFR01fZzZ1OXoxbm9UZzliUjFYRFRoQnlRVHNXTWlqREsxT2lwMV9VbURBaFEwbUZhdWgtamxvTVVZQk14QlJaa2RMRjI2VHVtSXJaTTNPd2xSdw?oc=5"
-            },
-            {
-              "headline": "Hydrogen Palladium Membrane Purifiers Market in Australia: Size, Trends and Forecast to 2035",
-              "detail": "澳大利亚氢钯膜纯化器市场至2035年规模、趋势与预测，氢能产业链关键设备。",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTVVcGQ1dHhEbk1wVXFZUlJKQ0JyNXJEd2k0"
-            }
-          ]
+          "items": []
         }
       ]
     }

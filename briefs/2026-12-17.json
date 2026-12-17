@@ -1,15 +1,21 @@
 {
   "date": "2026-12-17",
-  "daily_summary": "气体传感器市场2035年将达37.8亿美元，储能安全与数据中心传感需求升温，IMO新规推动船舶气体检测升级。",
+  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，IMO新规推动船舶气体检测升级，储能与数据中心安全监测需求增长。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "气体探测器市场受安全法规和工业需求驱动持续增长，新一代探测器强调热插拔、低总拥有成本与App管理；电化学气体传感器在安全规则支持下需求上升。",
-      "policies": [],
+      "market_overview": "气体探测器市场持续增长，受安全法规和工业需求驱动，新一代探测器强调热插拔和低总拥有成本。",
+      "policies": [
+        {
+          "standard": "IMO requirements",
+          "status": "更新中",
+          "content": "国际海事组织（IMO）对船舶气体检测提出新要求，影响船用气体探测设备配置。"
+        }
+      ],
       "market_data": [
         {
           "value": "$3.78 billion",
-          "label": "全球气体传感器市场规模（2035年预测）"
+          "label": "气体传感器行业2035年市场规模"
         }
       ],
       "products": [
@@ -34,16 +40,12 @@
           ]
         },
         {
-          "brand": "未具名",
+          "brand": "未指明",
           "region": "国外",
           "items": [
             {
               "text": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
               "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
-            },
-            {
-              "text": "Gas Detector Suppliers Ranked: A Project Procurement Comparison",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTNmLTcxdUJkS0NDRGRwbDFHejlicDlMc0I0Z0tNZHY4bU44b2djWllyWDlVRGs3MGtmYjRZWktWdUo1WTJNQm1PbXJuTkI4RUZFN0lmRGdyUkFjWm44NzRDdWlOYzRpMkUwVE93R09heHRJZU16b09pOHdrcjZNdVFPSlRvMFg0bzVJREtqenFLVGNyV2I3ZFd4QXJ4T3JqUFRNemhxdXZvaFpXQ2c?oc=5"
             }
           ]
         }
@@ -51,7 +53,7 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "FLIR将在IMC 2026展示监测解决方案，储能消防安全领域受关注。",
+      "market_overview": "火焰探测领域，FLIR等企业展示先进监测解决方案，红外热成像技术持续创新。",
       "policies": [],
       "market_data": [],
       "products": [
@@ -62,6 +64,10 @@
             {
               "text": "FLIR to showcase monitoring solutions at IMC 2026",
               "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
+            },
+            {
+              "text": "Teledyne Flir launches new wide dynamic range infrared machine vision camera",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFZ1SF9JdmxNdXF0dTFxZHpBUzkzTVR0bEw0UDRaV2tVeEZ1SzhKSzRERW9aak53ODJXN2FZVGxnTDhCX0pmU0xnWmliaFNtRVVsYWlIbjE4R2kzal95a2EtX2lpblpuSGpkNGx3cWRXai1WbGJxaDBzc2RaUVRnRTZyZ2lyYWJqeFBXM0V3M3ZESHdkeUlCbER4RmJ1MUhycEV1VA?oc=5"
             }
           ]
         }
@@ -75,10 +81,7 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "美国电池储能装机五年增长逾17倍至56.6吉瓦",
-            "阿诗特能源RCTerra Max 1.0启程赴美，储能系统切入微电网真实工况",
-            "印度电池储能市场建设需求、商业模式与产业链机会受关注",
-            "2027年BESS消防安全十大公司包括Honeywell、Siemens、Fike等"
+            "美国电池储能装机五年增长逾17倍至56.6吉瓦，储能安全监测需求凸显。"
           ]
         },
         {
@@ -86,7 +89,7 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "Honeywell与宾汉姆顿大学合作开发数据中心传感器"
+            "Honeywell与宾汉姆顿大学合作开发数据中心传感器，提升能效与安全。"
           ]
         },
         {
@@ -94,7 +97,7 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO要求变化对船舶气体检测的影响"
+            "IMO新规推动船用气体检测系统升级，市场迎来新机遇。"
           ]
         },
         {
@@ -102,20 +105,19 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "MEMS和半导体：越南从研究基础到掌握技术的雄心",
-            "苏州工业园区蝉联全国MEMS传感器十大园区榜首"
+            "MEMS和半导体技术成为越南等国家战略发展重点，传感器制造受关注。"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场2035年预计达37.8亿美元；电化学CO传感器需求受安全规则推动；MEMS湿度传感器市场受电动化与空气质量法规驱动，复合增长率7%-9%。",
+      "market_overview": "气体传感器市场预计2035年达37.8亿美元，电化学传感器需求受安全法规推动，MEMS湿度传感器预计7%-9%复合增长。",
       "policies": [],
       "market_data": [
         {
           "value": "$3.78 billion",
-          "label": "气体传感器市场规模（2035年）"
+          "label": "气体传感器行业2035年市场规模"
         },
         {
           "value": "7%-9%",
@@ -124,24 +126,12 @@
       ],
       "products": [
         {
-          "brand": "未具名",
+          "brand": "未指明",
           "region": "国外",
           "items": [
             {
               "text": "Electrochemical Gas Sensor for Co Market Demand Rises Toward 2035 as Safety Rules Support Adoption",
               "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOakdXZktkcDF2S1JBSEJCTUMtc2hMTXU4TDJwXzZhM2FJeGtKWmJrSEw2ODlkWktrUFZndWNaS1RVN0h3UVgzVjRyaE45OGZqNFQyY2lqN0RUVDk1alA5cEp5QmZnQWtveGFPV0pLQUxFbUdYMUNxTVRlaDhFQWNxV0RYeEJvalZWQ2VzZWx5ZW5MMWZPV0d6QjI2OFZPMU1tc0VFeTc1RHVib2Q0b2NJNms3YUlSdTdJUEliWWNuUWZDTmpXSVk0?oc=5"
-            },
-            {
-              "text": "Gas Sensor Market worth $3.78 billion by 2035 - Exclusive Report by MarketsandMarkets™",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUEpfQVlubERiQ0RaVHNoZ3o4YVdqN3Z0QU11OFpmdWRCVDBmeVhfNFBvQl9aRUo1eEc5b20yT2dIN183eUZ0TDQtbFAzZmRDYXRqMzFrMXJWQ3lMaFREZVppU2hTLThGT0xsdEtVbGw3azN0MjRaMmxOSXFJc20tUV8tOXdrSlFyWWtHbENNOGlra09fdFRZMHRiLTdBQ3pHQU1yaTdldFVhVlVQNUFCSEpLZkhPN2d5cFNNVFpwalVQYThsVE4ycENYQ0ZHa3Z6R2xYa1dtSQ?oc=5"
-            },
-            {
-              "text": "Gas Sensor Industry worth $3.78 billion by 2035 - MarketsandMarkets",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xR1ZqcUtBV1FfTTVrbE1Kd01wWEpWY1JNMWpHUTdJUFhhWlpaQnFUMnk5emFyT2lLWjhPSmJlN2d0RWhncjlfNlJ0NlhvTWN5UnUzNmRtbGdrRU52bUw5cWJHa0E4Wk9jR2hfQThkMA?oc=5"
-            },
-            {
-              "text": "MEMS湿度传感器市场展望2035：电动化与空气质量法规推动7%—9%复合增长",
-              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObFc3U2licUNLV3pNcENJV0c0NXJfQjQtOWtYSTlhRWRDQ2JLQkxHQmlmNjJIaWRPc1A1eVZ6UUxqeWJ0UXdGQ0gtS29WS1RBTEFSeTNlb1lpTnhkbFplRWZuNlJrQWEwckFIRmFpTmdYWkNlWUpqcjVVcG5rS3hkRGg5b3FBYmo0WWtlcTU3S0h1UUtjSG1TdXNfdEt2VjhVZ0JpaHN6aWtMZ24tVXJTaTFaajdhRjVvcEh1aG1YZDQtM3RBeUxZWUZOMkNGRVdYNEtzX3pB?oc=5"
             }
           ]
         }
