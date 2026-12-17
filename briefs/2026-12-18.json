@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-18",
+  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，储能与数据中心领域传感器需求增长，IMO新规推动船舶气体检测升级，汉威与华为合作拓展阿联酋燃气AI应用。",
+  "categories": [
+    {
+      "name": "气体探测",
+      "market_overview": "气体传感器市场持续增长，预计2035年达37.8亿美元；项目采购关注供应商排名，新一代探测器强调热插拔与低TCO；意大利备件市场与加拿大氢泄漏检测设备市场受关注；IMO新规对船舶气体检测提出更高要求。",
+      "policies": [
+        {
+          "standard": "IMO requirements",
+          "status": "更新中",
+          "content": "国际海事组织（IMO）要求变化对船舶气体检测的影响，涉及船舶安全与排放监测。"
+        }
+      ],
+      "market_data": [
+        {
+          "value": "$3.78 billion",
+          "label": "气体传感器市场2035年规模"
+        }
+      ],
+      "products": [
+        {
+          "brand": "MSA",
+          "region": "国外",
+          "items": [
+            {
+              "text": "MSA, \"largest ALTAIR io 6 contract to date\"",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWJ5WGtOTnU2Xy1QUURJUlB0M28wT20wTmQ0Z2VqNFJIYURIeDFKb1BXZWZ2TndZWEtyaTQxYUI5RkY4WGN0UUxOdzI2ekJnUUdCS0FwbU1uYktOcVpXejhDUFNES0FJWElsc29aV2EtdjlUUTlrWXVYVzkwSkdtM0ZiOGk5THQwbzFFSFY1UHpaMEw3YWM5LVd6UXU4U2hq?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "汉威",
+          "region": "国内",
+          "items": [
+            {
+              "text": "华为阿联酋、Royal Gas与汉威签署谅解备忘录：AI智能体服务阿联酋城市燃气",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS2hDZnRhMk5ySVRTSFJNZ3RMeUZJTUNXZUViTEgwWWJnRmNTejlvOC00NjVfLVY1Ym1SS0hCUUo3U1J4cUlkUlJxSWlxRHZxRmxpQ2plTFQ0VElJUmNldzhpN2UxbjB5RkoyVjdIbmYyQlVicVNhZUl3S3YzUG01YVVWWFJwOWk2cFdvM3NvWG5ncUtsbElYbGtMXy1NdGt5YWJYdXJKUG90M21ZSHI1STEyVG1UY2dnZnJQZjVJRXg2SzRwRjJJdVlBVkJfcWQ4dFln?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "火焰探测",
+      "market_overview": "FLIR将在IMC 2026展示监测解决方案，Teledyne FLIR推出新型宽动态范围红外机器视觉相机，火焰探测技术向智能化与高性能发展。",
+      "policies": [],
+      "market_data": [],
+      "products": [
+        {
+          "brand": "FLIR",
+          "region": "国外",
+          "items": [
+            {
+              "text": "FLIR to showcase monitoring solutions at IMC 2026",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Teledyne FLIR",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Teledyne Flir launches new wide dynamic range infrared machine vision camera",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFZ1SF9JdmxNdXF0dTFxZHpBUzkzTVR0bEw0UDRaV2tVeEZ1SzhKSzRERW9aak53ODJXN2FZVGxnTDhCX0pmU0xnWmliaFNtRVVsYWlIbjE4R2kzal95a2EtX2lpblpuSGpkNGx3cWRXai1WbGJxaDBzc2RaUVRnRTZyZ2lyYWJqeFBXM0V3M3ZESHdkeUlCbER4RmJ1MUhycEV1VA?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "垂直领域",
+      "segments": [
+        {
+          "title": "储能行业",
+          "icon": "🔋",
+          "color": "green",
+          "points": [
+            "美国电池储能装机五年增长逾17倍至56.6吉瓦",
+            "阿诗特能源RCTerra Max 1.0启程赴美，储能系统切入微电网真实工况"
+          ]
+        },
+        {
+          "title": "数据中心",
+          "icon": "🖥️",
+          "color": "orange",
+          "points": [
+            "Honeywell与宾汉姆顿大学合作开发数据中心传感器",
+            "Honeywell Technologies and Binghamton University to team on sensor development for data centers"
+          ]
+        },
+        {
+          "title": "船舶行业",
+          "icon": "🚢",
+          "color": "blue",
+          "points": [
+            "IMO要求变化影响船舶气体检测，需关注新规合规"
+          ]
+        },
+        {
+          "title": "半导体行业",
+          "icon": "💻",
+          "color": "purple",
+          "points": [
+            "MEMS和半导体：越南从研究基础到掌握技术的雄心",
+            "MEMS产业创新发展论坛在郑州举行"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "气体及火焰传感器",
+      "market_overview": "MEMS湿度传感器市场预计2035年复合增长7%-9%，受电动化与空气质量法规推动；气体传感器市场2035年达37.8亿美元；传感器大会在郑州开幕，聚焦感知技术。",
+      "policies": [],
+      "market_data": [
+        {
+          "value": "7%-9% CAGR",
+          "label": "MEMS湿度传感器市场2025-2035复合增长率"
+        },
+        {
+          "value": "$3.78 billion",
+          "label": "气体传感器市场2035年规模"
+        }
+      ],
+      "products": [
+        {
+          "brand": "汉威",
+          "region": "国内",
+          "items": [
+            {
+              "text": "华为阿联酋、Royal Gas与汉威签署谅解备忘录：AI智能体服务阿联酋城市燃气",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS2hDZnRhMk5ySVRTSFJNZ3RMeUZJTUNXZUViTEgwWWJnRmNTejlvOC00NjVfLVY1Ym1SS0hCUUo3U1J4cUlkUlJxSWlxRHZxRmxpQ2plTFQ0VElJUmNldzhpN2UxbjB5RkoyVjdIbmYyQlVicVNhZUl3S3YzUG01YVVWWFJwOWk2cFdvM3NvWG5ncUtsbElYbGtMXy1NdGt5YWJYdXJKUG90M21ZSHI1STEyVG1UY2dnZnJQZjVJRXg2SzRwRjJJdVlBVkJfcWQ4dFln?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
