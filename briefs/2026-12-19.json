@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-19",
+  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，2026传感器大会在郑州开幕，储能与数据中心领域传感器需求持续增长。",
+  "categories": [
+    {
+      "name": "气体探测",
+      "market_overview": "全球气体传感器市场预计2035年达37.8亿美元，甲烷检测、氨气传感器及可燃气体探测器市场持续增长；新一代气体探测器具备热插拔、低TCO和App管理功能；IMO新规推动船舶气体检测升级。",
+      "policies": [
+        {
+          "standard": "IMO requirements",
+          "status": "更新中",
+          "content": "国际海事组织（IMO）新要求对船舶气体检测提出更高标准，影响船用气体检测设备配置。"
+        }
+      ],
+      "market_data": [
+        {
+          "value": "$3.78 billion",
+          "label": "全球气体传感器市场规模（2035年预测）"
+        }
+      ],
+      "products": [
+        {
+          "brand": "Drägerwerk",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Drägerwerk AG & Co. KGaA (DRW3.DE) Stock Price, News, Quote & History",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wTUs5eVFsYUxBZ0FuVlFzenpYcEUyUjJPQzlZei1vQ0dObGhybFNQYTFUOXFfTEJJbUV1M3J6WUs2MFBoX01TZDFUcG5JWUh0NlRnNFBR?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "未具名",
+          "region": "国外",
+          "items": [
+            {
+              "text": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "火焰探测",
+      "market_overview": "FLIR将在IMC 2026展示监测解决方案，火焰探测与热成像监测技术持续向工业安全领域渗透。",
+      "policies": [],
+      "market_data": [],
+      "products": [
+        {
+          "brand": "FLIR",
+          "region": "国外",
+          "items": [
+            {
+              "text": "FLIR to showcase monitoring solutions at IMC 2026",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "垂直领域",
+      "segments": [
+        {
+          "title": "储能行业",
+          "icon": "🔋",
+          "color": "green",
+          "points": [
+            "美国电池储能装机五年增长逾17倍至56.6吉瓦",
+            "阿诗特能源RCTerra Max 1.0启程赴美，储能系统切入微电网真实工况",
+            "海南倍特药业3MW/6MWh储能项目落地投运"
+          ]
+        },
+        {
+          "title": "数据中心",
+          "icon": "🖥️",
+          "color": "orange",
+          "points": [
+            "Honeywell与宾汉姆顿大学合作开发数据中心传感器",
+            "数据中心传感器需求随算力增长持续提升"
+          ]
+        },
+        {
+          "title": "船舶行业",
+          "icon": "🚢",
+          "color": "blue",
+          "points": [
+            "IMO新规变化对船用气体检测提出更高要求",
+            "船舶气体检测设备需适应国际海事组织最新标准"
+          ]
+        },
+        {
+          "title": "半导体行业",
+          "icon": "💻",
+          "color": "purple",
+          "points": [
+            "MEMS和半导体：越南从研究基础到掌握技术的雄心",
+            "苏州工业园区蝉联全国MEMS传感器十大园区榜首"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "气体及火焰传感器",
+      "market_overview": "2026传感器大会在郑州开幕，院士专家与龙头企业共话感知世界；MEMS传感器产业园区竞争加剧，苏州工业园区蝉联榜首；气体传感器市场2035年预计达37.8亿美元。",
+      "policies": [],
+      "market_data": [
+        {
+          "value": "$3.78 billion",
+          "label": "气体传感器行业市场规模（2035年预测）"
+        }
+      ],
+      "products": [
+        {
+          "brand": "Honeywell",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Honeywell Technologies and Binghamton University to team on sensor development for data centers",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTQ4TDlIRmRHQmYyZ0hEbmt5XzJlYkc2YXVVdDUyS3FVRDl4blVKak9vTDdmSktVdnZxSXlJN3BIcHpVUnVFSWhKTF9oZXVVWmg5SUtxbkZTNUtsdFRWTnFUY3hiaTU2Z0oyellZblQ4X2VRWlNFMFVjUXJVVTJPZ2U0NU1ZYnhvWEpXUlJGZXowQ3lZbTVuWFBrVC05VC0tMjRqSUhoX29UZDlhVW93WHF1MlhBQlhManI3cUJHODZoYWNvOEwtaWcwSFM0WXIyREV5NDdoX0dtcHJjdWxzMEdsLUEtcExyQkh3?oc=5"
+            },
+            {
+              "text": "Honeywell partners with Binghamton University on data centers",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPXzREOTVDYW0yVFlrd3lPVXp2ZktndDJUa3A3MVpOd2JZOHpHamNWbU81Ul81WkY3NVhyRWYzWlBuRHpWNVFfbGhTa1lXZTRFRlRJTEFGcUpTWHR0cmNMUWpkNkE3V1ZRQnlBWnVRMTdVazlsNUhWbXpZUWZHSkhNUmpub2UzdEl4LWh5bUZiZkhrQzJZ?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
