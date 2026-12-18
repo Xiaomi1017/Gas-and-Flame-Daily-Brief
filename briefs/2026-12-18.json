@@ -1,15 +1,19 @@
 {
   "date": "2026-12-18",
-  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，储能装机快速增长，IMO新规推动船舶气体检测需求，传感器大会在郑州开幕。",
+  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，MEMS湿度传感器受电动化与空气质量法规推动增长7%-9%，储能与数据中心领域传感器需求活跃，汉威与华为签署AI燃气合作备忘录。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "气体传感器市场持续增长，预计2035年达37.8亿美元；新一代气体探测器具备热插拔和App管理功能，降低总拥有成本；项目采购中供应商排名受到关注。",
+      "market_overview": "气体传感器市场预计2035年达37.8亿美元，新一代气体探测器具备热插拔与App管理功能，意大利气体检测备件市场与英国氨传感器市场均发布至2035年预测，甲烷检测市场持续增长。",
       "policies": [],
       "market_data": [
         {
           "value": "$3.78 billion",
-          "label": "Gas Sensor Market by 2035"
+          "label": "气体传感器市场2035年规模"
+        },
+        {
+          "value": "7%-9%",
+          "label": "MEMS湿度传感器复合增长率"
         }
       ],
       "products": [
@@ -37,7 +41,7 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "FLIR将在IMC 2026展示监测解决方案，Teledyne Flir推出新型宽动态范围红外机器视觉相机，火焰探测技术持续创新。",
+      "market_overview": "FLIR将在IMC 2026展示监测解决方案，Teledyne FLIR推出新型宽动态范围红外机器视觉相机，火焰与热成像监测技术持续演进。",
       "policies": [],
       "market_data": [],
       "products": [
@@ -48,13 +52,7 @@
             {
               "text": "FLIR to showcase monitoring solutions at IMC 2026",
               "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "Teledyne Flir",
-          "region": "国外",
-          "items": [
+            },
             {
               "text": "Teledyne Flir launches new wide dynamic range infrared machine vision camera",
               "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFZ1SF9JdmxNdXF0dTFxZHpBUzkzTVR0bEw0UDRaV2tVeEZ1SzhKSzRERW9aak53ODJXN2FZVGxnTDhCX0pmU0xnWmliaFNtRVVsYWlIbjE4R2kzal95a2EtX2lpblpuSGpkNGx3cWRXai1WbGJxaDBzc2RaUVRnRTZyZ2lyYWJqeFBXM0V3M3ZESHdkeUlCbER4RmJ1MUhycEV1VA?oc=5"
@@ -81,7 +79,8 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "Honeywell与宾汉姆顿大学合作开发数据中心传感器"
+            "Honeywell Technologies与宾汉姆顿大学合作开发数据中心传感器",
+            "Honeywell partners with Binghamton University on data centers"
           ]
         },
         {
@@ -89,7 +88,7 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO要求变化对船舶气体检测的影响"
+            "IMO要求变化对船用气体检测的影响"
           ]
         },
         {
@@ -97,25 +96,25 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "MEMS和半导体：越南掌握技术的雄心",
+            "MEMS和半导体：越南从研究基础到掌握技术的雄心",
             "MEMS产业创新发展论坛在郑州举行",
-            "苏州工业园区蝉联“全国MEMS传感器十大园区”榜首"
+            "苏州工业园区蝉联全国MEMS传感器十大园区榜首"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场预计2035年达37.8亿美元；MEMS湿度传感器市场受电动化和空气质量法规推动，预计7%-9%复合增长；氨传感器和氢气泄漏检测设备市场在特定区域增长。",
+      "market_overview": "气体传感器市场2035年预计达37.8亿美元，MEMS湿度传感器受电动化与空气质量法规推动复合增长7%-9%，2026传感器大会在郑州开幕，MEMS产业创新发展论坛同期举行。",
       "policies": [],
       "market_data": [
         {
           "value": "$3.78 billion",
-          "label": "Gas Sensor Market by 2035"
+          "label": "气体传感器市场2035年规模"
         },
         {
-          "value": "7%-9% CAGR",
-          "label": "MEMS湿度传感器市场复合增长率"
+          "value": "7%-9%",
+          "label": "MEMS湿度传感器复合增长率"
         }
       ],
       "products": [
