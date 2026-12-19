@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-20",
+  "daily_summary": "全球气体探测市场持续增长，传感器大会推动产业创新，储能与数据中心安全需求提升，IMO新规影响船舶气体检测。",
+  "categories": [
+    {
+      "name": "气体探测",
+      "market_overview": "气体探测市场稳步扩张，工业安全与环保监测需求驱动，新一代探测器强调热插拔与低总拥有成本，意大利备件市场及氨气传感器市场受关注。",
+      "policies": [],
+      "market_data": [
+        {
+          "value": "$3.78 billion by 2035",
+          "label": "Gas Sensor Industry worth"
+        }
+      ],
+      "products": [
+        {
+          "brand": "MSA",
+          "region": "国外",
+          "items": [
+            {
+              "text": "MSA, \"largest ALTAIR io 6 contract to date\"",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWJ5WGtOTnU2Xy1QUURJUlB0M28wT20wTmQ0Z2VqNFJIYURIeDFKb1BXZWZ2TndZWEtyaTQxYUI5RkY4WGN0UUxOdzI2ekJnUUdCS0FwbU1uYktOcVpXejhDUFNES0FJWElsc29aV2EtdjlUUTlrWXVYVzkwSkdtM0ZiOGk5THQwbzFFSFY1UHpaMEw3YWM5LVd6UXU4U2hq?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Uniphos Envirotronic",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Uniphos Envirotronic Earns Forbes India DGEMS 2026 Recognition for Safety Innovation",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnZHMThpb1NhQzhhdjdxZVQzcmV6a2dwTXBadUtJRTFhTXlJejJhdFkwMlgwdU9QZF96VXV4T0k1QmFkeG5JVXV2ZzlMNGRmT1VMdmlmdVBoOUw0WFZ3MjNBbUNGTWx3RUY4Z2RCV0Vub3AyYWpFa1RrZVFxek9pU3dfa0VKNk00R3BvRTAyZ1pUSXMzN2l4emhoVWRqOFRYYzhWZXgwaW82cnhQcHI4MUpLZ1U5LXc5RkhqUlROYVVWZw?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Drägerwerk",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Drägerwerk AG & Co. KGaA (DRW3.DE) Stock Price, News, Quote & History",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wTUs5eVFsYUxBZ0FuVlFzenpYcEUyUjJPQzlZei1vQ0dObGhybFNQYTFUOXFfTEJJbUV1M3J6WUs2MFBoX01TZDFUcG5JWUh0NlRnNFBR?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "未具名",
+          "region": "国外",
+          "items": [
+            {
+              "text": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
+            },
+            {
+              "text": "Local business takes gas detection technology directly to frontline workers",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGJ3UGVGbHRmQmRHSHVEWUU3bmprNngxNHdXSi1jVVpPazJQUi1lcWx3dTE2YnBiV1RWcjRXWEJXbEhoR2tnajd6TTBZT0lYUmZGblA1bjhMS3ZjTTl3VVU2QmpfV0I1VnNIQkxackxzb3VrZm4zejVJdlNUckY5OXFLR05vMjV6X1NFekZDQXJvdU9qUC1hekg3QUlnVGtVQnZ6VjNBd1NnQkJibUN0VUktLV95b3QwQVJrU3FnNkc?oc=5"
+            },
+            {
+              "text": "Company carries out a nationwide gas safety demonstration tour",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTEdWX096Qm16Z2NSREVuUVU1OW5SWFp4d3NYZ1MyZFhVY05tdmxuZG1lOUFDdjNGRGZ3TDhGRmFWa3RxQVFXOXpSSXVqV0NwckFaTmhIU2hONy10Y2RNbG1vUEE4aW52cmtyUzU2eTF1MDIyOEtqZktPTXBIYlUtYzVWOVQzMEtOc0luSXdzNktYV3JHSUlnTExwb0REbG15RWstbzVwWFZTakNaU2ZFSHhEbk1Kdw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "火焰探测",
+      "market_overview": "火焰探测领域关注度较低，FLIR将在IMC 2026展示监测解决方案，涉及火焰与气体监测。",
+      "policies": [],
+      "market_data": [],
+      "products": [
+        {
+          "brand": "FLIR",
+          "region": "国外",
+          "items": [
+            {
+              "text": "FLIR to showcase monitoring solutions at IMC 2026",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "垂直领域",
+      "segments": [
+        {
+          "title": "储能行业",
+          "icon": "🔋",
+          "color": "green",
+          "points": [
+            "海南倍特药业3MW/6MWh储能项目落地投运",
+            "美国电池储能装机五年增长逾17倍至56.6吉瓦"
+          ]
+        },
+        {
+          "title": "数据中心",
+          "icon": "🖥️",
+          "color": "orange",
+          "points": [
+            "Honeywell强调数据中心网络安全需涵盖运营技术（OT）"
+          ]
+        },
+        {
+          "title": "船舶行业",
+          "icon": "🚢",
+          "color": "blue",
+          "points": [
+            "IMO要求变化对船舶气体检测的影响"
+          ]
+        },
+        {
+          "title": "半导体行业",
+          "icon": "💻",
+          "color": "purple",
+          "points": [
+            "越南推动MEMS和半导体技术自主雄心"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "气体及火焰传感器",
+      "market_overview": "气体传感器市场预计2035年达37.8亿美元，氨气传感器在意大利和澳大利亚市场受关注，2026传感器大会在郑州开幕推动产业创新。",
+      "policies": [],
+      "market_data": [
+        {
+          "value": "$3.78 billion by 2035",
+          "label": "Gas Sensor Industry worth"
+        }
+      ],
+      "products": [
+        {
+          "brand": "Honeywell",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "未具名",
+          "region": "国内",
+          "items": [
+            {
+              "text": "2026传感器大会在郑州开幕",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlU3I1YmlydFNwaXBWZUlxRThiLUdiWElCSzIzenNZa1VaVWQxQm1DRnR4LU9HSUJFdHpadDNQeF9CbGQ5Wnd2dkpPaDJIMU81Ql9QRy1wZWdzbTZqQXJMVVp3RlNRc25ZNmpOMTlVNzI?oc=5"
+            },
+            {
+              "text": "聚智中原 感知未来——2026传感器大会在郑州开幕",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4d0VLMGhGMHp0bVFvdmpubFE2R3VRcUFfUjFrV2Z5UzVmeGZnMHM5SVV1TVhaZHhhMXYwZThrNE5QTUtFODBlOEJwWHRWUjBKWGNMWE1fUVR0TThaOW83NGJTamstd2MxWEt6enRLWU9BRVJZczlmZm5JNkM?oc=5"
+            },
+            {
+              "text": "探馆2026传感器大会：给机器人装上“感官”，让产业长出“智慧”",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zek9YVnBFb1Z4VjE0aEJqcTJ1VUhncjVEcTU3VnV5MVZtdW5UNDZmR0c4ZFBMZlc5SnJCRmxZbVhSUGlPbDJtQlRTeXVqWlJrTDdj?oc=5"
+            },
+            {
+              "text": "机器装“感官” 产业长智慧",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TNXBRVU10aERMZ193MGUzQ2s2M2JNX1hQTkQwM1hyaFlqUU9HLVFvT05GckE1OFlwVjBzZ2hmVUk4RkM4bkdlLVRlLXFNVlZwWWwzc3JpMmU2OVdrMWRFUzlsYmUxd2RtaUhMWkRB?oc=5"
+            },
+            {
+              "text": "2026传感器大会开幕，院士专家和龙头企业共话“感知世界 智创未来”",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZa0xGV0R4MjNubzAyYTNBdXZRV25mc216aU5HaHJzVVNYd1NkanhqOFlxNGE0LVE5ZU5IUUlOWlRpb0VjaXI3NmFrLTY3MGhRVzM0?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
