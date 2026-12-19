@@ -1,11 +1,17 @@
 {
   "date": "2026-12-19",
-  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，储能装机快速增长，传感器大会聚焦产业创新，IMO新规推动船舶气体检测升级。",
+  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，IMO新规推动船舶气体检测升级，储能与数据中心领域传感器需求持续增长。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "全球气体传感器市场持续增长，预计2035年达37.8亿美元；加拿大可燃气体探测器、意大利备件、英国氨传感器等区域市场受关注；新一代气体探测器强调热插拔与低总拥有成本。",
-      "policies": [],
+      "market_overview": "全球气体传感器市场预计2035年达37.8亿美元，意大利气体检测备件市场、英国氨传感器市场、加拿大氢气泄漏检测设备市场均呈现增长趋势；IMO新规对船舶气体检测提出更高要求；新一代气体探测器具备热插拔、低总拥有成本及App管理功能。",
+      "policies": [
+        {
+          "standard": "IMO requirements",
+          "status": "更新中",
+          "content": "国际海事组织（IMO）要求变化对船舶气体检测的影响"
+        }
+      ],
       "market_data": [
         {
           "value": "$3.78 billion",
@@ -14,13 +20,29 @@
       ],
       "products": [
         {
-          "brand": "未指定",
+          "brand": "MSA",
           "region": "国外",
           "items": [
             {
-              "text": "Gas Detector Suppliers Ranked: A Project Procurement Comparison",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTNmLTcxdUJkS0NDRGRwbDFHejlicDlMc0I0Z0tNZHY4bU44b2djWllyWDlVRGs3MGtmYjRZWktWdUo1WTJNQm1PbXJuTkI4RUZFN0lmRGdyUkFjWm44NzRDdWlOYzRpMkUwVE93R09heHRJZU16b09pOHdrcjZNdVFPSlRvMFg0bzVJREtqenFLVGNyV2I3ZFd4QXJ4T3JqUFRNemhxdXZvaFpXQ2c?oc=5"
-            },
+              "text": "MSA, \"largest ALTAIR io 6 contract to date\"",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWJ5WGtOTnU2Xy1QUURJUlB0M28wT20wTmQ0Z2VqNFJIYURIeDFKb1BXZWZ2TndZWEtyaTQxYUI5RkY4WGN0UUxOdzI2ekJnUUdCS0FwbU1uYktOcVpXejhDUFNES0FJWElsc29aV2EtdjlUUTlrWXVYVzkwSkdtM0ZiOGk5THQwbzFFSFY1UHpaMEw3YWM5LVd6UXU4U2hq?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Drägerwerk AG & Co. KGaA",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Drägerwerk AG & Co. KGaA (DRW3.DE) Stock Price, News, Quote & History",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wTUs5eVFsYUxBZ0FuVlFzenpYcEUyUjJPQzlZei1vQ0dObGhybFNQYTFUOXFfTEJJbUV1M3J6WUs2MFBoX01TZDFUcG5JWUh0NlRnNFBR?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "未指明品牌",
+          "region": "国外",
+          "items": [
             {
               "text": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
               "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
@@ -31,7 +53,7 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "FLIR将在IMC 2026展示监测解决方案，火焰探测领域未见其他显著市场动态。",
+      "market_overview": "FLIR将在IMC 2026展示监测解决方案，火焰探测领域持续关注工业安全监测应用。",
       "policies": [],
       "market_data": [],
       "products": [
@@ -55,9 +77,8 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "美国电池储能装机五年增长逾17倍至56.6吉瓦",
-            "阿诗特能源RCTerra Max 1.0启程赴美，储能系统切入微电网真实工况",
-            "海南倍特药业3MW/6MWh储能项目落地投运"
+            "海南倍特药业3MW/6MWh储能项目落地投运",
+            "美国电池储能装机五年增长逾17倍至56.6吉瓦"
           ]
         },
         {
@@ -80,30 +101,23 @@
           "title": "半导体行业",
           "icon": "💻",
           "color": "purple",
-          "points": [
-            "MEMS和半导体：越南从研究基础到掌握技术的雄心",
-            "苏州工业园区蝉联“全国MEMS传感器十大园区”榜首"
-          ]
+          "points": []
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场预计2035年达37.8亿美元；MEMS湿度传感器市场受电动化与空气质量法规推动，预计7%—9%复合增长；氨传感器在英、意、澳等市场受关注。",
+      "market_overview": "全球气体传感器市场预计2035年达37.8亿美元；英国、意大利、澳大利亚氨传感器市场及加拿大氢气泄漏检测设备市场均呈增长态势；2026传感器大会在郑州开幕，聚焦感知技术与产业应用。",
       "policies": [],
       "market_data": [
         {
           "value": "$3.78 billion",
           "label": "全球气体传感器市场规模（2035年预测）"
-        },
-        {
-          "value": "7%—9%",
-          "label": "MEMS湿度传感器复合年增长率（至2035年）"
         }
       ],
       "products": [
         {
-          "brand": "未指定",
+          "brand": "未指明品牌",
           "region": "国外",
           "items": [
             {
@@ -111,16 +125,20 @@
               "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUEpfQVlubERiQ0RaVHNoZ3o4YVdqN3Z0QU11OFpmdWRCVDBmeVhfNFBvQl9aRUo1eEc5b20yT2dIN183eUZ0TDQtbFAzZmRDYXRqMzFrMXJWQ3lMaFREZVppU2hTLThGT0xsdEtVbGw3azN0MjRaMmxOSXFJc20tUV8tOXdrSlFyWWtHbENNOGlra09fdFRZMHRiLTdBQ3pHQU1yaTdldFVhVlVQNUFCSEpLZkhPN2d5cFNNVFpwalVQYThsVE4ycENYQ0ZHa3Z6R2xYa1dtSQ?oc=5"
             },
             {
-              "text": "Gas Sensor Industry worth $3.78 billion by 2035",
+              "text": "Gas Sensor Industry worth $3.78 billion by 2035 - MarketsandMarkets",
               "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xR1ZqcUtBV1FfTTVrbE1Kd01wWEpWY1JNMWpHUTdJUFhhWlpaQnFUMnk5emFyT2lLWjhPSmJlN2d0RWhncjlfNlJ0NlhvTWN5UnUzNmRtbGdrRU52bUw5cWJHa0E4Wk9jR2hfQThkMA?oc=5"
             },
             {
-              "text": "MEMS湿度传感器市场展望2035：电动化与空气质量法规推动7%—9%复合增长",
-              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObFc3U2licUNLV3pNcENJV0c0NXJfQjQtOWtYSTlhRWRDQ2JLQkxHQmlmNjJIaWRPc1A1eVZ6UUxqeWJ0UXdGQ0gtS29WS1RBTEFSeTNlb1lpTnhkbFplRWZuNlJrQWEwckFIRmFpTmdYWkNlWUpqcjVVcG5rS3hkRGg5b3FBYmo0WWtlcTU3S0h1UUtjSG1TdXNfdEt2VjhVZ0JpaHN6aWtMZ24tVXJTaTFaajdhRjVvcEh1aG1YZDQtM3RBeUxZWUZOMkNGRVdYNEtzX3pB?oc=5"
+              "text": "Gas Detection Spare Parts Market in Italy: Size, Trends and Forecast to 2035",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWnctVnd4MkRwcTRGN3paaGFqNjgzYUdrSnE4Z044amktekRmRVhxa01JUm9NYnpkUmlGbk5CWU5SVC1iU2kxSjlneUpKRzdWRElkVC0xMTdlbkdickc2Z2FfVkZQa3lCLUNXajhUaW9QNGI2aE1MVmhHOHd5RHAzem8tVlpzQ3NyWExwdVh2ZTFoSzVMbGVhcWljdXo3cTY0VkVvdXhNeEo0aDZrSzZxMUJB?oc=5"
             },
             {
               "text": "Ammonia Sensors Market in the United Kingdom: Size, Trends and Forecast to 2035",
               "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUUxYaGhlN2NZMjVqamZ4VC12VlN1bGdPN3hGWEpHQkFIQ0UtcWQzSER1bGZOZWh1S3VXSGMzR09LRFh4dGhEUHJyWF9yYTZjRmNBNUs4aGlRZmJJbUJnS2ZUYm11NTZPbWpUREJCczZycXhmMFFXc0JudWVRZXBRRWJUOVZnTWNpM1Fkd096UFd1S0c5V1NxWGZSU05zVHNNbzBSenBhY1JPNHYzS2hObg?oc=5"
+            },
+            {
+              "text": "Hydrogen Leak Testing Equipment Market in Canada: Size, Trends and Forecast to 2035",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSEh0a0tJX3ljWGU2bUV0VjFKRnhUMGpWbEFsTG5RNTZaRWJWMFA4UXVvQ0JhMi04MnlaZ0EtbjFONU5QSjcxeUdmZEJ3TWVJSHhNWlhoaXpRS21PcGZmQXVnWS1wMVR2SDUyTUNFbi0xcl9jNzJENkk3dHRlZDAzcHFKMTZGbFFXRVFIZ1dNaHl2Q0RQQnRONFdya0d5MUVwbFRZQVNpSERyLWxMc05sNG9lT2N6VnlWQWkw?oc=5"
             },
             {
               "text": "Ammonia Sensors Market in Italy: Size, Trends and Forecast to 2035",
@@ -129,6 +147,32 @@
             {
               "text": "Ammonia Sensors Market in Australia: Size, Trends and Forecast to 2035",
               "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOW9aaGFaRFdOaWZyb2RNeUZDLU9LRWZoTDZ1emI0b0gzRENZSG1JanMzUEQtZ0t4emFuamUwSndoamc1WTlzTTJIV1dWd2Z0YkJtQ0xUNDdZVlJRY1ZEd1dCaDR1RFlKb3ppLW1Sd2k3ZU5ZTzVGTkdKV3BIV0FBbWpzVzRKUUt2UmQ2TGtBcmJlaVN2Rk5XZ19iQzJ6RG1xa0thUUVrS0sxUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "未指明品牌",
+          "region": "国内",
+          "items": [
+            {
+              "text": "2026传感器大会在郑州开幕",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlU3I1YmlydFNwaXBWZUlxRThiLUdiWElCSzIzenNZa1VaVWQxQm1DRnR4LU9HSUJFdHpadDNQeF9CbGQ5Wnd2dkpPaDJIMU81Ql9QRy1wZWdzbTZqQXJMVVp3RlNRc25ZNmpOMTlVNzI?oc=5"
+            },
+            {
+              "text": "聚智中原 感知未来——2026传感器大会在郑州开幕",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4d0VLMGhGMHp0bVFvdmpubFE2R3VRcUFfUjFrV2Z5UzVmeGZnMHM5SVV1TVhaZHhhMXYwZThrNE5QTUtFODBlOEJwWHRWUjBKWGNMWE1fUVR0TThaOW83NGJTamstd2MxWEt6enRLWU9BRVJZczlmZm5JNkM?oc=5"
+            },
+            {
+              "text": "探馆2026传感器大会：给机器人装上“感官”，让产业长出“智慧”",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zek9YVnBFb1Z4VjE0aEJqcTJ1VUhncjVEcTU3VnV5MVZtdW5UNDZmR0c4ZFBMZlc5SnJCRmxZbVhSUGlPbDJtQlRTeXVqWlJrTDdj?oc=5"
+            },
+            {
+              "text": "机器装“感官” 产业长智慧",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TNXBRVU10aERMZ193MGUzQ2s2M2JNX1hQTkQwM1hyaFlqUU9HLVFvT05GckE1OFlwVjBzZ2hmVUk4RkM4bkdlLVRlLXFNVlZwWWwzc3JpMmU2OVdrMWRFUzlsYmUxd2RtaUhMWkRB?oc=5"
+            },
+            {
+              "text": "2026传感器大会开幕 院士专家、龙头企业共话“感知世界 智创未来”",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQnF2S0k1ZFhMMlpvcnFKNUgyLTM4Z0V0NkN1UU5ha3U4RF9xRGVYdlVMamIyRzU3Y2lVbTQ0eFBQb0FrbE5vZjM1RzUzalFJOHlhZXJ1OTM1SVFHeDhIdUx1OVFJVkVKM1I3UUVLaGpoZkx6a2dsZ2ZZQTU4TzZPTkgtUUc?oc=5"
             }
           ]
         }
