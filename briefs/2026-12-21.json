@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-21",
+  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，甲烷检测与氨传感器市场持续增长，IMO新规推动船舶气体检测升级，储能与数据中心安全需求凸显。",
+  "categories": [
+    {
+      "name": "气体探测",
+      "market_overview": "全球气体传感器市场预计2035年达37.8亿美元，甲烷检测与监测市场、氨传感器市场（澳大利亚）等细分领域保持增长；意大利气体检测备件市场、法国甲烷变送器市场亦受关注。IMO新规对船舶气体检测提出更高要求，新一代气体探测器具备热插拔、低TCO和App管理功能。",
+      "policies": [
+        {
+          "standard": "IMO requirements",
+          "status": "更新中",
+          "content": "国际海事组织（IMO）要求变化对船舶气体检测的影响，涉及船舶安全与气体探测设备合规性。"
+        }
+      ],
+      "market_data": [
+        {
+          "value": "$3.78 billion",
+          "label": "全球气体传感器市场（2035年预测）"
+        },
+        {
+          "value": "2026-2035",
+          "label": "甲烷检测与监测市场规模、份额及增长预测期"
+        }
+      ],
+      "products": [
+        {
+          "brand": "MSA",
+          "region": "国外",
+          "items": [
+            {
+              "text": "MSA, \"largest ALTAIR io 6 contract to date\"",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWJ5WGtOTnU2Xy1QUURJUlB0M28wT20wTmQ0Z2VqNFJIYURIeDFKb1BXZWZ2TndZWEtyaTQxYUI5RkY4WGN0UUxOdzI2ekJnUUdCS0FwbU1uYktOcVpXejhDUFNES0FJWElsc29aV2EtdjlUUTlrWXVYVzkwSkdtM0ZiOGk5THQwbzFFSFY1UHpaMEw3YWM5LVd6UXU4U2hq?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Uniphos Envirotronic",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Uniphos Envirotronic Earns Forbes India DGEMS 2026 Recognition for Safety Innovation",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnZHMThpb1NhQzhhdjdxZVQzcmV6a2dwTXBadUtJRTFhTXlJejJhdFkwMlgwdU9QZF96VXV4T0k1QmFkeG5JVXV2ZzlMNGRmT1VMdmlmdVBoOUw0WFZ3MjNBbUNGTWx3RUY4Z2RCV0Vub3AyYWpFa1RrZVFxek9pU3dfa0VKNk00R3BvRTAyZ1pUSXMzN2l4emhoVWRqOFRYYzhWZXgwaW82cnhQcHI4MUpLZ1U5LXc5RkhqUlROYVVWZw?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Consilium Safety Group",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Consilium Safety Group - Fire and Gas Detection",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1meXF6VGEyaXNzMjZlTlJmZkQwNmxzU0U1VUw4RDFLcmRiREZ1c25DdUhobDFZTWxHVEpURFpHSTZFU3RNZWFpYncyTWlaVTl6R1ZzSA?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "未指明品牌",
+          "region": "国外",
+          "items": [
+            {
+              "text": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
+            },
+            {
+              "text": "Local business takes gas detection technology directly to frontline workers",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGJ3UGVGbHRmQmRHSHVEWUU3bmprNngxNHdXSi1jVVpPazJQUi1lcWx3dTE2YnBiV1RWcjRXWEJXbEhoR2tnajd6TTBZT0lYUmZGblA1bjhMS3ZjTTl3VVU2QmpfV0I1VnNIQkxackxzb3VrZm4zejVJdlNUckY5OXFLR05vMjV6X1NFekZDQXJvdU9qUC1hekg3QUlnVGtVQnZ6VjNBd1NnQkJibUN0VUktLV95b3QwQVJrU3FnNkc?oc=5"
+            },
+            {
+              "text": "Company carries out a nationwide gas safety demonstration tour",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTEdWX096Qm16Z2NSREVuUVU1OW5SWFp4d3NYZ1MyZFhVY05tdmxuZG1lOUFDdjNGRGZ3TDhGRmFWa3RxQVFXOXpSSXVqV0NwckFaTmhIU2hONy10Y2RNbG1vUEE4aW52cmtyUzU2eTF1MDIyOEtqZktPTXBIYlUtYzVWOVQzMEtOc0luSXdzNktYV3JHSUlnTExwb0REbG15RWstbzVwWFZTakNaU2ZFSHhEbk1Kdw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "火焰探测",
+      "market_overview": "FLIR将在IMC 2026展示监测解决方案，火焰探测领域持续创新。",
+      "policies": [],
+      "market_data": [],
+      "products": [
+        {
+          "brand": "FLIR",
+          "region": "国外",
+          "items": [
+            {
+              "text": "FLIR to showcase monitoring solutions at IMC 2026",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "垂直领域",
+      "segments": [
+        {
+          "title": "储能行业",
+          "icon": "🔋",
+          "color": "green",
+          "points": [
+            "美国电池储能装机五年增长逾17倍至56.6吉瓦",
+            "海南倍特药业3MW/6MWh储能项目落地投运"
+          ]
+        },
+        {
+          "title": "数据中心",
+          "icon": "🖥️",
+          "color": "orange",
+          "points": [
+            "Honeywell与宾汉姆顿大学合作开展数据中心相关研究",
+            "数据中心网络安全需涵盖运营技术（OT）"
+          ]
+        },
+        {
+          "title": "船舶行业",
+          "icon": "🚢",
+          "color": "blue",
+          "points": [
+            "IMO要求变化对船舶气体检测的影响",
+            "Consilium Safety Group提供火焰与气体探测解决方案"
+          ]
+        },
+        {
+          "title": "半导体行业",
+          "icon": "💻",
+          "color": "purple",
+          "points": [
+            "苏州工业园区蝉联“全国MEMS传感器十大园区”榜首",
+            "2026传感器大会在郑州开幕，聚焦传感器产业创新"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "气体及火焰传感器",
+      "market_overview": "气体传感器市场预计2035年达37.8亿美元；甲烷检测与监测市场、氨传感器市场（澳大利亚）、法国甲烷变送器市场等细分领域均有增长预测；膜分离技术用于丙烯回收和碳捕集取得进展。",
+      "policies": [],
+      "market_data": [
+        {
+          "value": "$3.78 billion",
+          "label": "气体传感器市场（2035年）"
+        },
+        {
+          "value": "2026-2035",
+          "label": "甲烷检测与监测市场预测期"
+        }
+      ],
+      "products": [
+        {
+          "brand": "未指明品牌",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Gas Sensor Market worth $3.78 billion by 2035 - Exclusive Report by MarketsandMarkets™",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUEpfQVlubERiQ0RaVHNoZ3o4YVdqN3Z0QU11OFpmdWRCVDBmeVhfNFBvQl9aRUo1eEc5b20yT2dIN183eUZ0TDQtbFAzZmRDYXRqMzFrMXJWQ3lMaFREZVppU2hTLThGT0xsdEtVbGw3azN0MjRaMmxOSXFJc20tUV8tOXdrSlFyWWtHbENNOGlra09fdFRZMHRiLTdBQ3pHQU1yaTdldFVhVlVQNUFCSEpLZkhPN2d5cFNNVFpwalVQYThsVE4ycENYQ0ZHa3Z6R2xYa1dtSQ?oc=5"
+            },
+            {
+              "text": "Gas Sensor Industry worth $3.78 billion by 2035 - MarketsandMarkets",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xR1ZqcUtBV1FfTTVrbE1Kd01wWEpWY1JNMWpHUTdJUFhhWlpaQnFUMnk5emFyT2lLWjhPSmJlN2d0RWhncjlfNlJ0NlhvTWN5UnUzNmRtbGdrRU52bUw5cWJHa0E4Wk9jR2hfQThkMA?oc=5"
+            },
+            {
+              "text": "Methane Detection and Monitoring Market Size, Share & Growth, 2026-2035",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGVqQnV5aUJhZk4xSk93OGZ2SGwzakpySUtEbzFtbVhUcVJmbW12WDNlcDFCaFhNUXJHTUdlVjg4b0VDbTJTbERaaGJEN21CWHdvcVFWeWxwb0tFeFlrYUhJT2RWWVdTYlFwa3BzTmhjczJwRDNrTnQtdDZsYmY2NFRTOW11VkU?oc=5"
+            },
+            {
+              "text": "Ammonia Sensors Market in Australia: Size, Trends and Forecast to 2035",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOW9aaGFaRFdOaWZyb2RNeUZDLU9LRWZoTDZ1emI0b0gzRENZSG1JanMzUEQtZ0t4emFuamUwSndoamc1WTlzTTJIV1dWd2Z0YkJtQ0xUNDdZVlJRY1ZEd1dCaDR1RFlKb3ppLW1Sd2k3ZU5ZTzVGTkdKV3BIV0FBbWpzVzRKUUt2UmQ2TGtBcmJlaVN2Rk5XZ19iQzJ6RG1xa0thUUVrS0sxUQ?oc=5"
+            },
+            {
+              "text": "Methane Transmitters Market in France: Size, Trends and Forecast to 2035",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYnJnOFNxeUQxWTRES3dDRjBZSVFZZXpCcjU0cjNmU0ZZWXV4LWdwenY5MU1sLTJWNXpXbXpTeEdpUVdFUnhVTGZEc2l4MVdnVFJYUHhZQjFINFJCVktGcklPNktPNzZuUDA0Y3ZOOFlvMmlyOWdRTHV6aHdpeV9wMnpEZ2pUbHJKVlhaeF9ZM0tOYlpTeVAzTjRCMVNzZlIwbVV3eE0zeTQ5Y0d1?oc=5"
+            },
+            {
+              "text": "Gas Detection Spare Parts Market in Italy: Size, Trends and Forecast to 2035",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWnctVnd4MkRwcTRGN3paaGFqNjgzYUdrSnE4Z044amktekRmRVhxa01JUm9NYnpkUmlGbk5CWU5SVC1iU2kxSjlneUpKRzdWRElkVC0xMTdlbkdickc2Z2FfVkZQa3lCLUNXajhUaW9QNGI2aE1MVmhHOHd5RHAzem8tVlpzQ3NyWExwdVh2ZTFoSzVMbGVhcWljdXo3cTY0VkVvdXhNeEo0aDZrSzZxMUJB?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

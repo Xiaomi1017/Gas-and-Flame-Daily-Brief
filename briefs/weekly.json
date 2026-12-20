@@ -1,6 +1,6 @@
 {
   "date": "本周要闻汇总",
-  "daily_summary": "本周能源转型与传感器技术双线并进，德国天然气招标、印度绿氢激励、美国储能装机激增等政策与市场动态频出，同时2026传感器大会在郑州开幕，凸显传感器在机器人、智慧城市等领域的应用加速。",
+  "daily_summary": "本周能源转型与传感器技术双线并进，氢能、储能政策加码，传感器大会凸显机器人感知与MEMS产业热度，气体检测市场持续增长。",
   "categories": [
     {
       "name": "一、宏观趋势与政策风向",
@@ -10,23 +10,18 @@
           "items": [
             {
               "headline": "德国天然气市场运营商启动21.3吉瓦供气招标",
-              "detail": "德国天然气市场运营商启动21.3吉瓦供气招标，旨在保障能源供应安全。",
+              "detail": "德国天然气市场运营商启动21.3吉瓦供气招标，涉及天然气供应能力采购。",
               "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iS2ZDZG50Uk5Yd0x4aE5wMzN2aE1yUDRQUlAyX1VsTFRNWUw3VWxfS0VEMnFNQ21rTU5IZmctSUtLYlJoeE1KYjJFYjlxMTViMXktRGpXZEI?oc=5"
             },
             {
               "headline": "印度提出120亿卢比绿氢生产激励方案",
-              "detail": "印度政府提出120亿卢比激励方案，推动绿氢生产。",
+              "detail": "印度政府提出120亿卢比绿氢生产激励方案，推动清洁氢能产业发展。",
               "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aN080Y3lyWXNvbXdyNWlmU1pyYnBYOGpGenRiYUN3UUxxNjdYc1FFbzAyR2FJRVVFRG1nSzNFenJTUE1HVHJyZ1dBUHRwdmpQTWdqWTVSd0Y?oc=5"
             },
             {
-              "headline": "美国电池储能装机五年增长逾17倍至56.6吉瓦",
-              "detail": "美国电池储能装机容量五年内增长超过17倍，达到56.6吉瓦。",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SSnBGa1dhX1MzYkh0MFowM0lXY1pBNV9zckR3X3N3T3pqbVRCWGJ6TG1lckFTVmZuTXcwamE3YWpuai1kdWNDWVBUcG5fd0ZHZFA1dGF4eFU?oc=5"
-            },
-            {
-              "headline": "法国纽克莱奥完成意大利10兆瓦铅冷堆原型主系统组装",
-              "detail": "法国纽克莱奥公司完成意大利10兆瓦铅冷堆原型主系统组装。",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwYXZsOWpRbnUxaUgzSzJrcjd3TUlhdlA1bFI1dEVjNXF1MHptTzQxZS1ZWW84c0ZuTGVyU0RESmZ0anVPaFR5MmJaX1hvTXh5LWluNTJtNWM?oc=5"
+              "headline": "What changing IMO requirements mean for marine gas detection",
+              "detail": "国际海事组织（IMO）要求变化对船舶气体检测的影响分析。",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUh3RzB5MEhrQUlwOXpDODVzZ0NNX3l3N3R6eng2azVOUDlTTkJBYVJlYk1uRlBtczZFcHJPdWtfMjQ5R3NGVkQ4SlptbFNNMVJrbjZlamVHa1k3bElxck5DTzc4N0FuVlZ1dk16ZHNzWGQ3YXB4dktKMG02YmstM1h5UXVOSE1HdG9Ba0ZzLTlJMnc1RHRYdnU0RTRXNmFLTXdfd2x3?oc=5"
             }
           ]
         },
@@ -35,23 +30,28 @@
           "items": [
             {
               "headline": "海南倍特药业3MW/6MWh储能项目落地投运",
-              "detail": "海南倍特药业3MW/6MWh储能项目正式投运。",
+              "detail": "海南倍特药业3MW/6MWh储能项目正式落地投运，工商业储能应用持续推进。",
               "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZWUxkQ2NpQVdNNk9Ia1BrWGE1dG5QR1YwOV83WWlHSnd5ZnU3WGFuaHBfR05vZUZlRWNpX0E5M2VWdWtNYVZmc2VKcWxIbzdJVWFqYWFZaUJXa0NLTW80Wldn?oc=5"
             },
             {
-              "headline": "阿曼马西拉石油尤姆纳油田新井投产",
-              "detail": "阿曼马西拉石油公司尤姆纳油田新井投产。",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zV2YtNVBQSnVPTWprMkdHTzhKNFF3emhxanhjNWtRYzZWdnlHalNCU0tPR3dfeUwzcjVUNlJfT1ROZUQzc0YzYnVfQS10NUQ1bmgxeW1nbTY?oc=5"
+              "headline": "美国电池储能装机五年增长逾17倍至56.6吉瓦",
+              "detail": "美国电池储能装机五年增长逾17倍至56.6吉瓦，储能市场高速扩张。",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SSnBGa1dhX1MzYkh0MFowM0lXY1pBNV9zckR3X3N3T3pqbVRCWGJ6TG1lckFTVmZuTXcwamE3YWpuai1kdWNDWVBUcG5fd0ZHZFA1dGF4eFU?oc=5"
             },
             {
-              "headline": "河南 链式跃升迈向“材料强省”",
-              "detail": "河南省推动材料产业链式跃升，迈向材料强省。",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zX3VRLV9ydkRTVEtrSGxBZUlwaXpyNHlMTmFwV3VYTlZqN0VsZVljN0V3aFM5X19YaXVFNk1Lak9ZM21qZ09ua185cnAyVjFsdURUTlZ3WUVnZHpDaU02YnozYXRnbGdoUFJobg?oc=5"
+              "headline": "法国纽克莱奥完成意大利10兆瓦铅冷堆原型主系统组装",
+              "detail": "法国纽克莱奥公司完成意大利10兆瓦铅冷堆原型主系统组装，推进先进核能技术。",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwYXZsOWpRbnUxaUgzSzJrcjd3TUlhdlA1bFI1dEVjNXF1MHptTzQxZS1ZWW84c0ZuTGVyU0RESmZ0anVPaFR5MmJaX1hvTXh5LWluNTJtNWM?oc=5"
             },
             {
-              "headline": "赛力斯机器人，产业链相关8家核心头部企业梳理",
-              "detail": "赛力斯机器人产业链相关8家核心头部企业梳理。",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hRmdLVkpMMms0ZjhGdGJBNXdNYzhERVhpbnhGVmtpWnNKR2FqNzZlSnNoaWFoTHdkUXpLS25WT041NjNGWTY4QVpXUjZTM2djeTBuQWFqZHFGLWZuT0NEMEdsS0FWSVhJUWdWTnRnS0lOMWFSQlE?oc=5"
+              "headline": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
+              "detail": "Reolum选择EH2在西班牙建设200兆瓦电解槽，绿氢项目持续推进。",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2pYN0NWOTh4djBwTXRheEVTdmR6dE9XNHZUWXBTTHg1N1U4eVVLaDVTbnRoc3AwRXp3bnVQbFl1MThtYXhkSnJmemg5Y05BZldUc2JmUVMxTkhWRjNwdzZ5eGRjdkhrOW80Ym8tbWRxc1UyMi1JbWd6dDRYdVNTMExkc1JjQ2xCREJUSVhnejRKanZQN09ONVo4bmo0bWNRV0QtVEZBbVBWdFFGdjZSbmVzYWhkczNR?oc=5"
+            },
+            {
+              "headline": "India's First Hydrogen-Powered Train: Advancing Green Rail Mobility",
+              "detail": "印度首列氢动力列车推进绿色铁路交通。",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aN080Y3lyWXNvbXdyNWlmU1pyYnBYOGpGenRiYUN3UUxxNjdYc1FFbzAyR2FJRVVFRG1nSzNFenJTUE1HVHJyZ1dBUHRwdmpQTWdqWTVSd0Y?oc=5"
             }
           ]
         }
@@ -64,34 +64,19 @@
           "title": "核心大厂大动作",
           "items": [
             {
-              "headline": "Honeywell Technologies appoints Udit Batra to board of directors",
-              "detail": "霍尼韦尔科技任命Udit Batra为董事会成员。",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYW02NkN6OXhZVzdOTmdnR1dYMHpKNkgtYmk5azlmZEZndzU5U0dPb1lwV25BbHQ2RkxkODFlNC1TQTlxd0liNFVHWEZWMEZ1c3BoMDNpMWx4TXhBdzJLUUwzODVrOWxSLTJSckRkWGt5bEZiOV8xR3VobTV1ZXN2YUFRd01lR2x4cW1neWxvYi11R3FFMUhuWjl0ek9EcFhEWllqZ3BlSVc0eThNcUhJYXZQVTR0LVlaVGwybHVrb2YwQQ?oc=5"
-            },
-            {
-              "headline": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
-              "detail": "霍尼韦尔科技推出新一代吸附剂，专为低碳沼气提纯设计。",
-              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
-            },
-            {
-              "headline": "The urban surge: Why smart cities must be smarter than ever",
-              "detail": "霍尼韦尔探讨智慧城市发展趋势，强调城市需更加智能化。",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMGFDRzlYYVRyY3ppU2VzaDNfampGeEw3aThlMmVCQTJ6NjY4LXhIQ1ZadEU4Q2VUb1ZNZGFoZ21SeWZZajZ6M1R0YmxqYS1aY01INWlaWURIVmxEa3RxRndQZUpUcXZOTVZocmVsMjhYSVNzYVBFWHBCb0VRYnR2MFVEMk9rYTQweThwaWt2MTZWWEVPaTJ5bmtFN1pUNUh3RWc3RWpMNkVtbDUw?oc=5"
-            },
-            {
-              "headline": "From Rosie to AI: What changes and what endures in STEM",
-              "detail": "霍尼韦尔回顾从Rosie到AI的STEM领域变迁与传承。",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN3hzR2M0eUZjd0hralpRSmFFQUlpb3kyWDVRXzFCbEtwbHlBOEJoRjJERlJZb1ZtLU9VbUFsVHRwYjJSaGY3RFZkT1o0NUlxN0hJc0d6dmpLd29vOUVvczFXS1pNOXMxS041TXhhS2pvYXdnMjRlQUZTOUV0UUlLVDNQZF8xQ2VHX0dQd21IOVo3dWdSTXB4TDFtNHUwdHZfd241OGRTb2Z2NWJwUTI4?oc=5"
-            },
-            {
-              "headline": "Connected automation is redefining airport operations",
-              "detail": "霍尼韦尔阐述互联自动化如何重新定义机场运营。",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZC1xaVpoRjhmNkNVMHBCQUpab2g0T1lFZlRDNnZNT1NuSk9WTUlCTUJJTjhncHhxSmFuVlFtd3hjQlFIV2dMTUdGbGt5VVF6WmlrR2hlZTg4MFVmaW16NWJNZ3FBN2RfZnItSTU3MDh2R3E0czZWZ0QyUXNBcEgxS3lLLW16cVN3VzE4N3dDd1VhT0JVVXZub0RTWWZFczlOYW56MU5R?oc=5"
+              "headline": "Honeywell partners with Binghamton University on data centers",
+              "detail": "霍尼韦尔与宾汉姆顿大学合作开展数据中心相关研究。",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPXzREOTVDYW0yVFlrd3lPVXp2ZktndDJUa3A3MVpOd2JZOHpHamNWbU81Ul81WkY3NVhyRWYzWlBuRHpWNVFfbGhTa1lXZTRFRlRJTEFGcUpTWHR0cmNMUWpkNkE3V1ZRQnlBWnVRMTdVazlsNUhWbXpZUWZHSkhNUmpub2UzdEl4LWh5bUZiZkhrQzJZ?oc=5"
             },
             {
               "headline": "Why data center cybersecurity must include operational technology (OT)",
-              "detail": "霍尼韦尔强调数据中心网络安全必须涵盖运营技术（OT）。",
+              "detail": "霍尼韦尔阐述数据中心网络安全必须涵盖运营技术（OT）。",
               "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS0ZkOXdQbkZsaWMxXzZlNWxIb0hBUC1tNHU3eVFzQm9mU1hGcFYxN3o1ZnhMVUp6ZFZFblpUY05xaHJHZld1ZC1pU3RTSGNuSzZWYzhzbktuU1BTN1ZnbW05cG1FT19uQURtUFVyZktDWFBFTlNYU3E5U3BSdWoyZjJWLWRrc2JnMF9sYVlzb3hhc2YtNFBfMV9kamhsM0VmVG1Ea3NoWG0weERORUNveENNREFvdw?oc=5"
+            },
+            {
+              "headline": "赛力斯机器人，产业链相关8家核心头部企业梳理",
+              "detail": "赛力斯机器人产业链相关8家核心头部企业梳理，涉及机器人供应链。",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hRmdLVkpMMms0ZjhGdGJBNXdNYzhERVhpbnhGVmtpWnNKR2FqNzZlSnNoaWFoTHdkUXpLS25WT041NjNGWTY4QVpXUjZTM2djeTBuQWFqZHFGLWZuT0NEMEdsS0FWSVhJUWdWTnRnS0lOMWFSQlE?oc=5"
             }
           ]
         },
@@ -99,23 +84,18 @@
           "title": "传感器巨头动态",
           "items": [
             {
-              "headline": "2026传感器大会在郑州开幕",
-              "detail": "2026传感器大会在郑州开幕，聚焦传感器技术创新与产业发展。",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlU3I1YmlydFNwaXBWZUlxRThiLUdiWElCSzIzenNZa1VaVWQxQm1DRnR4LU9HSUJFdHpadDNQeF9CbGQ5Wnd2dkpPaDJIMU81Ql9QRy1wZWdzbTZqQXJMVVp3RlNRc25ZNmpOMTlVNzI?oc=5"
-            },
-            {
               "headline": "聚智中原 感知未来——2026传感器大会在郑州开幕",
-              "detail": "中国日报网报道2026传感器大会在郑州开幕，主题为“聚智中原 感知未来”。",
+              "detail": "2026传感器大会在郑州开幕，聚焦传感器产业创新与发展。",
               "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4d0VLMGhGMHp0bVFvdmpubFE2R3VRcUFfUjFrV2Z5UzVmeGZnMHM5SVV1TVhaZHhhMXYwZThrNE5QTUtFODBlOEJwWHRWUjBKWGNMWE1fUVR0TThaOW83NGJTamstd2MxWEt6enRLWU9BRVJZczlmZm5JNkM?oc=5"
             },
             {
               "headline": "探馆2026传感器大会：给机器人装上“感官”，让产业长出“智慧”",
-              "detail": "电子工程专辑探馆2026传感器大会，展示传感器为机器人赋予感官、推动产业智能化。",
+              "detail": "2026传感器大会展示机器人感知技术，推动产业智能化。",
               "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zek9YVnBFb1Z4VjE0aEJqcTJ1VUhncjVEcTU3VnV5MVZtdW5UNDZmR0c4ZFBMZlc5SnJCRmxZbVhSUGlPbDJtQlRTeXVqWlJrTDdj?oc=5"
             },
             {
               "headline": "机器装“感官” 产业长智慧",
-              "detail": "央广网报道传感器技术让机器拥有感官，推动产业智慧化升级。",
+              "detail": "央广网报道传感器赋予机器感官，产业智能化升级。",
               "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TNXBRVU10aERMZ193MGUzQ2s2M2JNX1hQTkQwM1hyaFlqUU9HLVFvT05GckE1OFlwVjBzZ2hmVUk4RkM4bkdlLVRlLXFNVlZwWWwzc3JpMmU2OVdrMWRFUzlsYmUxd2RtaUhMWkRB?oc=5"
             },
             {
@@ -124,39 +104,9 @@
               "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSaEVuaHZ3LXh3ZkdSc1Fub3lRMUVLb2dHdjhJYnhlM0ZDZ21fd0xTNWRPVS05c2pDaG13OEJjZmVRYnROMUh1NHE0RDVGd1JveXFz?oc=5"
             },
             {
-              "headline": "MEMS和半导体：从研究基础到掌握越南技术的雄心壮志。",
-              "detail": "越南媒体报道越南在MEMS和半导体领域从研究基础到掌握技术的雄心。",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeHM3RmRTMmZCY2pxTE14MlJ2V2ZVXzFkYU5qQ3p1TV8ya0x0TTBrSVVVNVplMEwwb2pKTG9OQ3dOYlh1dmVpZWFEeTdJd25zbGFUaXFOU0pLdWlvTHZuZ2laazFDU2JDeGRERGdEOG5zdzZWZHBzN0V4SmNGaFVwTWNfRlZ0aFVUX19EanNvWFc2ZUNOeENjVTgzMUJzb2xwSXd1UVhpbw?oc=5"
-            },
-            {
-              "headline": "北京大学利用不同疾病大鼠实时探测空气污染健康效应差异",
-              "detail": "北京大学研究利用不同疾病大鼠模型实时探测空气污染健康效应的差异。",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45bjc1anlmRVZhUzdBMFNPNjBaWVVNOHJib1gzT0FzaVhJaUZqZGk0emtybFRtNWhGYUNyWGJkR0dsWFQ0RjlYS3FILThYOWpYb1A0?oc=5"
-            },
-            {
-              "headline": "What changing IMO requirements mean for marine gas detection",
-              "detail": "Cyprus Shipping News分析国际海事组织（IMO）要求变化对船舶气体检测的影响。",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUh3RzB5MEhrQUlwOXpDODVzZ0NNX3l3N3R6eng2azVOUDlTTkJBYVJlYk1uRlBtczZFcHJPdWtfMjQ5R3NGVkQ4SlptbFNNMVJrbjZlamVHa1k3bElxck5DTzc4N0FuVlZ1dk16ZHNzWGQ3YXB4dktKMG02YmstM1h5UXVOSE1HdG9Ba0ZzLTlJMnc1RHRYdnU0RTRXNmFLTXdfd2x3?oc=5"
-            },
-            {
-              "headline": "Consilium Safety Group - Fire and Gas Detection",
-              "detail": "Consilium Safety Group提供火灾和气体检测解决方案。",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1meXF6VGEyaXNzMjZlTlJmZkQwNmxzU0U1VUw4RDFLcmRiREZ1c25DdUhobDFZTWxHVEpURFpHSTZFU3RNZWFpYncyTWlaVTl6R1ZzSA?oc=5"
-            },
-            {
               "headline": "MSA, \"largest ALTAIR io 6 contract to date\"",
-              "detail": "MSA宣布获得迄今最大的ALTAIR io 6合同。",
+              "detail": "MSA获得迄今最大的ALTAIR io 6气体检测仪合同。",
               "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWJ5WGtOTnU2Xy1QUURJUlB0M28wT20wTmQ0Z2VqNFJIYURIeDFKb1BXZWZ2TndZWEtyaTQxYUI5RkY4WGN0UUxOdzI2ekJnUUdCS0FwbU1uYktOcVpXejhDUFNES0FJWElsc29aV2EtdjlUUTlrWXVYVzkwSkdtM0ZiOGk5THQwbzFFSFY1UHpaMEw3YWM5LVd6UXU4U2hq?oc=5"
-            },
-            {
-              "headline": "Gas Sensor Industry worth $3.78 billion by 2035",
-              "detail": "MarketsandMarkets报告预测2035年气体传感器行业规模将达37.8亿美元。",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xR1ZqcUtBV1FfTTVrbE1Kd01wWEpWY1JNMWpHUTdJUFhhWlpaQnFUMnk5emFyT2lLWjhPSmJlN2d0RWhncjlfNlJ0NlhvTWN5UnUzNmRtbGdrRU52bUw5cWJHa0E4Wk9jR2hfQThkMA?oc=5"
-            },
-            {
-              "headline": "Gas Detection Spare Parts Market in Italy: Size, Trends and Forecast to 2035",
-              "detail": "IndexBox发布意大利气体检测备件市场规模、趋势及2035年预测。",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWnctVnd4MkRwcTRGN3paaGFqNjgzYUdrSnE4Z044amktekRmRVhxa01JUm9NYnpkUmlGbk5CWU5SVC1iU2kxSjlneUpKRzdWRElkVC0xMTdlbkdickc2Z2FfVkZQa3lCLUNXajhUaW9QNGI2aE1MVmhHOHd5RHAzem8tVlpzQ3NyWExwdVh2ZTFoSzVMbGVhcWljdXo3cTY0VkVvdXhNeEo0aDZrSzZxMUJB?oc=5"
             },
             {
               "headline": "Uniphos Envirotronic Earns Forbes India DGEMS 2026 Recognition for Safety Innovation",
@@ -164,23 +114,8 @@
               "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnZHMThpb1NhQzhhdjdxZVQzcmV6a2dwTXBadUtJRTFhTXlJejJhdFkwMlgwdU9QZF96VXV4T0k1QmFkeG5JVXV2ZzlMNGRmT1VMdmlmdVBoOUw0WFZ3MjNBbUNGTWx3RUY4Z2RCV0Vub3AyYWpFa1RrZVFxek9pU3dfa0VKNk00R3BvRTAyZ1pUSXMzN2l4emhoVWRqOFRYYzhWZXgwaW82cnhQcHI4MUpLZ1U5LXc5RkhqUlROYVVWZw?oc=5"
             },
             {
-              "headline": "Local business takes gas detection technology directly to frontline workers",
-              "detail": "Hemel Today报道当地企业将气体检测技术直接带给一线工人。",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGJ3UGVGbHRmQmRHSHVEWUU3bmprNngxNHdXSi1jVVpPazJQUi1lcWx3dTE2YnBiV1RWcjRXWEJXbEhoR2tnajd6TTBZT0lYUmZGblA1bjhMS3ZjTTl3VVU2QmpfV0I1VnNIQkxackxzb3VrZm4zejVJdlNUckY5OXFLR05vMjV6X1NFekZDQXJvdU9qUC1hekg3QUlnVGtVQnZ6VjNBd1NnQkJibUN0VUktLV95b3QwQVJrU3FnNkc?oc=5"
-            },
-            {
-              "headline": "Drägerwerk AG & Co. KGaA (DRW3.DE) Stock Price, News, Quote & History",
-              "detail": "Yahoo! Finance Canada提供德尔格（Drägerwerk）股票价格、新闻和报价。",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wTUs5eVFsYUxBZ0FuVlFzenpYcEUyUjJPQzlZei1vQ0dObGhybFNQYTFUOXFfTEJJbUV1M3J6WUs2MFBoX01TZDFUcG5JWUh0NlRnNFBR?oc=5"
-            },
-            {
-              "headline": "Company carries out a nationwide gas safety demonstration tour",
-              "detail": "Northumberland Gazette报道一家公司开展全国性燃气安全示范巡展。",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTEdWX096Qm16Z2NSREVuUVU1OW5SWFp4d3NYZ1MyZFhVY05tdmxuZG1lOUFDdjNGRGZ3TDhGRmFWa3RxQVFXOXpSSXVqV0NwckFaTmhIU2hONy10Y2RNbG1vUEE4aW52cmtyUzU2eTF1MDIyOEtqZktPTXBIYlUtYzVWOVQzMEtOc0luSXdzNktYV3JHSUlnTExwb0REbG15RWstbzVwWFZTakNaU2ZFSHhEbk1Kdw?oc=5"
-            },
-            {
               "headline": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
-              "detail": "AZoSensors报道新一代气体检测器具备热插拔功能、更低总拥有成本及通过App指尖管理。",
+              "detail": "新一代气体检测仪具备热插拔功能，降低总拥有成本，并可通过App进行指尖管理。",
               "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
             },
             {
@@ -189,29 +124,14 @@
               "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
             },
             {
-              "headline": "Real-time water quality monitoring pilot gets under way across South Hams estuaries",
-              "detail": "Envirotech Online报道南汉姆斯河口实时水质监测试点启动。",
-              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQUtWRXlTMWtBME9nME93Y0l6M2V0QnFCckc3ZWEzWENRSHlFWU5ZZ0Q2RmhsclFvUzNvWGVVa2ZYcDkyaXRUd3h6S3RKNEdvamFxbmxaLXdmZzdmRWk4VVU4eGdLNDBvblZrSjdUS0YxbklOMmZXcnY2X1ZIS1NCR0QySmgwTlhKSjdvamd1NDZGWE9TQi01Ym04NFM3MmNDU3BsckM2NC1OdnMwaExnaWNtc0xYZTRQT2V1NkozNlZHNEM4eGIyWlkyOGQ3UmhVVkhYTVdBbmRwY0pYYVpLLU9GdVlIUW9jZm9OcGdUNk8?oc=5"
+              "headline": "Gas Sensor Market worth $3.78 billion by 2035",
+              "detail": "MarketsandMarkets报告显示气体传感器市场到2035年将达37.8亿美元。",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUEpfQVlubERiQ0RaVHNoZ3o4YVdqN3Z0QU11OFpmdWRCVDBmeVhfNFBvQl9aRUo1eEc5b20yT2dIN183eUZ0TDQtbFAzZmRDYXRqMzFrMXJWQ3lMaFREZVppU2hTLThGT0xsdEtVbGw3azN0MjRaMmxOSXFJc20tUV8tOXdrSlFyWWtHbENNOGlra09fdFRZMHRiLTdBQ3pHQU1yaTdldFVhVlVQNUFCSEpLZkhPN2d5cFNNVFpwalVQYThsVE4ycENYQ0ZHa3Z6R2xYa1dtSQ?oc=5"
             },
             {
               "headline": "Methane Detection and Monitoring Market Size, Share & Growth, 2026-2035",
-              "detail": "SNS Insider发布甲烷检测与监测市场规模、份额及增长预测（2026-2035）。",
+              "detail": "甲烷检测与监测市场2026-2035年规模、份额与增长预测。",
               "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGVqQnV5aUJhZk4xSk93OGZ2SGwzakpySUtEbzFtbVhUcVJmbW12WDNlcDFCaFhNUXJHTUdlVjg4b0VDbTJTbERaaGJEN21CWHdvcVFWeWxwb0tFeFlrYUhJT2RWWVdTYlFwa3BzTmhjczJwRDNrTnQtdDZsYmY2NFRTOW11VkU?oc=5"
-            },
-            {
-              "headline": "Methane Transmitters Market in France: Size, Trends and Forecast to 2035",
-              "detail": "IndexBox发布法国甲烷变送器市场规模、趋势及2035年预测。",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYnJnOFNxeUQxWTRES3dDRjBZSVFZZXpCcjU0cjNmU0ZZWXV4LWdwenY5MU1sLTJWNXpXbXpTeEdpUVdFUnhVTGZEc2l4MVdnVFJYUHhZQjFINFJCVktGcklPNktPNzZuUDA0Y3ZOOFlvMmlyOWdRTHV6aHdpeV9wMnpEZ2pUbHJKVlhaeF9ZM0tOYlpTeVAzTjRCMVNzZlIwbVV3eE0zeTQ5Y0d1?oc=5"
-            },
-            {
-              "headline": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
-              "detail": "pv magazine India报道Reolum选择EH2在西班牙建设200兆瓦电解槽。",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2pYN0NWOTh4djBwTXRheEVTdmR6dE9XNHZUWXBTTHg1N1U4eVVLaDVTbnRoc3AwRXp3bnVQbFl1MThtYXhkSnJmemg5Y05BZldUc2JmUVMxTkhWRjNwdzZ5eGRjdkhrOW80Ym8tbWRxc1UyMi1JbWd6dDRYdVNTMExkc1JjQ2xCREJUSVhnejRKanZQN09ONVo4bmo0bWNRV0QtVEZBbVBWdFFGdjZSbmVzYWhkczNR?oc=5"
-            },
-            {
-              "headline": "Ammonia Sensors Market in Australia: Size, Trends and Forecast to 2035",
-              "detail": "IndexBox发布澳大利亚氨传感器市场规模、趋势及2035年预测。",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOW9aaGFaRFdOaWZyb2RNeUZDLU9LRWZoTDZ1emI0"
             }
           ]
         }
