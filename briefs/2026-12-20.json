@@ -1,21 +1,33 @@
 {
   "date": "2026-12-20",
-  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，IMO新规推动船舶气体检测升级，储能与数据中心安全需求持续增长。",
+  "daily_summary": "气体探测市场增长强劲，2035年气体传感器规模达37.8亿美元；IMO新规推动船舶气体检测升级；储能与数据中心安全需求持续释放。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "全球气体传感器市场预计2035年达37.8亿美元，工业安全与航运环保法规驱动需求增长，新一代气体探测器向智能化、低TCO演进。",
+      "market_overview": "全球气体探测市场持续扩张，气体传感器行业预计2035年达37.8亿美元；甲烷检测与监测市场增长显著；意大利气体检测备件市场、法国甲烷变送器市场均呈现增长趋势；船舶领域受IMO新规驱动，气体检测需求升级；新一代气体检测仪向热插拔、低TCO和App管理方向发展。",
       "policies": [
         {
           "standard": "IMO requirements",
-          "status": "生效中",
-          "content": "国际海事组织（IMO）新规对船舶气体检测提出更高要求，推动船用气体探测系统升级。"
+          "status": "更新中",
+          "content": "国际海事组织（IMO）要求变化对船舶气体检测提出新要求，推动船用气体检测系统升级。"
         }
       ],
       "market_data": [
         {
           "value": "$3.78 billion",
-          "label": "全球气体传感器市场规模（2035年预测）"
+          "label": "全球气体传感器行业市场规模（2035年预测）"
+        },
+        {
+          "value": "Italy",
+          "label": "气体检测备件市场（意大利）规模、趋势与预测至2035年"
+        },
+        {
+          "value": "France",
+          "label": "甲烷变送器市场（法国）规模、趋势与预测至2035年"
+        },
+        {
+          "value": "2026-2035",
+          "label": "甲烷检测与监测市场规模、份额与增长预测期"
         }
       ],
       "products": [
@@ -30,7 +42,17 @@
           ]
         },
         {
-          "brand": "Dräger",
+          "brand": "Uniphos Envirotronic",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Uniphos Envirotronic Earns Forbes India DGEMS 2026 Recognition for Safety Innovation",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnZHMThpb1NhQzhhdjdxZVQzcmV6a2dwTXBadUtJRTFhTXlJejJhdFkwMlgwdU9QZF96VXV4T0k1QmFkeG5JVXV2ZzlMNGRmT1VMdmlmdVBoOUw0WFZ3MjNBbUNGTWx3RUY4Z2RCV0Vub3AyYWpFa1RrZVFxek9pU3dfa0VKNk00R3BvRTAyZ1pUSXMzN2l4emhoVWRqOFRYYzhWZXgwaW82cnhQcHI4MUpLZ1U5LXc5RkhqUlROYVVWZw?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Drägerwerk",
           "region": "国外",
           "items": [
             {
@@ -50,12 +72,12 @@
           ]
         },
         {
-          "brand": "LIFECOM",
+          "brand": "Honeywell",
           "region": "国外",
           "items": [
             {
-              "text": "LIFECOM - Industrial Breathing Air Support",
-              "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Hc0gtTzJlTWdmTmVZbUswRV9KQVhGcjk0allwcExCanBxa25SVDFpVkF5UVVPOHpVaHE1Q2JteHo?oc=5"
+              "text": "Why data center cybersecurity must include operational technology (OT)",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS0ZkOXdQbkZsaWMxXzZlNWxIb0hBUC1tNHU3eVFzQm9mU1hGcFYxN3o1ZnhMVUp6ZFZFblpUY05xaHJHZld1ZC1pU3RTSGNuSzZWYzhzbktuU1BTN1ZnbW05cG1FT19uQURtUFVyZktDWFBFTlNYU3E5U3BSdWoyZjJWLWRrc2JnMF9sYVlzb3hhc2YtNFBfMV9kamhsM0VmVG1Ea3NoWG0weERORUNveENNREFvdw?oc=5"
             }
           ]
         }
@@ -63,7 +85,7 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "火焰探测领域监测技术持续创新，FLIR等厂商在工业监测解决方案上加大展示力度。",
+      "market_overview": "FLIR将在IMC 2026展示监测解决方案，火焰探测与气体监测融合趋势明显；Consilium Safety Group等企业持续提供火气探测系统。",
       "policies": [],
       "market_data": [],
       "products": [
@@ -96,7 +118,7 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "Honeywell强调数据中心网络安全需涵盖运营技术（OT），推动安全监测与气体探测集成。"
+            "Honeywell强调数据中心网络安全必须涵盖运营技术（OT），气体探测与安全系统集成需求增加。"
           ]
         },
         {
@@ -104,7 +126,7 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO新规对船舶气体检测提出更高要求，船用气体探测系统面临升级。"
+            "IMO要求变化推动船用气体检测系统升级，Cyprus Shipping News分析其对船舶气体检测的影响。"
           ]
         },
         {
@@ -112,20 +134,25 @@
           "icon": "💻",
           "color": "purple",
           "points": [
+            "2026传感器大会在郑州开幕，MEMS与半导体传感器技术成为焦点。",
             "苏州工业园区蝉联“全国MEMS传感器十大园区”榜首，半导体传感器产业集聚效应显著。",
-            "越南推动MEMS和半导体技术自主化，从研究基础向技术掌握迈进。"
+            "越南推动MEMS和半导体技术自主化，从研究基础迈向技术掌握。"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场快速增长，氨气传感器在意大利、澳大利亚等市场受关注，MEMS传感器产业在苏州、越南等地加速发展。",
+      "market_overview": "气体传感器行业预计2035年达37.8亿美元；甲烷检测与监测市场2026-2035年持续增长；新一代气体检测仪具备热插拔、低TCO和App管理功能；2026传感器大会展示传感器在机器人等领域的创新应用。",
       "policies": [],
       "market_data": [
         {
           "value": "$3.78 billion",
-          "label": "全球气体传感器市场规模（2035年预测）"
+          "label": "气体传感器行业市场规模（2035年）"
+        },
+        {
+          "value": "2026-2035",
+          "label": "甲烷检测与监测市场预测期"
         }
       ],
       "products": [
