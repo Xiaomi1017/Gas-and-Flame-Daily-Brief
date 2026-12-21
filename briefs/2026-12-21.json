@@ -1,25 +1,21 @@
 {
   "date": "2026-12-21",
-  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，甲烷检测与氨传感器市场持续增长，IMO新规推动船舶气体检测升级，储能与数据中心安全需求凸显。",
+  "daily_summary": "全球气体探测市场持续增长，IMO新规推动船舶气体检测升级，储能与数据中心安全需求凸显，气体传感器市场预计2035年达37.8亿美元。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "全球气体传感器市场预计2035年达37.8亿美元，甲烷检测与监测市场、氨传感器市场（澳大利亚）等细分领域保持增长；意大利气体检测备件市场、法国甲烷变送器市场亦受关注。IMO新规对船舶气体检测提出更高要求，新一代气体探测器具备热插拔、低TCO和App管理功能。",
+      "market_overview": "气体探测市场受工业安全、环保监测及航运新规驱动，需求稳步上升；新一代探测器强调热插拔、低总拥有成本与智能管理，意大利备件市场及氨气传感器市场呈现增长趋势。",
       "policies": [
         {
           "standard": "IMO requirements",
           "status": "更新中",
-          "content": "国际海事组织（IMO）要求变化对船舶气体检测的影响，涉及船舶安全与气体探测设备合规性。"
+          "content": "国际海事组织（IMO）要求变化对船用气体检测提出新要求，推动船舶行业气体探测设备升级。"
         }
       ],
       "market_data": [
         {
           "value": "$3.78 billion",
-          "label": "全球气体传感器市场（2035年预测）"
-        },
-        {
-          "value": "2026-2035",
-          "label": "甲烷检测与监测市场规模、份额及增长预测期"
+          "label": "气体传感器行业2035年市场规模预测"
         }
       ],
       "products": [
@@ -34,16 +30,6 @@
           ]
         },
         {
-          "brand": "Uniphos Envirotronic",
-          "region": "国外",
-          "items": [
-            {
-              "text": "Uniphos Envirotronic Earns Forbes India DGEMS 2026 Recognition for Safety Innovation",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnZHMThpb1NhQzhhdjdxZVQzcmV6a2dwTXBadUtJRTFhTXlJejJhdFkwMlgwdU9QZF96VXV4T0k1QmFkeG5JVXV2ZzlMNGRmT1VMdmlmdVBoOUw0WFZ3MjNBbUNGTWx3RUY4Z2RCV0Vub3AyYWpFa1RrZVFxek9pU3dfa0VKNk00R3BvRTAyZ1pUSXMzN2l4emhoVWRqOFRYYzhWZXgwaW82cnhQcHI4MUpLZ1U5LXc5RkhqUlROYVVWZw?oc=5"
-            }
-          ]
-        },
-        {
           "brand": "Consilium Safety Group",
           "region": "国外",
           "items": [
@@ -54,20 +40,12 @@
           ]
         },
         {
-          "brand": "未指明品牌",
+          "brand": "LIFECOM",
           "region": "国外",
           "items": [
             {
-              "text": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
-            },
-            {
-              "text": "Local business takes gas detection technology directly to frontline workers",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGJ3UGVGbHRmQmRHSHVEWUU3bmprNngxNHdXSi1jVVpPazJQUi1lcWx3dTE2YnBiV1RWcjRXWEJXbEhoR2tnajd6TTBZT0lYUmZGblA1bjhMS3ZjTTl3VVU2QmpfV0I1VnNIQkxackxzb3VrZm4zejVJdlNUckY5OXFLR05vMjV6X1NFekZDQXJvdU9qUC1hekg3QUlnVGtVQnZ6VjNBd1NnQkJibUN0VUktLV95b3QwQVJrU3FnNkc?oc=5"
-            },
-            {
-              "text": "Company carries out a nationwide gas safety demonstration tour",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTEdWX096Qm16Z2NSREVuUVU1OW5SWFp4d3NYZ1MyZFhVY05tdmxuZG1lOUFDdjNGRGZ3TDhGRmFWa3RxQVFXOXpSSXVqV0NwckFaTmhIU2hONy10Y2RNbG1vUEE4aW52cmtyUzU2eTF1MDIyOEtqZktPTXBIYlUtYzVWOVQzMEtOc0luSXdzNktYV3JHSUlnTExwb0REbG15RWstbzVwWFZTakNaU2ZFSHhEbk1Kdw?oc=5"
+              "text": "LIFECOM - Industrial Breathing Air Support",
+              "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Hc0gtTzJlTWdmTmVZbUswRV9KQVhGcjk0allwcExCanBxa25SVDFpVkF5UVVPOHpVaHE1Q2JteHo?oc=5"
             }
           ]
         }
@@ -75,7 +53,7 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "FLIR将在IMC 2026展示监测解决方案，火焰探测领域持续创新。",
+      "market_overview": "火焰探测领域，FLIR等企业将在IMC 2026展示监测解决方案，行业关注多光谱与智能监测技术发展。",
       "policies": [],
       "market_data": [],
       "products": [
@@ -99,8 +77,8 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "美国电池储能装机五年增长逾17倍至56.6吉瓦",
-            "海南倍特药业3MW/6MWh储能项目落地投运"
+            "美国电池储能装机五年增长逾17倍至56.6吉瓦，储能安全监测需求随之提升。",
+            "海南倍特药业3MW/6MWh储能项目落地投运，工商业储能应用加速。"
           ]
         },
         {
@@ -108,8 +86,8 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "Honeywell与宾汉姆顿大学合作开展数据中心相关研究",
-            "数据中心网络安全需涵盖运营技术（OT）"
+            "Honeywell与宾汉姆顿大学合作开展数据中心相关研究，关注运营技术（OT）网络安全。",
+            "数据中心 cybersecurity 需涵盖OT，气体与火焰探测作为OT安全组成部分受重视。"
           ]
         },
         {
@@ -117,8 +95,8 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO要求变化对船舶气体检测的影响",
-            "Consilium Safety Group提供火焰与气体探测解决方案"
+            "IMO要求变化推动船用气体检测升级，船舶行业需适应新规。",
+            "船用气体检测市场关注合规性与可靠性。"
           ]
         },
         {
@@ -126,54 +104,30 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "苏州工业园区蝉联“全国MEMS传感器十大园区”榜首",
-            "2026传感器大会在郑州开幕，聚焦传感器产业创新"
+            "苏州工业园区蝉联“全国MEMS传感器十大园区”榜首，半导体传感器产业集聚效应显著。",
+            "MEMS传感器在气体探测等领域的应用持续拓展。"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场预计2035年达37.8亿美元；甲烷检测与监测市场、氨传感器市场（澳大利亚）、法国甲烷变送器市场等细分领域均有增长预测；膜分离技术用于丙烯回收和碳捕集取得进展。",
+      "market_overview": "气体传感器市场预计2035年达37.8亿美元，氨气传感器、膜分离技术等细分领域增长；MEMS传感器园区发展迅速，材料研究受关注。",
       "policies": [],
       "market_data": [
         {
           "value": "$3.78 billion",
-          "label": "气体传感器市场（2035年）"
-        },
-        {
-          "value": "2026-2035",
-          "label": "甲烷检测与监测市场预测期"
+          "label": "气体传感器行业2035年市场规模"
         }
       ],
       "products": [
         {
-          "brand": "未指明品牌",
+          "brand": "Honeywell",
           "region": "国外",
           "items": [
             {
-              "text": "Gas Sensor Market worth $3.78 billion by 2035 - Exclusive Report by MarketsandMarkets™",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUEpfQVlubERiQ0RaVHNoZ3o4YVdqN3Z0QU11OFpmdWRCVDBmeVhfNFBvQl9aRUo1eEc5b20yT2dIN183eUZ0TDQtbFAzZmRDYXRqMzFrMXJWQ3lMaFREZVppU2hTLThGT0xsdEtVbGw3azN0MjRaMmxOSXFJc20tUV8tOXdrSlFyWWtHbENNOGlra09fdFRZMHRiLTdBQ3pHQU1yaTdldFVhVlVQNUFCSEpLZkhPN2d5cFNNVFpwalVQYThsVE4ycENYQ0ZHa3Z6R2xYa1dtSQ?oc=5"
-            },
-            {
-              "text": "Gas Sensor Industry worth $3.78 billion by 2035 - MarketsandMarkets",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xR1ZqcUtBV1FfTTVrbE1Kd01wWEpWY1JNMWpHUTdJUFhhWlpaQnFUMnk5emFyT2lLWjhPSmJlN2d0RWhncjlfNlJ0NlhvTWN5UnUzNmRtbGdrRU52bUw5cWJHa0E4Wk9jR2hfQThkMA?oc=5"
-            },
-            {
-              "text": "Methane Detection and Monitoring Market Size, Share & Growth, 2026-2035",
-              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGVqQnV5aUJhZk4xSk93OGZ2SGwzakpySUtEbzFtbVhUcVJmbW12WDNlcDFCaFhNUXJHTUdlVjg4b0VDbTJTbERaaGJEN21CWHdvcVFWeWxwb0tFeFlrYUhJT2RWWVdTYlFwa3BzTmhjczJwRDNrTnQtdDZsYmY2NFRTOW11VkU?oc=5"
-            },
-            {
-              "text": "Ammonia Sensors Market in Australia: Size, Trends and Forecast to 2035",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOW9aaGFaRFdOaWZyb2RNeUZDLU9LRWZoTDZ1emI0b0gzRENZSG1JanMzUEQtZ0t4emFuamUwSndoamc1WTlzTTJIV1dWd2Z0YkJtQ0xUNDdZVlJRY1ZEd1dCaDR1RFlKb3ppLW1Sd2k3ZU5ZTzVGTkdKV3BIV0FBbWpzVzRKUUt2UmQ2TGtBcmJlaVN2Rk5XZ19iQzJ6RG1xa0thUUVrS0sxUQ?oc=5"
-            },
-            {
-              "text": "Methane Transmitters Market in France: Size, Trends and Forecast to 2035",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYnJnOFNxeUQxWTRES3dDRjBZSVFZZXpCcjU0cjNmU0ZZWXV4LWdwenY5MU1sLTJWNXpXbXpTeEdpUVdFUnhVTGZEc2l4MVdnVFJYUHhZQjFINFJCVktGcklPNktPNzZuUDA0Y3ZOOFlvMmlyOWdRTHV6aHdpeV9wMnpEZ2pUbHJKVlhaeF9ZM0tOYlpTeVAzTjRCMVNzZlIwbVV3eE0zeTQ5Y0d1?oc=5"
-            },
-            {
-              "text": "Gas Detection Spare Parts Market in Italy: Size, Trends and Forecast to 2035",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWnctVnd4MkRwcTRGN3paaGFqNjgzYUdrSnE4Z044amktekRmRVhxa01JUm9NYnpkUmlGbk5CWU5SVC1iU2kxSjlneUpKRzdWRElkVC0xMTdlbkdickc2Z2FfVkZQa3lCLUNXajhUaW9QNGI2aE1MVmhHOHd5RHAzem8tVlpzQ3NyWExwdVh2ZTFoSzVMbGVhcWljdXo3cTY0VkVvdXhNeEo0aDZrSzZxMUJB?oc=5"
+              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
             }
           ]
         }
