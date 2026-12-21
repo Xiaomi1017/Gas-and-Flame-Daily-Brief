@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-22",
+  "daily_summary": "气体探测市场增长强劲，海上气体检测系统市场预计达39.4亿美元，气体传感器行业2035年将达37.8亿美元；火焰探测领域FLIR将展示监测方案；垂直领域储能、数据中心、船舶、半导体均有新动态；气体及火焰传感器方面，MSA获最大ALTAIR io 6合同，新型气体探测器支持热插拔。",
+  "categories": [
+    {
+      "name": "气体探测",
+      "market_overview": "气体探测市场持续增长，海上气体检测系统市场预计达39.4亿美元，气体传感器行业2035年将达37.8亿美元。新型气体探测器支持热插拔、降低总拥有成本，并通过App进行指尖管理。IMO要求变化影响船舶气体检测。",
+      "policies": [],
+      "market_data": [
+        {
+          "value": "3.78 billion",
+          "label": "Gas Sensor Industry worth by 2035"
+        },
+        {
+          "value": "3,943.1",
+          "label": "Offshore Gas Detection System Market to Reach USD (million)"
+        }
+      ],
+      "products": [
+        {
+          "brand": "MSA",
+          "region": "国外",
+          "items": [
+            {
+              "text": "MSA, \"largest ALTAIR io 6 contract to date\"",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWJ5WGtOTnU2Xy1QUURJUlB0M28wT20wTmQ0Z2VqNFJIYURIeDFKb1BXZWZ2TndZWEtyaTQxYUI5RkY4WGN0UUxOdzI2ekJnUUdCS0FwbU1uYktOcVpXejhDUFNES0FJWElsc29aV2EtdjlUUTlrWXVYVzkwSkdtM0ZiOGk5THQwbzFFSFY1UHpaMEw3YWM5LVd6UXU4U2hq?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Consilium Safety Group",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Consilium Safety Group - Fire and Gas Detection",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1meXF6VGEyaXNzMjZlTlJmZkQwNmxzU0U1VUw4RDFLcmRiREZ1c25DdUhobDFZTWxHVEpURFpHSTZFU3RNZWFpYncyTWlaVTl6R1ZzSA?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "LIFECOM",
+          "region": "国外",
+          "items": [
+            {
+              "text": "LIFECOM - Industrial Breathing Air Support",
+              "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Hc0gtTzJlTWdmTmVZbUswRV9KQVhGcjk0allwcExCanBxa25SVDFpVkF5UVVPOHpVaHE1Q2JteHo?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "火焰探测",
+      "market_overview": "FLIR将在IMC 2026展示监测解决方案，火焰探测领域持续创新。",
+      "policies": [],
+      "market_data": [],
+      "products": [
+        {
+          "brand": "FLIR",
+          "region": "国外",
+          "items": [
+            {
+              "text": "FLIR to showcase monitoring solutions at IMC 2026",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "垂直领域",
+      "segments": [
+        {
+          "title": "储能行业",
+          "icon": "🔋",
+          "color": "green",
+          "points": [
+            "海南倍特药业3MW/6MWh储能项目落地投运"
+          ]
+        },
+        {
+          "title": "数据中心",
+          "icon": "🖥️",
+          "color": "orange",
+          "points": [
+            "Why data center cybersecurity must include operational technology (OT) - Honeywell"
+          ]
+        },
+        {
+          "title": "船舶行业",
+          "icon": "🚢",
+          "color": "blue",
+          "points": [
+            "What changing IMO requirements mean for marine gas detection"
+          ]
+        },
+        {
+          "title": "半导体行业",
+          "icon": "💻",
+          "color": "purple",
+          "points": [
+            "三星投超20万亿韩元建HBM4E产线，多家A股公司受益半导体产业链"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "气体及火焰传感器",
+      "market_overview": "气体传感器市场增长，氨传感器市场在英国和意大利有预测，新型气体探测器支持热插拔和App管理。",
+      "policies": [],
+      "market_data": [
+        {
+          "value": "3.78 billion",
+          "label": "Gas Sensor Industry worth by 2035"
+        }
+      ],
+      "products": [
+        {
+          "brand": "MSA",
+          "region": "国外",
+          "items": [
+            {
+              "text": "MSA, \"largest ALTAIR io 6 contract to date\"",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWJ5WGtOTnU2Xy1QUURJUlB0M28wT20wTmQ0Z2VqNFJIYURIeDFKb1BXZWZ2TndZWEtyaTQxYUI5RkY4WGN0UUxOdzI2ekJnUUdCS0FwbU1uYktOcVpXejhDUFNES0FJWElsc29aV2EtdjlUUTlrWXVYVzkwSkdtM0ZiOGk5THQwbzFFSFY1UHpaMEw3YWM5LVd6UXU4U2hq?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Consilium Safety Group",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Consilium Safety Group - Fire and Gas Detection",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1meXF6VGEyaXNzMjZlTlJmZkQwNmxzU0U1VUw4RDFLcmRiREZ1c25DdUhobDFZTWxHVEpURFpHSTZFU3RNZWFpYncyTWlaVTl6R1ZzSA?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "LIFECOM",
+          "region": "国外",
+          "items": [
+            {
+              "text": "LIFECOM - Industrial Breathing Air Support",
+              "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Hc0gtTzJlTWdmTmVZbUswRV9KQVhGcjk0allwcExCanBxa25SVDFpVkF5UVVPOHpVaHE1Q2JteHo?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
