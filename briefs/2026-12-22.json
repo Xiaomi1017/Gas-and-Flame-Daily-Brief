@@ -1,21 +1,15 @@
 {
   "date": "2026-12-22",
-  "daily_summary": "全球气体探测市场持续增长，传感器技术向智能化、低TCO演进；IMO新规推动船舶气体检测升级；储能、数据中心、半导体等领域安全需求凸显。",
+  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，IMO新规推动船舶气体检测升级，储能、数据中心、半导体等领域动态活跃。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "气体探测市场保持增长态势，预计2035年气体传感器市场规模达37.8亿美元。新一代气体探测器强调热插拔、低总拥有成本（TCO）和App管理。船舶行业受IMO新规影响，气体检测要求升级。意大利气体检测备件市场也有望增长。",
-      "policies": [
-        {
-          "standard": "IMO requirements",
-          "status": "更新中",
-          "content": "国际海事组织（IMO）对船舶气体检测提出新要求，影响船用气体检测设备的设计与部署。"
-        }
-      ],
+      "market_overview": "气体探测行业持续增长，工业安全与环保需求驱动，新一代探测器强调热插拔与低总拥有成本，船舶领域受IMO新规影响。",
+      "policies": [],
       "market_data": [
         {
           "value": "$3.78 billion",
-          "label": "气体传感器行业市场规模（2035年预测）"
+          "label": "Gas Sensor Industry worth by 2035"
         }
       ],
       "products": [
@@ -67,7 +61,7 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "火焰探测领域，FLIR将在IMC 2026展示监测解决方案，同时烟雾探测器消费级产品评测受到关注。",
+      "market_overview": "火焰探测领域关注烟雾报警器质量与反假冒，以及新型监测解决方案展示。",
       "policies": [],
       "market_data": [],
       "products": [
@@ -87,7 +81,11 @@
           "items": [
             {
               "text": "The Best Smoke Detectors of 2026, Tested and Reviewed",
-              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RVlRwMlZHTnlPMmtzdC02ZUIwN3FJNHh5Tlhzci1yYW1mai1EaFZpcWpyWkxSWWhaNEc4RUVSMjYyOFlNTmFSTVJuUEV5NkttNmcwejhFZ3J6cHhKM05zR"
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RVlRwMlZHTnlPMmtzdC02ZUIwN3FJNHh5Tlhzci1yYW1mai1EaFZpcWpyWkxSWWhaNEc4RUVSMjYyOFlNTmFSTVJuUEV5NkttNmcwejhFZ3J6cHhKM05zR255NA?oc=5"
+            },
+            {
+              "text": "A New Warning About Counterfeit Smoke Alarms",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN2hXN1VSYkNMaDNYTU9lUkVGQU9XMjhtYTlsYk9pTkdadzRldnF6bXJl"
             }
           ]
         }
@@ -101,7 +99,7 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "海南倍特药业3MW/6MWh储能项目落地投运，储能应用场景扩展至医药行业。"
+            "海南倍特药业3MW/6MWh储能项目落地投运"
           ]
         },
         {
@@ -109,7 +107,7 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "Honeywell强调数据中心网络安全需涵盖运营技术（OT），保障关键基础设施安全。"
+            "Honeywell强调数据中心网络安全需涵盖运营技术（OT）"
           ]
         },
         {
@@ -117,7 +115,7 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO新规变化对船用气体检测提出新要求，推动船舶安全设备升级。"
+            "IMO新规变化对船舶气体检测的影响"
           ]
         },
         {
@@ -125,47 +123,37 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "三星投超20万亿韩元建HBM4E产线，带动半导体产业链发展，相关气体检测需求有望增长。"
+            "三星投超20万亿韩元建HBM4E产线，多家A股公司受益半导体产业链"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场预计2035年达37.8亿美元。传感器技术跨界应用增多，如上海智位机器人Gravity传感器部署于月球模拟设施。MEMS传感器园区竞争激烈，苏州工业园区蝉联榜首。膜技术研究取得进展，包括金属介导的膜张力传感器和聚合物膜反应器提升CO2制甲醇产率74%。",
+      "market_overview": "气体传感器市场预计2035年达37.8亿美元，氨传感器在意大利市场受关注，空气质量监测系统市场报告发布。",
       "policies": [],
       "market_data": [
         {
           "value": "$3.78 billion",
-          "label": "气体传感器行业市场规模（2035年预测）"
+          "label": "Gas Sensor Industry worth by 2035"
         }
       ],
       "products": [
-        {
-          "brand": "上海智位机器人",
-          "region": "国内",
-          "items": [
-            {
-              "text": "上海智位机器人 Gravity 传感器部署于 ESA 与 DLR 联合建设的 LUNA 月球模拟设施",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uV1V4MmNOZ203cUlpcEZMY1JHVW9KcGVONWZqdnFUanlEaWlqVWhMd2dPVHdkN19GTG4zbXljX2NQekk1T0M4QThIZlhpZ1FTWXc?oc=5"
-            }
-          ]
-        },
         {
           "brand": "未指明品牌",
           "region": "国外",
           "items": [
             {
-              "text": "Convergent evolution of a metal-mediated membrane tension sensor",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MbjdiaWNheFFTYlB2ajFiMGVTeDYyZTItV1hqS0xpVEgyeHg0UkNoOTlTemZNLV9FU3NvZmlLNkFjWWNKRDNOeUUxTnMwMFd1eUtaaER6Zi1LbXJZVXRB?oc=5"
+              "text": "Gas Sensor Industry worth $3.78 billion by 2035",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xR1ZqcUtBV1FfTTVrbE1Kd01wWEpWY1JNMWpHUTdJUFhhWlpaQnFUMnk5emFyT2lLWjhPSmJlN2d0RWhncjlfNlJ0NlhvTWN5UnUzNmRtbGdrRU52bUw5cWJHa0E4Wk9jR2hfQThkMA?oc=5"
             },
             {
-              "text": "Polymeric Membrane Reactor Boosts CO2-To-Methanol Productivity By 74%",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xcHRvUFY5ZHlCX1BabEtzLXNuLXROVEVmWVA5Z05jWWtjc1VIdUgwWks5UzEzZ2VkUFFNNlFUSUJPbnVpc3NGVnVBOWY2TG51M0M3Nkdn?oc=5"
+              "text": "Ammonia Sensors Market in Italy: Size, Trends and Forecast to 2035",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUVQbHU1dWpRTXNkdUdKSGNzajlJd3lVQ21CZWVWUkpYbmpZdmxkMHg2eWRncDk2OXBUUGhraU04eVEzZ0xTalRRSm5vNnVuNDlIOE1vVE9yNWFQa3lvSTFnVzhOUF92bnBCUHQ3bWNYeTl4SGppNVpPajhoSlpZbGF4Zk5iUkRVckU0VlZUVGg1U2hkZWxNdkNsYkNlaDdkTERvdA?oc=5"
             },
             {
-              "text": "Membrane-based gas separation demonstrated for propylene recovery and carbon capture",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc3lrZ2hQVml6azdtOWhaYmZSWW9aNWpBMGxxbmZSRHgxNXFDczh1QUV0TnN0N19LUmlBT0JRRG5QRnRDck8tNEVsRkFuNi1mLVRoUlNpTGlDb09ySjVzcFNsUWVFR01fZzZ1OXoxbm9UZzliUjFYRFRoQnlRVHNXTWlqREsxT2lwMV9VbURBaFEwbUZhdWgtamxvTVVZQk14QlJaa2RMRjI2VHVtSXJaTTNPd2xSdw?oc=5"
+              "text": "Air Quality Monitoring System Market Report 2026-2031, By Product, Pollutant, and Geo",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNmVzV0dCb1gzU1MxV3VwTE9weTlMTlFMU09Ed1hXa3M3Sms1aDZBRWx0enlKVjh5Mzl1RThRQmNPZ2pTRWs3Zl9EM3ltaEJFeGlIdWNhNVVtTVNvZEgyYzQxMm5uQ3Itd2s2V1RhZTBBM0ZYU1VvM1pvVllJQlNERlNpcnhPZThMOHcxZEwwMmpXYnc2UWVjVG1FTWxqZWVFMU05RzJR?oc=5"
             }
           ]
         }
