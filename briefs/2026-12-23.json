@@ -1,15 +1,21 @@
 {
   "date": "2026-12-23",
-  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，IMO新规推动船舶气体检测升级，数据中心OT安全与储能项目持续落地。",
+  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，IMO新规推动船舶气体检测升级，MSA获最大ALTAIR io 6合同，储能、数据中心、船舶、半导体等领域安全监测需求持续增长。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "气体探测行业保持增长态势，工业安全与海事合规需求驱动技术迭代，新一代气体探测器强调热插拔与低总拥有成本。",
-      "policies": [],
+      "market_overview": "气体探测市场持续增长，工业安全、环境监测和能源转型驱动需求。IMO新规对船舶气体检测提出更高要求，新一代气体探测器具备热插拔、低总拥有成本等特性。",
+      "policies": [
+        {
+          "standard": "IMO requirements",
+          "status": "更新中",
+          "content": "国际海事组织（IMO）对船舶气体检测的要求发生变化，影响船用气体检测设备的设计与部署。"
+        }
+      ],
       "market_data": [
         {
           "value": "$3.78 billion",
-          "label": "Gas Sensor Industry worth by 2035"
+          "label": "气体传感器行业2035年市场规模预测"
         }
       ],
       "products": [
@@ -52,12 +58,26 @@
               "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Hc0gtTzJlTWdmTmVZbUswRV9KQVhGcjk0allwcExCanBxa25SVDFpVkF5UVVPOHpVaHE1Q2JteHo?oc=5"
             }
           ]
+        },
+        {
+          "brand": "未指明品牌",
+          "region": "国外",
+          "items": [
+            {
+              "text": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
+            },
+            {
+              "text": "Local business takes gas detection technology directly to frontline workers",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGJ3UGVGbHRmQmRHSHVEWUU3bmprNngxNHdXSi1jVVpPazJQUi1lcWx3dTE2YnBiV1RWcjRXWEJXbEhoR2tnajd6TTBZT0lYUmZGblA1bjhMS3ZjTTl3VVU2QmpfV0I1VnNIQkxackxzb3VrZm4zejVJdlNUckY5OXFLR05vMjV6X1NFekZDQXJvdU9qUC1hekg3QUlnVGtVQnZ6VjNBd1NnQkJibUN0VUktLV95b3QwQVJrU3FnNkc?oc=5"
+            }
+          ]
         }
       ]
     },
     {
       "name": "火焰探测",
-      "market_overview": "火焰探测领域关注烟雾报警器质量与野火监测技术，假冒烟雾报警器警示引发行业关注。",
+      "market_overview": "火焰探测领域新闻较少，主要涉及红外热成像和火气检测系统。",
       "policies": [],
       "market_data": [],
       "products": [
@@ -85,7 +105,7 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "海南倍特药业3MW/6MWh储能项目落地投运"
+            "海南倍特药业3MW/6MWh储能项目落地投运，储能安全监测需求持续释放。"
           ]
         },
         {
@@ -93,7 +113,7 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "Honeywell强调数据中心网络安全必须涵盖运营技术（OT）"
+            "Honeywell强调数据中心网络安全需涵盖运营技术（OT），气体与火焰探测作为OT安全组成部分受关注。"
           ]
         },
         {
@@ -101,8 +121,8 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO新规变化对船舶气体检测提出新要求",
-            "印度BPCL推进维津詹姆港LNG船对船加注项目"
+            "IMO requirements changing, impacting marine gas detection design and deployment.",
+            "印度BPCL推进维津詹姆港LNG船对船加注项目，LNG加注安全监测需求增加。"
           ]
         },
         {
@@ -110,19 +130,19 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "韩国纳米技术院公布京畿道量子-半导体融合项目成果"
+            "韩国纳米技术院公布京畿道“量子-半导体融合项目”成果，半导体制造环境安全监测需求稳定。"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场预计2035年达37.8亿美元，空气质量监测系统市场报告覆盖2026-2031年，膜分离技术取得进展。",
+      "market_overview": "气体传感器市场预计2035年达37.8亿美元，空气质量管理、氢气监测、膜分离技术等成为热点。",
       "policies": [],
       "market_data": [
         {
           "value": "$3.78 billion",
-          "label": "Gas Sensor Industry worth by 2035"
+          "label": "气体传感器行业2035年市场规模"
         }
       ],
       "products": [
@@ -133,6 +153,32 @@
             {
               "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
               "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "未指明品牌",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Gas Sensor Industry worth $3.78 billion by 2035",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xR1ZqcUtBV1FfTTVrbE1Kd01wWEpWY1JNMWpHUTdJUFhhWlpaQnFUMnk5emFyT2lLWjhPSmJlN2d0RWhncjlfNlJ0NlhvTWN5UnUzNmRtbGdrRU52bUw5cWJHa0E4Wk9jR2hfQThkMA?oc=5"
+            },
+            {
+              "text": "Air Quality Monitoring System Market Report 2026-2031, By Product, Pollutant, and Geo",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNmVzV0dCb1gzU1MxV3VwTE9weTlMTlFMU09Ed1hXa3M3Sms1aDZBRWx0enlKVjh5Mzl1RThRQmNPZ2pTRWs3Zl9EM3ltaEJFeGlIdWNhNVVtTVNvZEgyYzQxMm5uQ3Itd2s2V1RhZTBBM0ZYU1VvM1pvVllJQlNERlNpcnhPZThMOHcxZEwwMmpXYnc2UWVjVG1FTWxqZWVFMU05RzJR?oc=5"
+            },
+            {
+              "text": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2pYN0NWOTh4djBwTXRheEVTdmR6dE9XNHZUWXBTTHg1N1U4eVVLaDVTbnRoc3AwRXp3bnVQbFl1MThtYXhkSnJmemg5Y05BZldUc2JmUVMxTkhWRjNwdzZ5eGRjdkhrOW80Ym8tbWRxc1UyMi1JbWd6dDRYdVNTMExkc1JjQ2xCREJUSVhnejRKanZQN09ONVo4bmo0bWNRV0QtVEZBbVBWdFFGdjZSbmVzYWhkczNR?oc=5"
+            },
+            {
+              "text": "Polymeric Membrane Reactor Boosts CO2-To-Methanol Productivity By 74%",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xcHRvUFY5ZHlCX1BabEtzLXNuLXROVEVmWVA5Z05jWWtjc1VIdUgwWks5UzEzZ2VkUFFNNlFUSUJPbnVpc3NGVnVBOWY2TG51M0M3Nkdn?oc=5"
+            },
+            {
+              "text": "Membrane-based gas separation demonstrated for propylene recovery and carbon capture",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazdoQlFwVjEzM1E3T09hNEJxSWRBM1NxOWRoRHZldVJscEVVcHpLX0JYeGY0YVhpcDYxTGx4blk2NjEtcDhpeUptQUpYN0lHMm9qX05YU0pIQ29WOTdORFR2UllIUXRkdWpINTRLMG9Za3J5YlVpWEdhdTVET3l5aFB1ZXNET1VBbnNHTTN5djEzaWRiUnMwMGxWVjlENjh5Z3ZuN1RYaTRNcEJ5MEw0MnYzeTNmWHJVX05mZnZoaWlCSklPMEE?oc=5"
             }
           ]
         }
