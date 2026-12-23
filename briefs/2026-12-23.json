@@ -1,10 +1,10 @@
 {
   "date": "2026-12-23",
-  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，IMO新规推动船舶气体检测升级，数据中心OT安全与沼气提纯技术受关注。",
+  "daily_summary": "气体传感器市场预计2035年达37.8亿美元，IMO新规推动船舶气体检测升级，数据中心OT安全与储能项目持续落地。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "气体探测行业持续增长，工业安全与环保需求驱动技术创新，新一代探测器强调热插拔、低总拥有成本与App管理。",
+      "market_overview": "气体探测行业保持增长态势，工业安全与海事合规需求驱动技术迭代，新一代气体探测器强调热插拔与低总拥有成本。",
       "policies": [],
       "market_data": [
         {
@@ -20,6 +20,16 @@
             {
               "text": "MSA, \"largest ALTAIR io 6 contract to date\"",
               "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWJ5WGtOTnU2Xy1QUURJUlB0M28wT20wTmQ0Z2VqNFJIYURIeDFKb1BXZWZ2TndZWEtyaTQxYUI5RkY4WGN0UUxOdzI2ekJnUUdCS0FwbU1uYktOcVpXejhDUFNES0FJWElsc29aV2EtdjlUUTlrWXVYVzkwSkdtM0ZiOGk5THQwbzFFSFY1UHpaMEw3YWM5LVd6UXU4U2hq?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Uniphos Envirotronic",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Uniphos Envirotronic Earns Forbes India DGEMS 2026 Recognition for Safety Innovation",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnZHMThpb1NhQzhhdjdxZVQzcmV6a2dwTXBadUtJRTFhTXlJejJhdFkwMlgwdU9QZF96VXV4T0k1QmFkeG5JVXV2ZzlMNGRmT1VMdmlmdVBoOUw0WFZ3MjNBbUNGTWx3RUY4Z2RCV0Vub3AyYWpFa1RrZVFxek9pU3dfa0VKNk00R3BvRTAyZ1pUSXMzN2l4emhoVWRqOFRYYzhWZXgwaW82cnhQcHI4MUpLZ1U5LXc5RkhqUlROYVVWZw?oc=5"
             }
           ]
         },
@@ -42,40 +52,26 @@
               "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Hc0gtTzJlTWdmTmVZbUswRV9KQVhGcjk0allwcExCanBxa25SVDFpVkF5UVVPOHpVaHE1Q2JteHo?oc=5"
             }
           ]
-        },
-        {
-          "brand": "未指明品牌",
-          "region": "国外",
-          "items": [
-            {
-              "text": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
-            },
-            {
-              "text": "Local business takes gas detection technology directly to frontline workers",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGJ3UGVGbHRmQmRHSHVEWUU3bmprNngxNHdXSi1jVVpPazJQUi1lcWx3dTE2YnBiV1RWcjRXWEJXbEhoR2tnajd6TTBZT0lYUmZGblA1bjhMS3ZjTTl3VVU2QmpfV0I1VnNIQkxackxzb3VrZm4zejVJdlNUckY5OXFLR05vMjV6X1NFekZDQXJvdU9qUC1hekg3QUlnVGtVQnZ6VjNBd1NnQkJibUN0VUktLV95b3QwQVJrU3FnNkc?oc=5"
-            }
-          ]
         }
       ]
     },
     {
       "name": "火焰探测",
-      "market_overview": "火焰探测领域关注烟雾探测器评测与 wildfire 监测技术，摄像头等 allied technologies 应用扩展。",
+      "market_overview": "火焰探测领域关注烟雾报警器质量与野火监测技术，假冒烟雾报警器警示引发行业关注。",
       "policies": [],
       "market_data": [],
       "products": [
         {
-          "brand": "未指明品牌",
+          "brand": "Teledyne FLIR",
           "region": "国外",
           "items": [
             {
-              "text": "The Best Smoke Detectors of 2026, Tested and Reviewed",
-              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RVlRwMlZHTnlPMmtzdC02ZUIwN3FJNHh5Tlhzci1yYW1mai1EaFZpcWpyWkxSWWhaNEc4RUVSMjYyOFlNTmFSTVJuUEV5NkttNmcwejhFZ3J6cHhKM05zR255NA?oc=5"
+              "text": "FLIR to Showcase Connected Condition Monitoring Solutions at IMC 2026",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLTlObVkxVVN5SFZjRkxxa3BVWGJCdHJuaUl2MTZBamowbnJGYlh6SS1USGlLclZSd004V0tEa2ExTUUxOEUxaVZPekZrbk1OMkJhaDNYWnM3ejN5MkhsSzNJTzFLbjNxTW10TVhjajhNR0JRZHROZy13REU0bVlUWGl4LUY4STdkS2FlMFY2YlFYcUpreVhNRE1rLWpxTFJJLWZMUC1kQy15UE80OGkxM3otd0p4R0NrQk0wVW43MGtYU0VQU1NTeXB0NjJLQQ?oc=5"
             },
             {
-              "text": "Using cameras and allied technologies",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEUVRzQ1ZkNm9GczFYbG9rWnFvM0V2bjBHQmZDNEtVSmdVMGlqam1YMzBHZEFOcHl4QjR2ZC1BSXBLTl9lb0xSZkVJOWJBY2FaSmk5U09nRC1WZ3NzeWlZejdUczlzVFlIQnVYcDZVSDQwZw?oc=5"
+              "text": "FLIR to showcase monitoring solutions at IMC 2026",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
             }
           ]
         }
@@ -89,8 +85,7 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "印度提出120亿卢比绿氢生产激励方案，推动储能与氢能发展。",
-            "印度首列氢动力列车推进绿色铁路移动，促进储能技术应用。"
+            "海南倍特药业3MW/6MWh储能项目落地投运"
           ]
         },
         {
@@ -98,7 +93,7 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "Honeywell强调数据中心网络安全必须包括运营技术（OT），提升气体探测与安全系统集成需求。"
+            "Honeywell强调数据中心网络安全必须涵盖运营技术（OT）"
           ]
         },
         {
@@ -106,8 +101,8 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO新规变化影响船舶气体检测要求，推动船用气体探测技术升级。",
-            "印度BPCL推进维津詹姆港LNG船对船加注项目，带动船舶气体监测需求。"
+            "IMO新规变化对船舶气体检测提出新要求",
+            "印度BPCL推进维津詹姆港LNG船对船加注项目"
           ]
         },
         {
@@ -115,14 +110,14 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "膜基气体分离技术演示用于丙烯回收和碳捕集，可能影响半导体行业气体处理。"
+            "韩国纳米技术院公布京畿道量子-半导体融合项目成果"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场预计2035年达37.8亿美元，氨传感器在意大利市场受关注，空气质量监测系统市场报告发布。",
+      "market_overview": "气体传感器市场预计2035年达37.8亿美元，空气质量监测系统市场报告覆盖2026-2031年，膜分离技术取得进展。",
       "policies": [],
       "market_data": [
         {
@@ -138,34 +133,6 @@
             {
               "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
               "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "Teledyne FLIR",
-          "region": "国外",
-          "items": [
-            {
-              "text": "FLIR to Showcase Connected Condition Monitoring Solutions at IMC 2026",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLTlObVkxVVN5SFZjRkxxa3BVWGJCdHJuaUl2MTZBamowbnJGYlh6SS1USGlLclZSd004V0tEa2ExTUUxOEUxaVZPekZrbk1OMkJhaDNYWnM3ejN5MkhsSzNJTzFLbjNxTW10TVhjajhNR0JRZHROZy13REU0bVlUWGl4LUY4STdkS2FlMFY2YlFYcUpreVhNRE1rLWpxTFJJLWZMUC1kQy15UE80OGkxM3otd0p4R0NrQk0wVW43MGtYU0VQU1NTeXB0NjJLQQ?oc=5"
-            },
-            {
-              "text": "FLIR to showcase monitoring solutions at IMC 2026",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "未指明品牌",
-          "region": "国外",
-          "items": [
-            {
-              "text": "Ammonia Sensors Market in Italy: Size, Trends and Forecast to 2035",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUVQbHU1dWpRTXNkdUdKSGNzajlJd3lVQ21CZWVWUkpYbmpZdmxkMHg2eWRncDk2OXBUUGhraU04eVEzZ0xTalRRSm5vNnVuNDlIOE1vVE9yNWFQa3lvSTFnVzhOUF92bnBCUHQ3bWNYeTl4SGppNVpPajhoSlpZbGF4Zk5iUkRVckU0VlZUVGg1U2hkZWxNdkNsYkNlaDdkTERvdA?oc=5"
-            },
-            {
-              "text": "Air Quality Monitoring System Market Report 2026-2031, By Product, Pollutant, and Geo",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNmVzV0dCb1gzU1MxV3VwTE9weTlMTlFMU09Ed1hXa3M3Sms1aDZBRWx0enlKVjh5Mzl1RThRQmNPZ2pTRWs3Zl9EM3ltaEJFeGlIdWNhNVVtTVNvZEgyYzQxMm5uQ3Itd2s2V1RhZTBBM0ZYU1VvM1pvVllJQlNERlNpcnhPZThMOHcxZEwwMmpXYnc2UWVjVG1FTWxqZWVFMU05RzJR?oc=5"
             }
           ]
         }
