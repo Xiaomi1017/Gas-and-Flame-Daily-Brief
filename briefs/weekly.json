@@ -1,6 +1,6 @@
 {
   "date": "本周要闻汇总",
-  "daily_summary": "全球能源转型加速，绿氢与天然气基建投资活跃；传感器与气体检测技术向智能化、互联化演进，大厂聚焦低碳与安全解决方案。",
+  "daily_summary": "本周能源转型与低碳技术投资活跃，印度、中东及欧洲推进多项绿氢、LNG及碳捕集项目；传感器与安全监测领域新品频发，大厂如霍尼韦尔、FLIR、MSA等加强AI与物联网布局；政策标准方面IMO气体检测新规受关注。",
   "categories": [
     {
       "name": "一、宏观趋势与政策风向",
@@ -15,7 +15,7 @@
             },
             {
               "headline": "What changing IMO requirements mean for marine gas detection",
-              "detail": "国际海事组织（IMO）新规对船舶气体检测提出更高要求，影响海洋安全设备市场。",
+              "detail": "国际海事组织（IMO）新规对船舶气体检测提出更高要求，影响海洋安全监测市场。",
               "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUh3RzB5MEhrQUlwOXpDODVzZ0NNX3l3N3R6eng2azVOUDlTTkJBYVJlYk1uRlBtczZFcHJPdWtfMjQ5R3NGVkQ4SlptbFNNMVJrbjZlamVHa1k3bElxck5DTzc4N0FuVlZ1dk16ZHNzWGQ3YXB4dktKMG02YmstM1h5UXVOSE1HdG9Ba0ZzLTlJMnc1RHRYdnU0RTRXNmFLTXdfd2x3?oc=5"
             }
           ]
@@ -24,24 +24,39 @@
           "title": "高潜领域掘金",
           "items": [
             {
-              "headline": "德国天然气市场运营商启动21.3吉瓦供气招标",
-              "detail": "德国启动大规模天然气供气招标，保障能源安全，推动市场多元化。",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iS2ZDZG50Uk5Yd0x4aE5wMzN2aE1yUDRQUlAyX1VsTFRNWUw3VWxfS0VEMnFNQ21rTU5IZmctSUtLYlJoeE1KYjJFYjlxMTViMXktRGpXZEI?oc=5"
-            },
-            {
               "headline": "印度BPCL推进维津詹姆港LNG船对船加注项目",
-              "detail": "BPCL在印度维津詹姆港推进LNG船对船加注，拓展液化天然气加注市场。",
+              "detail": "BPCL在印度维津詹姆港推进LNG船对船加注项目，拓展液化天然气加注业务。",
               "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EeWFiV1ljNkNTNFJSMy1DdXU5Z3c1eWc4V1lackl3cC14MDBKelZJeGYyTUI1U0tOb2dNVEpfWTV2MHcxdjJRekFJYXI0SWNwYUdkMFYxZy0?oc=5"
             },
             {
+              "headline": "阿曼马西拉石油尤姆纳油田新井投产",
+              "detail": "阿曼马西拉石油公司尤姆纳油田新井投产，提升油气产量。",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zV2YtNVBQSnVPTWprMkdHTzhKNFF3emhxanhjNWtRYzZWdnlHalNCU0tPR3dfeUwzcjVUNlJfT1ROZUQzc0YzYnVfQS10NUQ1bmgxeW1nbTY?oc=5"
+            },
+            {
+              "headline": "塔吉克斯坦古利斯坦变电站40兆伏安变压器投运",
+              "detail": "塔吉克斯坦古利斯坦变电站新变压器投运，增强区域电力供应能力。",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56ZWI0R3NvTFgybVd0cEJ0U2p0aW5aSFoycjhCVndBOTAyZURRYXVfZE5ZWVJldldaYTJGeEpjTUd6cy1QcmJ5V0VadXJtQ3FzQjVmTlBkYmQ?oc=5"
+            },
+            {
               "headline": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
-              "detail": "Reolum选择EH2在西班牙建设200兆瓦电解槽，推动绿氢产能扩张。",
+              "detail": "Reolum选择EH2在西班牙建设200兆瓦电解槽，推进绿氢生产。",
               "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2pYN0NWOTh4djBwTXRheEVTdmR6dE9XNHZUWXBTTHg1N1U4eVVLaDVTbnRoc3AwRXp3bnVQbFl1MThtYXhkSnJmemg5Y05BZldUc2JmUVMxTkhWRjNwdzZ5eGRjdkhrOW80Ym8tbWRxc1UyMi1JbWd6dDRYdVNTMExkc1JjQ2xCREJUSVhnejRKanZQN09ONVo4bmo0bWNRV0QtVEZBbVBWdFFGdjZSbmVzYWhkczNR?oc=5"
             },
             {
               "headline": "India's First Hydrogen-Powered Train: Advancing Green Rail Mobility",
-              "detail": "印度首列氢动力列车推进绿色铁路交通，展示氢能应用新场景。",
+              "detail": "印度首列氢动力列车推进绿色铁路交通。",
               "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RUmxVYno5QmJWSTNGMWZkX0k5cUp3UGFhUWRDeXVhekhnTDBPbkVPREU3OGlXS1Y2NV9VaUZNYWtJcVVZN0lhbVVuWWZ0TFBDa09WbmRkNkpSUk1TS2pITU9xV2ZoMnJCczJhZlVzWkR1WFJKMVR1YQ?oc=5"
+            },
+            {
+              "headline": "Polymeric Membrane Reactor Boosts CO2-To-Methanol Productivity By 74%",
+              "detail": "聚合物膜反应器将二氧化碳制甲醇生产率提高74%，碳利用技术取得进展。",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xcHRvUFY5ZHlCX1BabEtzLXNuLXROVEVmWVA5Z05jWWtjc1VIdUgwWks5UzEzZ2VkUFFNNlFUSUJPbnVpc3NGVnVBOWY2TG51M0M3Nkdn?oc=5"
+            },
+            {
+              "headline": "Membrane-based gas separation demonstrated for propylene recovery and carbon capture",
+              "detail": "膜法气体分离技术在中试中成功用于丙烯回收和碳捕集。",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazdoQlFwVjEzM1E3T09hNEJxSWRBM1NxOWRoRHZldVJscEVVcHpLX0JYeGY0YVhpcDYxTGx4blk2NjEtcDhpeUptQUpYN0lHMm9qX05YU0pIQ29WOTdORFR2UllIUXRkdWpINTRLMG9Za3J5YlVpWEdhdTVET3l5aFB1ZXNET1VBbnNHTTN5djEzaWRiUnMwMGxWVjlENjh5Z3ZuN1RYaTRNcEJ5MEw0MnYzeTNmWHJVX05mZnZoaWlCSklPMEE?oc=5"
             }
           ]
         }
@@ -54,19 +69,44 @@
           "title": "核心大厂大动作",
           "items": [
             {
+              "headline": "Honeywell Technologies and Borouge International to deploy AI technologies across global sites",
+              "detail": "霍尼韦尔与Borouge国际合作，在全球工厂部署AI技术，提升运营效率。",
+              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTVdUSWY4NlRtRVhRNUlJWXJhaVdaOE45SlkxMHIxMkx5cUh2dTBfNGdDeThMLU9uYnFJYWtvQ2QxLXpIWXp4b1VneGNtT2dwWFVpai1SaWIyRUxpRGhvZE9tdUxIdDlmeVowSEQwWk9yYnJmOEpNa0VpU19WMHVoN0dtTUE5aUpDRWNJWDgtUThqc0NER0lWdUNuYTlSWUJRcmlROGN1cFRYdk51NzJtaFoxSy1JbURjUWo5WlM4dUdhUURNMGJxLW5SdHNEWjYzMk8zWlZIZ2xpNFpsRnFaQ2JIQlVMUDJDdlE?oc=5"
+            },
+            {
               "headline": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
-              "detail": "霍尼韦尔推出新一代吸附剂，专用于低碳沼气提纯，提升沼气利用效率。",
+              "detail": "霍尼韦尔推出新一代吸附剂，专用于低碳沼气提纯。",
               "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
             },
             {
-              "headline": "Honeywell Technologies and Abundia Advance Innovative Biocrude Upgrading Modular Technology to Produce Low-Carbon Fuels from Biomass",
-              "detail": "霍尼韦尔与Abundia合作推进生物原油升级模块化技术，生产低碳燃料。",
-              "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNNzZsVTVkTjFBYUNIVklmQVZjM3JnTVN0bHRHamVxSTFMVl95cnY1YkNVaUxPX1JDWHZoTWNIOTFKZkF4bmhuTFRQcUc5ajFaSy03N0lpcW9naU1kMnRhc2xyUnM5TEFKY0YxNi1GRDd4eE1LRU5GeEdHMEhvZWRJUkNUM2dvVUlRcVBFQ1pyb2huNWdSYlJjeTNsQTBYQ0YwUDgwcFduUm5jNU9mY011dlZZc0VzYTQydDNVSW9rdW9UcUNXblZGVjVkN1NrRHV2TEVNQVY1dlZzVjRDZmt5OTE2OEtkMGhJTWRiVVBTZ2dOYzk2LWJ1Ym1SVHlNY1lvNEZVUVRBSjlROWpWa0R3bW4wb2FhZFV6UmwzWQ?oc=5"
+              "headline": "Honeywell Technologies appoints Udit Batra to board of directors",
+              "detail": "霍尼韦尔任命Udit Batra为董事会成员。",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYW02NkN6OXhZVzdOTmdnR1dYMHpKNkgtYmk5azlmZEZndzU5U0dPb1lwV25BbHQ2RkxkODFlNC1TQTlxd0liNFVHWEZWMEZ1c3BoMDNpMWx4TXhBdzJLUUwzODVrOWxSLTJSckRkWGt5bEZiOV8xR3VobTV1ZXN2YUFRd01lR2x4cW1neWxvYi11R3FFMUhuWjl0ek9EcFhEWllqZ3BlSVc0eThNcUhJYXZQVTR0LVlaVGwybHVrb2YwQQ?oc=5"
             },
             {
               "headline": "Why data center cybersecurity must include operational technology (OT)",
-              "detail": "霍尼韦尔强调数据中心网络安全需涵盖运营技术（OT），保障关键基础设施安全。",
+              "detail": "霍尼韦尔强调数据中心网络安全需涵盖运营技术（OT）。",
               "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS0ZkOXdQbkZsaWMxXzZlNWxIb0hBUC1tNHU3eVFzQm9mU1hGcFYxN3o1ZnhMVUp6ZFZFblpUY05xaHJHZld1ZC1pU3RTSGNuSzZWYzhzbktuU1BTN1ZnbW05cG1FT19uQURtUFVyZktDWFBFTlNYU3E5U3BSdWoyZjJWLWRrc2JnMF9sYVlzb3hhc2YtNFBfMV9kamhsM0VmVG1Ea3NoWG0weERORUNveENNREFvdw?oc=5"
+            },
+            {
+              "headline": "From Rosie to AI: What changes and what endures in STEM",
+              "detail": "霍尼韦尔探讨STEM领域从Rosie到AI的变与不变。",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN3hzR2M0eUZjd0hralpRSmFFQUlpb3kyWDVRXzFCbEtwbHlBOEJoRjJERlJZb1ZtLU9VbUFsVHRwYjJSaGY3RFZkT1o0NUlxN0hJc0d6dmpLd29vOUVvczFXS1pNOXMxS041TXhhS2pvYXdnMjRlQUZTOUV0UUlLVDNQZF8xQ2VHX0dQd21IOVo3dWdSTXB4TDFtNHUwdHZfd241OGRTb2Z2NWJwUTI4?oc=5"
+            },
+            {
+              "headline": "FLIR to Showcase Connected Condition Monitoring Solutions at IMC 2026",
+              "detail": "Teledyne FLIR将在IMC 2026展示互联状态监测解决方案。",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLTlObVkxVVN5SFZjRkxxa3BVWGJCdHJuaUl2MTZBamowbnJGYlh6SS1USGlLclZSd004V0tEa2ExTUUxOEUxaVZPekZrbk1OMkJhaDNYWnM3ejN5MkhsSzNJTzFLbjNxTW10TVhjajhNR0JRZHROZy13REU0bVlUWGl4LUY4STdkS2FlMFY2YlFYcUpreVhNRE1rLWpxTFJJLWZMUC1kQy15UE80OGkxM3otd0p4R0NrQk0wVW43MGtYU0VQU1NTeXB0NjJLQQ?oc=5"
+            },
+            {
+              "headline": "FLIR to showcase monitoring solutions at IMC 2026",
+              "detail": "FLIR将在IMC 2026展示监测解决方案。",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
+            },
+            {
+              "headline": "MSA, \"largest ALTAIR io 6 contract to date\"",
+              "detail": "MSA获得迄今最大的ALTAIR io 6气体检测仪合同。",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWJ5WGtOTnU2Xy1QUURJUlB0M28wT20wTmQ0Z2VqNFJIYURIeDFKb1BXZWZ2TndZWEtyaTQxYUI5RkY4WGN0UUxOdzI2ekJnUUdCS0FwbU1uYktOcVpXejhDUFNES0FJWElsc29aV2EtdjlUUTlrWXVYVzkwSkdtM0ZiOGk5THQwbzFFSFY1UHpaMEw3YWM5LVd6UXU4U2hq?oc=5"
             }
           ]
         },
@@ -74,24 +114,64 @@
           "title": "传感器巨头动态",
           "items": [
             {
-              "headline": "MSA, \"largest ALTAIR io 6 contract to date\"",
-              "detail": "MSA获得ALTAIR io 6气体检测仪迄今最大合同，显示市场对其互联安全设备的认可。",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWJ5WGtOTnU2Xy1QUURJUlB0M28wT20wTmQ0Z2VqNFJIYURIeDFKb1BXZWZ2TndZWEtyaTQxYUI5RkY4WGN0UUxOdzI2ekJnUUdCS0FwbU1uYktOcVpXejhDUFNES0FJWElsc29aV2EtdjlUUTlrWXVYVzkwSkdtM0ZiOGk5THQwbzFFSFY1UHpaMEw3YWM5LVd6UXU4U2hq?oc=5"
+              "headline": "上海智位机器人 Gravity 传感器部署于 ESA 与 DLR 联合建设的 LUNA 月球模拟设施",
+              "detail": "上海智位机器人Gravity传感器被部署于ESA与DLR联合建设的LUNA月球模拟设施。",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uV1V4MmNOZ203cUlpcEZMY1JHVW9KcGVONWZqdnFUanlEaWlqVWhMd2dPVHdkN19GTG4zbXljX2NQekk1T0M4QThIZlhpZ1FTWXc?oc=5"
             },
             {
               "headline": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
-              "detail": "新一代气体检测仪支持热插拔、降低总拥有成本，并通过App实现指尖管理。",
+              "detail": "新一代气体检测仪具备热插拔功能，降低总拥有成本，并可通过App进行指尖管理。",
               "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
             },
             {
-              "headline": "FLIR to Showcase Connected Condition Monitoring Solutions at IMC 2026",
-              "detail": "Teledyne FLIR将在IMC 2026展示互联状态监测解决方案，提升工业设备预测性维护能力。",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLTlObVkxVVN5SFZjRkxxa3BVWGJCdHJuaUl2MTZBamowbnJGYlh6SS1USGlLclZSd004V0tEa2ExTUUxOEUxaVZPekZrbk1OMkJhaDNYWnM3ejN5MkhsSzNJTzFLbjNxTW10TVhjajhNR0JRZHROZy13REU0bVlUWGl4LUY4STdkS2FlMFY2YlFYcUpreVhNRE1rLWpxTFJJLWZMUC1kQy15UE80OGkxM3otd0p4R0NrQk0wVW43MGtYU0VQU1NTeXB0NjJLQQ?oc=5"
+              "headline": "Gas Sensor Industry worth $3.78 billion by 2035",
+              "detail": "市场报告显示，气体传感器行业到2035年价值将达37.8亿美元。",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xR1ZqcUtBV1FfTTVrbE1Kd01wWEpWY1JNMWpHUTdJUFhhWlpaQnFUMnk5emFyT2lLWjhPSmJlN2d0RWhncjlfNlJ0NlhvTWN5UnUzNmRtbGdrRU52bUw5cWJHa0E4Wk9jR2hfQThkMA?oc=5"
             },
             {
-              "headline": "Gas Sensor Industry worth $3.78 billion by 2035",
-              "detail": "MarketsandMarkets报告预测2035年气体传感器市场规模将达37.8亿美元，增长潜力显著。",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xR1ZqcUtBV1FfTTVrbE1Kd01wWEpWY1JNMWpHUTdJUFhhWlpaQnFUMnk5emFyT2lLWjhPSmJlN2d0RWhncjlfNlJ0NlhvTWN5UnUzNmRtbGdrRU52bUw5cWJHa0E4Wk9jR2hfQThkMA?oc=5"
+              "headline": "Fixed Fire and Gas Detection Systems Market Report 2026-2031, by Product, Geo, Tech",
+              "detail": "固定式火灾和气体检测系统市场报告（2026-2031）发布，涵盖产品、地域和技术。",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTGNXRVZjYS1EQkx4ZTExTVNsUHZiZWQwUkxDZVZHTWVYcHhnZzFPOF8zZk5aVkYtY21CUDdldTRXcGREaUpWbkJBNDBjYUZSbVpFdUxwRTNONkpEdWpYSjltVjMwNUNOckNLeVdkTmVzM0lvRVFHMTZDMG55c1hRRDdwZVRnNGtpUVZfT2tPQ29lQ2M1Y2ZHZ0xQVjh3ckJfMWdJd3ZXOENfZw?oc=5"
+            },
+            {
+              "headline": "Consilium Safety Group - Fire and Gas Detection",
+              "detail": "Consilium安全集团提供火灾和气体检测解决方案。",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1meXF6VGEyaXNzMjZlTlJmZkQwNmxzU0U1VUw4RDFLcmRiREZ1c25DdUhobDFZTWxHVEpURFpHSTZFU3RNZWFpYncyTWlaVTl6R1ZzSA?oc=5"
+            },
+            {
+              "headline": "LIFECOM - Industrial Breathing Air Support",
+              "detail": "LIFECOM提供工业呼吸空气支持。",
+              "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Hc0gtTzJlTWdmTmVZbUswRV9KQVhGcjk0allwcExCanBxa25SVDFpVkF5UVVPOHpVaHE1Q2JteHo?oc=5"
+            },
+            {
+              "headline": "Local business takes gas detection technology directly to frontline workers",
+              "detail": "本地企业将气体检测技术直接带给一线工人。",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGJ3UGVGbHRmQmRHSHVEWUU3bmprNngxNHdXSi1jVVpPazJQUi1lcWx3dTE2YnBiV1RWcjRXWEJXbEhoR2tnajd6TTBZT0lYUmZGblA1bjhMS3ZjTTl3VVU2QmpfV0I1VnNIQkxackxzb3VrZm4zejVJdlNUckY5OXFLR05vMjV6X1NFekZDQXJvdU9qUC1hekg3QUlnVGtVQnZ6VjNBd1NnQkJibUN0VUktLV95b3QwQVJrU3FnNkc?oc=5"
+            },
+            {
+              "headline": "Tippecanoe County Sheriff’s Office acquires new technology to identify dangerous substances",
+              "detail": "蒂珀卡努县警长办公室采用新技术识别危险物质。",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN0hzczhkbmN5UXE5MmVFd3lKaVhMaXRaVEFNT3A2SDhNaExCbGxuX09rZGd0dGoyUmk5QXhCRzJfQmxUeTRSWnNudk5tVUZncEFUT2JPa3p6WHl0Zy1FRnpWd0tLckktdmVQeXl6aDhfd1Baai1yaGdWM3o2RFVhcEh4cUZzZFFCWDZVN3dLYUxPWTBnT1NjUE90d1F6c3E3U002SF9MRkRtNDhYTEFXYXFVN1VsYm9fWEgwQ9IB0AFBVV95cUxOQVJuelllSjFuWW5aejFZREtkRnBoQkNkSzQ1cGp0V3BSbHlweUZWMTJ3X1pVYnRLYlVfRkJEcmNadUpmcW5SczRfZkdlZ1RiWmtkMlZWRWRVdmJfaWVpbldHd3BLZmFGRWtnYVBaY3FVeHFJQ3ZFcUJYUVRrZnNWWnNLMExsVC1aQVV1VngySC1hOVJBRXRjWENmLXJvWjdIQ3RJR1ZCWDctc3VtcE9FNG9USG1FYkRISlJLdVFXZWxnNjlFaGlPaHlmTXU0OWRn?oc=5"
+            },
+            {
+              "headline": "Real-time water quality monitoring pilot gets under way across South Hams estuaries",
+              "detail": "南汉姆斯河口实时水质监测试点项目启动。",
+              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQUtWRXlTMWtBME9nME93Y0l6M2V0QnFCckc3ZWEzWENRSHlFWU5ZZ0Q2RmhsclFvUzNvWGVVa2ZYcDkyaXRUd3h6S3RKNEdvamFxbmxaLXdmZzdmRWk4VVU4eGdLNDBvblZrSjdUS0YxbklOMmZXcnY2X1ZIS1NCR0QySmgwTlhKSjdvamd1NDZGWE9TQi01Ym04NFM3MmNDU3BsckM2NC1OdnMwaExnaWNtc0xYZTRQT2V1NkozNlZHNEM4eGIyWlkyOGQ3UmhVVkhYTVdBbmRwY0pYYVpLLU9GdVlIUW9jZm9OcGdUNk8?oc=5"
+            },
+            {
+              "headline": "The Best Smoke Detectors of 2026, Tested and Reviewed",
+              "detail": "2026年最佳烟雾探测器评测。",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RVlRwMlZHTnlPMmtzdC02ZUIwN3FJNHh5Tlhzci1yYW1mai1EaFZpcWpyWkxSWWhaNEc4RUVSMjYyOFlNTmFSTVJuUEV5NkttNmcwejhFZ3J6cHhKM05zR255NA?oc=5"
+            },
+            {
+              "headline": "A New Warning About Counterfeit Smoke Alarms",
+              "detail": "关于假冒烟雾报警器的新警告。",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN2hXN1VSYkNMaDNYTU9lUkVGQU9XMjhtYTlsYk9pTkdadzRldnF6bXJlQjVmdklyVTA4d2RaaWNCLVJoZjRoLXQzd1VmeGwtdG15M3dLWnE2WEI5WDdJb1Y2WEFPX01YSTlsSkx1MnF0cFpQMUdLV3BIYmRpMmNlbw?oc=5"
+            },
+            {
+              "headline": "Using cameras and allied technologies",
+              "detail": "利用摄像头及相关技术进行野火监测。",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEUVRzQ1ZkNm9GczFYbG9rWnFvM0V2bjBHQmZDNEtVSmdVMGlqam1YMzBHZEFOcHl4QjR2ZC1BSXBLTl9lb0xSZkVJOWJBY2FaSmk5U09nRC1WZ3NzeWlZejdUczlzVFlIQnVYcDZVSDQwZw?oc=5"
             }
           ]
         }
