@@ -1,10 +1,10 @@
 {
   "date": "2026-12-24",
-  "daily_summary": "气体探测市场持续增长，固定式火气系统与气体传感器前景广阔；IMO新规推动船舶气体检测升级；数据中心OT安全与储能、半导体等领域需求凸显。",
+  "daily_summary": "气体探测市场增长至37.8亿美元，IMO新规推动船舶气体检测需求，固定式火气检测系统报告发布，数据中心OT安全与绿氢项目成为垂直领域热点。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "固定式火气检测系统市场预计2026-2031年持续增长，气体传感器行业到2035年规模达37.8亿美元；新一代气体探测器强调热插拔、低总拥有成本与App管理；IMO新规对船舶气体检测提出更高要求。",
+      "market_overview": "气体探测行业持续增长，市场规模预计2035年达37.8亿美元；固定式火气检测系统市场报告发布；IMO新规对船舶气体检测提出新要求；新一代气体检测器具备热插拔和App管理功能，降低总拥有成本。",
       "policies": [
         {
           "standard": "IMO requirements",
@@ -14,8 +14,8 @@
       ],
       "market_data": [
         {
-          "value": "$3.78 billion by 2035",
-          "label": "气体传感器行业市场规模（预测）"
+          "value": "$3.78 billion",
+          "label": "气体传感器行业2035年市场规模"
         }
       ],
       "products": [
@@ -48,44 +48,26 @@
               "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Hc0gtTzJlTWdmTmVZbUswRV9KQVhGcjk0allwcExCanBxa25SVDFpVkF5UVVPOHpVaHE1Q2JteHo?oc=5"
             }
           ]
-        },
-        {
-          "brand": "未指明品牌",
-          "region": "国外",
-          "items": [
-            {
-              "text": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
-            },
-            {
-              "text": "Local business takes gas detection technology directly to frontline workers",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGJ3UGVGbHRmQmRHSHVEWUU3bmprNngxNHdXSi1jVVpPazJQUi1lcWx3dTE2YnBiV1RWcjRXWEJXbEhoR2tnajd6TTBZT0lYUmZGblA1bjhMS3ZjTTl3VVU2QmpfV0I1VnNIQkxackxzb3VrZm4zejVJdlNUckY5OXFLR05vMjV6X1NFekZDQXJvdU9qUC1hekg3QUlnVGtVQnZ6VjNBd1NnQkJibUN0VUktLV95b3QwQVJrU3FnNkc?oc=5"
-            }
-          ]
         }
       ]
     },
     {
       "name": "火焰探测",
-      "market_overview": "烟雾探测器市场关注度提升，2026年最佳烟雾探测器评测发布，同时出现假冒烟雾报警器警告；野火监测中摄像头及相关技术应用增加。",
+      "market_overview": "固定式火气检测系统市场报告涵盖2026-2031年预测；烟雾探测器评测与假冒烟雾报警器警告受到关注；摄像头及辅助技术用于野火监测。",
       "policies": [],
       "market_data": [],
       "products": [
         {
-          "brand": "未指明品牌",
+          "brand": "Teledyne FLIR",
           "region": "国外",
           "items": [
             {
-              "text": "The Best Smoke Detectors of 2026, Tested and Reviewed",
-              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RVlRwMlZHTnlPMmtzdC02ZUIwN3FJNHh5Tlhzci1yYW1mai1EaFZpcWpyWkxSWWhaNEc4RUVSMjYyOFlNTmFSTVJuUEV5NkttNmcwejhFZ3J6cHhKM05zR255NA?oc=5"
+              "text": "FLIR to Showcase Connected Condition Monitoring Solutions at IMC 2026",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLTlObVkxVVN5SFZjRkxxa3BVWGJCdHJuaUl2MTZBamowbnJGYlh6SS1USGlLclZSd004V0tEa2ExTUUxOEUxaVZPekZrbk1OMkJhaDNYWnM3ejN5MkhsSzNJTzFLbjNxTW10TVhjajhNR0JRZHROZy13REU0bVlUWGl4LUY4STdkS2FlMFY2YlFYcUpreVhNRE1rLWpxTFJJLWZMUC1kQy15UE80OGkxM3otd0p4R0NrQk0wVW43MGtYU0VQU1NTeXB0NjJLQQ?oc=5"
             },
             {
-              "text": "A New Warning About Counterfeit Smoke Alarms",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN2hXN1VSYkNMaDNYTU9lUkVGQU9XMjhtYTlsYk9pTkdadzRldnF6bXJlQjVmdklyVTA4d2RaaWNCLVJoZjRoLXQzd1VmeGwtdG15M3dLWnE2WEI5WDdJb1Y2WEFPX01YSTlsSkx1MnF0cFpQMUdLV3BIYmRpMmNlbw?oc=5"
-            },
-            {
-              "text": "Using cameras and allied technologies",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEUVRzQ1ZkNm9GczFYbG9rWnFvM0V2bjBHQmZDNEtVSmdVMGlqam1YMzBHZEFOcHl4QjR2ZC1BSXBLTl9lb0xSZkVJOWJBY2FaSmk5U09nRC1WZ3NzeWlZejdUczlzVFlIQnVYcDZVSDQwZw?oc=5"
+              "text": "FLIR to showcase monitoring solutions at IMC 2026",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
             }
           ]
         }
@@ -100,8 +82,8 @@
           "color": "green",
           "points": [
             "印度提出120亿卢比绿氢生产激励方案，推动储能与氢能发展。",
-            "西班牙Reolum选择EH2为200 MW电解槽项目，绿氢储能需求增长。",
-            "印度首列氢动力列车推进绿色铁路交通，氢能储能应用拓展。"
+            "印度首列氢动力列车推进绿色铁路交通。",
+            "西班牙Reolum选择EH2的200 MW电解槽项目。"
           ]
         },
         {
@@ -109,8 +91,8 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "Honeywell强调数据中心网络安全必须涵盖运营技术（OT），气体探测等OT安全需求上升。",
-            "Honeywell与Borouge International合作在全球站点部署AI技术，提升工业安全与效率。"
+            "霍尼韦尔强调数据中心网络安全必须涵盖运营技术（OT）。",
+            "霍尼韦尔与Borouge International合作在全球站点部署AI技术。"
           ]
         },
         {
@@ -118,8 +100,8 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO要求变化影响船用气体检测，需关注新规对设备选型与部署的影响。",
-            "印度BPCL推进维津詹姆港LNG船对船加注项目，LNG船舶气体检测需求增加。"
+            "IMO要求变化影响船用气体检测，需关注新规合规。",
+            "印度BPCL推进维津詹姆港LNG船对船加注项目。"
           ]
         },
         {
@@ -127,58 +109,29 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "韩国纳米技术院公布京畿道“量子-半导体融合项目”成果，半导体制造环境监测需求持续。",
-            "材料研究获关注，半导体工艺中气体传感器与火焰探测应用潜力大。"
+            "韩国纳米技术院公布京畿道“量子-半导体融合项目”成果。"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器行业到2035年预计达37.8亿美元；膜分离技术用于丙烯回收与碳捕集取得进展；聚合物膜反应器提升CO2制甲醇产率74%；上海智位机器人Gravity传感器部署于月球模拟设施。",
+      "market_overview": "气体传感器行业预计2035年达37.8亿美元；膜分离技术用于丙烯回收和碳捕获；聚合物膜反应器提升CO2制甲醇产率74%；新型金属介导膜张力传感器研究发表。",
       "policies": [],
       "market_data": [
         {
-          "value": "$3.78 billion by 2035",
-          "label": "气体传感器行业市场规模（预测）"
+          "value": "$3.78 billion",
+          "label": "气体传感器行业2035年市场规模"
         }
       ],
       "products": [
         {
-          "brand": "上海智位机器人",
-          "region": "国内",
-          "items": [
-            {
-              "text": "上海智位机器人 Gravity 传感器部署于 ESA 与 DLR 联合建设的 LUNA 月球模拟设施",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uV1V4MmNOZ203cUlpcEZMY1JHVW9KcGVONWZqdnFUanlEaWlqVWhMd2dPVHdkN19GTG4zbXljX2NQekk1T0M4QThIZlhpZ1FTWXc?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "Teledyne FLIR",
+          "brand": "Honeywell",
           "region": "国外",
           "items": [
             {
-              "text": "FLIR to Showcase Connected Condition Monitoring Solutions at IMC 2026",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLTlObVkxVVN5SFZjRkxxa3BVWGJCdHJuaUl2MTZBamowbnJGYlh6SS1USGlLclZSd004V0tEa2ExTUUxOEUxaVZPekZrbk1OMkJhaDNYWnM3ejN5MkhsSzNJTzFLbjNxTW10TVhjajhNR0JRZHROZy13REU0bVlUWGl4LUY4STdkS2FlMFY2YlFYcUpreVhNRE1rLWpxTFJJLWZMUC1kQy15UE80OGkxM3otd0p4R0NrQk0wVW43MGtYU0VQU1NTeXB0NjJLQQ?oc=5"
-            },
-            {
-              "text": "FLIR to showcase monitoring solutions at IMC 2026",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "未指明品牌",
-          "region": "国外",
-          "items": [
-            {
-              "text": "Polymeric Membrane Reactor Boosts CO2-To-Methanol Productivity By 74%",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xcHRvUFY5ZHlCX1BabEtzLXNuLXROVEVmWVA5Z05jWWtjc1VIdUgwWks5UzEzZ2VkUFFNNlFUSUJPbnVpc3NGVnVBOWY2TG51M0M3Nkdn?oc=5"
-            },
-            {
-              "text": "Membrane-based gas separation demonstrated for propylene recovery and carbon capture",
-              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazdoQlFwVjEzM1E3T09hNEJxSWRBM1NxOWRoRHZldVJscEVVcHpLX0JYeGY0YVhpcDYxTGx4blk2NjEtcDhpeUptQUpYN0lHMm9qX05YU0pIQ29WOTdORFR2UllIUXRkdWpINTRLMG9Za3J5YlVpWEdhdTVET3l5aFB1ZXNET1VBbnNHTTN5djEzaWRiUnMwMGxWVjlENjh5Z3ZuN1RYaTRNcEJ5MEw0MnYzeTNmWHJVX05mZnZoaWlCSklPMEE?oc=5"
+              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
             }
           ]
         }
