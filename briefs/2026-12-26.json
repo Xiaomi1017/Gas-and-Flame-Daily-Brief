@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-26",
+  "daily_summary": "气体探测市场持续增长，固定式火气系统与海上气体探测需求旺盛；IMO新规推动船舶气体探测升级；气体传感器行业预计2035年达37.8亿美元；火焰探测领域关注烟雾报警器质量与标准。",
+  "categories": [
+    {
+      "name": "气体探测",
+      "market_overview": "全球气体探测市场保持增长态势，固定式火气检测系统、海上气体检测系统及空气质量监测系统均呈现积极前景；IMO新规对船舶气体检测提出更高要求；新一代气体探测器强调热插拔、低总拥有成本及App管理。",
+      "policies": [
+        {
+          "standard": "IMO requirements",
+          "status": "更新中",
+          "content": "国际海事组织（IMO）对船舶气体检测的要求发生变化，影响船用气体探测系统的设计与应用。"
+        }
+      ],
+      "market_data": [
+        {
+          "value": "USD 3,943.1 million",
+          "label": "海上气体检测系统市场规模（预测）"
+        }
+      ],
+      "products": [
+        {
+          "brand": "Consilium Safety Group",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Consilium Safety Group - Fire and Gas Detection",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1meXF6VGEyaXNzMjZlTlJmZkQwNmxzU0U1VUw4RDFLcmRiREZ1c25DdUhobDFZTWxHVEpURFpHSTZFU3RNZWFpYncyTWlaVTl6R1ZzSA?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "LIFECOM",
+          "region": "国外",
+          "items": [
+            {
+              "text": "LIFECOM - Industrial Breathing Air Support",
+              "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Hc0gtTzJlTWdmTmVZbUswRV9KQVhGcjk0allwcExCanBxa25SVDFpVkF5UVVPOHpVaHE1Q2JteHo?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "火焰探测",
+      "market_overview": "火焰探测领域关注烟雾报警器产品质量与标准，2026年最佳烟雾探测器评测发布，同时出现假冒烟雾报警器警告，提示市场需加强质量监管。",
+      "policies": [],
+      "market_data": [],
+      "products": []
+    },
+    {
+      "name": "垂直领域",
+      "segments": [
+        {
+          "title": "储能行业",
+          "icon": "🔋",
+          "color": "green",
+          "points": [
+            "塔吉克斯坦古利斯坦变电站40兆伏安变压器投运，储能与电网基础设施持续建设。",
+            "西班牙200 MW电解槽项目选定EH2，氢能储能规模扩大。"
+          ]
+        },
+        {
+          "title": "数据中心",
+          "icon": "🖥️",
+          "color": "orange",
+          "points": [
+            "韩国纳米技术院公布京畿道“量子-半导体融合项目”成果，数据中心相关半导体技术受关注。"
+          ]
+        },
+        {
+          "title": "船舶行业",
+          "icon": "🚢",
+          "color": "blue",
+          "points": [
+            "IMO requirements变化对船用气体检测提出新要求，推动船舶安全监测升级。"
+          ]
+        },
+        {
+          "title": "半导体行业",
+          "icon": "💻",
+          "color": "purple",
+          "points": [
+            "韩国量子-半导体融合项目成果公布，半导体技术创新持续推进。"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "气体及火焰传感器",
+      "market_overview": "气体传感器行业预计2035年达到37.8亿美元，市场持续增长；新一代气体探测器具备热插拔、低TCO和App管理功能；膜分离技术用于丙烯回收和碳捕集取得进展。",
+      "policies": [],
+      "market_data": [
+        {
+          "value": "USD 3.78 billion",
+          "label": "气体传感器行业市场规模（2035年预测）"
+        }
+      ],
+      "products": [
+        {
+          "brand": "Honeywell",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
