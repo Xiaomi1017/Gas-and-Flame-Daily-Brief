@@ -1,21 +1,21 @@
 {
   "date": "2026-12-25",
-  "daily_summary": "固定式火气探测系统市场报告发布，IMO新规推动船舶气体探测升级，新一代气体探测器强调热插拔与低TCO，数据中心OT安全与储能、半导体等领域持续受关注。",
+  "daily_summary": "固定式火气检测系统市场报告发布，IMO新规推动船舶气体检测升级，新一代气体探测器强调热插拔与低TCO，储能、数据中心、船舶、半导体等垂直领域安全需求持续演进。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "固定式火气探测系统市场持续增长，IMO新规对船舶气体探测提出更高要求，新一代气体探测器向热插拔、低总拥有成本（TCO）和App管理方向发展，工业呼吸空气支持与温室气体监测市场亦受关注。",
+      "market_overview": "固定式火气检测系统市场持续增长，IMO新规对船舶气体检测提出更高要求，新一代气体探测器向热插拔、低总拥有成本（TCO）和App管理方向发展，工业呼吸空气支持等细分场景受到关注。",
       "policies": [
         {
           "standard": "IMO requirements",
           "status": "更新中",
-          "content": "国际海事组织（IMO）对船舶气体探测的要求发生变化，推动船用气体探测系统升级。"
+          "content": "国际海事组织（IMO）不断变化的要求对船舶气体检测提出新规范，影响船用气体探测系统的配置与合规。"
         }
       ],
       "market_data": [
         {
           "value": "2026-2031",
-          "label": "固定式火气探测系统市场预测期"
+          "label": "Fixed Fire and Gas Detection Systems Market Report 预测期"
         }
       ],
       "products": [
@@ -50,7 +50,7 @@
           ]
         },
         {
-          "brand": "未指明品牌",
+          "brand": "未具名",
           "region": "国外",
           "items": [
             {
@@ -67,12 +67,12 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "烟雾报警器市场关注度提升，消费者评测与假冒烟雾报警器警告并存，固定式火气探测系统市场报告涵盖火焰探测产品。",
+      "market_overview": "烟雾探测器市场关注2026年产品评测与假冒烟雾报警器警示，野火监测中摄像头及相关技术应用受到关注。",
       "policies": [],
       "market_data": [],
       "products": [
         {
-          "brand": "未指明品牌",
+          "brand": "未具名",
           "region": "国外",
           "items": [
             {
@@ -82,6 +82,10 @@
             {
               "text": "A New Warning About Counterfeit Smoke Alarms",
               "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN2hXN1VSYkNMaDNYTU9lUkVGQU9XMjhtYTlsYk9pTkdadzRldnF6bXJlQjVmdklyVTA4d2RaaWNCLVJoZjRoLXQzd1VmeGwtdG15M3dLWnE2WEI5WDdJb1Y2WEFPX01YSTlsSkx1MnF0cFpQMUdLV3BIYmRpMmNlbw?oc=5"
+            },
+            {
+              "text": "Using cameras and allied technologies",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEUVRzQ1ZkNm9GczFYbG9rWnFvM0V2bjBHQmZDNEtVSmdVMGlqam1YMzBHZEFOcHl4QjR2ZC1BSXBLTl9lb0xSZkVJOWJBY2FaSmk5U09nRC1WZ3NzeWlZejdUczlzVFlIQnVYcDZVSDQwZw?oc=5"
             }
           ]
         }
@@ -95,8 +99,8 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "塔吉克斯坦古利斯坦变电站40兆伏安变压器投运，储能与电网基础设施持续建设。",
-            "西班牙200 MW电解槽项目选定EH2，氢能储能规模扩大。"
+            "塔吉克斯坦古利斯坦变电站40兆伏安变压器投运，电力基础设施持续扩容。",
+            "西班牙200 MW电解槽项目选定EH2，氢能储能与制氢规模扩大。"
           ]
         },
         {
@@ -104,7 +108,7 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "Honeywell强调数据中心网络安全必须涵盖运营技术（OT），安全监测需求上升。"
+            "Honeywell强调互联自动化正在重新定义机场运营，数据中心与关键基础设施的自动化监测需求同步提升。"
           ]
         },
         {
@@ -112,7 +116,8 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO要求变化推动船用气体探测系统升级，Cyprus Shipping News分析其对海事气体探测的影响。"
+            "IMO要求变化推动船用气体检测系统升级，Cyprus Shipping News分析其对船舶安全的影响。",
+            "印度首列氢动力列车推进绿色铁路出行，氢能交通应用拓展。"
           ]
         },
         {
@@ -120,28 +125,59 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "韩国纳米技术院公布京畿道“量子-半导体融合项目”成果，半导体融合技术持续推进。"
+            "韩国纳米技术院公布京畿道“量子-半导体融合项目”成果，半导体与量子技术融合加速。"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器向互联监测与预测性维护演进，Teledyne FLIR将在IMC 2026展示互联状态监测方案；膜分离与气体传感材料研究持续活跃。",
+      "market_overview": "温室气体监测市场预计到2034年持续增长，膜基气体分离技术在丙烯回收和碳捕集方面取得演示进展，传感器销售策略与材料研究受到关注。",
       "policies": [],
-      "market_data": [],
+      "market_data": [
+        {
+          "value": "2034",
+          "label": "Greenhouse Gas Monitoring Market Size, Share | Growth [2034]"
+        }
+      ],
       "products": [
         {
           "brand": "Teledyne FLIR",
           "region": "国外",
           "items": [
             {
-              "text": "FLIR to Showcase Connected Condition Monitoring Solutions at IMC 2026 From: Teledyne FLIR",
+              "text": "FLIR to Showcase Connected Condition Monitoring Solutions at IMC 2026",
               "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLTlObVkxVVN5SFZjRkxxa3BVWGJCdHJuaUl2MTZBamowbnJGYlh6SS1USGlLclZSd004V0tEa2ExTUUxOEUxaVZPekZrbk1OMkJhaDNYWnM3ejN5MkhsSzNJTzFLbjNxTW10TVhjajhNR0JRZHROZy13REU0bVlUWGl4LUY4STdkS2FlMFY2YlFYcUpreVhNRE1rLWpxTFJJLWZMUC1kQy15UE80OGkxM3otd0p4R0NrQk0wVW43MGtYU0VQU1NTeXB0NjJLQQ?oc=5"
             },
             {
               "text": "FLIR to showcase monitoring solutions at IMC 2026",
               "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "未具名",
+          "region": "国外",
+          "items": [
+            {
+              "text": "The Calendar Sells More Sensors Than the Salesman Does",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbGpTNUxNR2hySDNvVzQyNDVNNHoyTUU4UWhnTUl4WVR2RHJubzZvSzRYSWRCZDZNY0ZxNUVRVi1mWUhUWURjWkdQUzlIOGRVS2lsYzRET1hKeVV3MXo0NlZ0NUhwcGkzajZTOTR4dVFMRjFlTE95VENDVnRMNk5WS2w5MURGdkNPTnZ2NUpxeGpXQ1JMSG5mTE94NGVWZWV0T09KU0RBc2MyUHJlYll2MzhFcnBYcVlzNXhmcQ?oc=5"
+            },
+            {
+              "text": "Convergent evolution of a metal-mediated membrane tension sensor",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MbjdiaWNheFFTYlB2ajFiMGVTeDYyZTItV1hqS0xpVEgyeHg0UkNoOTlTemZNLV9FU3NvZmlLNkFjWWNKRDNOeUUxTnMwMFd1eUtaaER6Zi1LbXJZVXRB?oc=5"
+            },
+            {
+              "text": "Polymeric Membrane Reactor Boosts CO2-To-Methanol Productivity By 74%",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xcHRvUFY5ZHlCX1BabEtzLXNuLXROVEVmWVA5Z05jWWtjc1VIdUgwWks5UzEzZ2VkUFFNNlFUSUJPbnVpc3NGVnVBOWY2TG51M0M3Nkdn?oc=5"
+            },
+            {
+              "text": "Membrane-based gas separation demonstrated for propylene recovery and carbon capture",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazdoQlFwVjEzM1E3T09hNEJxSWRBM1NxOWRoRHZldVJscEVVcHpLX0JYeGY0YVhpcDYxTGx4blk2NjEtcDhpeUptQUpYN0lHMm9qX05YU0pIQ29WOTdORFR2UllIUXRkdWpINTRLMG9Za3J5YlVpWEdhdTVET3l5aFB1ZXNET1VBbnNHTTN5djEzaWRiUnMwMGxWVjlENjh5Z3ZuN1RYaTRNcEJ5MEw0MnYzeTNmWHJVX05mZnZoaWlCSklPMEE?oc=5"
+            },
+            {
+              "text": "Materials research deserves some accolades and respect: part 2",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVFEzcEMxbDkybFhGWmR3RzNEZUtYZUFTdFZYay0xdW9RTDNVZ2FHNVZnMzVCTUs2YU9YSzNzdHFWanhGa3ZPVmJEWEctd2kzSzVITmp5aGFPR1RoaTJvd0VPNlNLSGZyWXJpX1A3ZlFDNlI3MjNhenZUSTlRVDlQTTNBMmYyZFpKaWhYTTB1M2VVM3h1d0FZ?oc=5"
             }
           ]
         }
