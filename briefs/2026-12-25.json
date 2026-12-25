@@ -1,15 +1,21 @@
 {
   "date": "2026-12-25",
-  "daily_summary": "气体探测市场持续增长，固定式火气系统与气体传感器前景广阔；IMO新规推动船舶气体检测升级；绿氢与低碳技术投资活跃。",
+  "daily_summary": "固定式火气探测系统市场报告发布，IMO新规推动船舶气体探测升级，新一代气体探测器强调热插拔与低TCO，数据中心OT安全与储能、半导体等领域持续受关注。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "固定式火气探测系统市场预计2026-2031年持续增长，气体传感器行业到2035年将达37.8亿美元；新一代气体探测器具备热插拔、低TCO和App管理功能；IMO要求变化推动船舶气体检测升级。",
-      "policies": [],
+      "market_overview": "固定式火气探测系统市场持续增长，IMO新规对船舶气体探测提出更高要求，新一代气体探测器向热插拔、低总拥有成本（TCO）和App管理方向发展，工业呼吸空气支持与温室气体监测市场亦受关注。",
+      "policies": [
+        {
+          "standard": "IMO requirements",
+          "status": "更新中",
+          "content": "国际海事组织（IMO）对船舶气体探测的要求发生变化，推动船用气体探测系统升级。"
+        }
+      ],
       "market_data": [
         {
-          "value": "$3.78 billion",
-          "label": "气体传感器行业2035年市场规模"
+          "value": "2026-2031",
+          "label": "固定式火气探测系统市场预测期"
         }
       ],
       "products": [
@@ -34,26 +40,26 @@
           ]
         },
         {
-          "brand": "Teledyne FLIR",
+          "brand": "LIFECOM",
           "region": "国外",
           "items": [
             {
-              "text": "FLIR to Showcase Connected Condition Monitoring Solutions at IMC 2026",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLTlObVkxVVN5SFZjRkxxa3BVWGJCdHJuaUl2MTZBamowbnJGYlh6SS1USGlLclZSd004V0tEa2ExTUUxOEUxaVZPekZrbk1OMkJhaDNYWnM3ejN5MkhsSzNJTzFLbjNxTW10TVhjajhNR0JRZHROZy13REU0bVlUWGl4LUY4STdkS2FlMFY2YlFYcUpreVhNRE1rLWpxTFJJLWZMUC1kQy15UE80OGkxM3otd0p4R0NrQk0wVW43MGtYU0VQU1NTeXB0NjJLQQ?oc=5"
-            },
-            {
-              "text": "FLIR to showcase monitoring solutions at IMC 2026",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
+              "text": "LIFECOM - Industrial Breathing Air Support",
+              "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Hc0gtTzJlTWdmTmVZbUswRV9KQVhGcjk0allwcExCanBxa25SVDFpVkF5UVVPOHpVaHE1Q2JteHo?oc=5"
             }
           ]
         },
         {
-          "brand": "Honeywell",
+          "brand": "未指明品牌",
           "region": "国外",
           "items": [
             {
-              "text": "Why data center cybersecurity must include operational technology (OT)",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS0ZkOXdQbkZsaWMxXzZlNWxIb0hBUC1tNHU3eVFzQm9mU1hGcFYxN3o1ZnhMVUp6ZFZFblpUY05xaHJHZld1ZC1pU3RTSGNuSzZWYzhzbktuU1BTN1ZnbW05cG1FT19uQURtUFVyZktDWFBFTlNYU3E5U3BSdWoyZjJWLWRrc2JnMF9sYVlzb3hhc2YtNFBfMV9kamhsM0VmVG1Ea3NoWG0weERORUNveENNREFvdw?oc=5"
+              "text": "New-Generation Gas Detectors Offer Hot-Swap Capability, Lower Total Cost of Ownership (TCO) and Fingertip Management via App",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
+            },
+            {
+              "text": "Local business takes gas detection technology directly to frontline workers",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGJ3UGVGbHRmQmRHSHVEWUU3bmprNngxNHdXSi1jVVpPazJQUi1lcWx3dTE2YnBiV1RWcjRXWEJXbEhoR2tnajd6TTBZT0lYUmZGblA1bjhMS3ZjTTl3VVU2QmpfV0I1VnNIQkxackxzb3VrZm4zejVJdlNUckY5OXFLR05vMjV6X1NFekZDQXJvdU9qUC1hekg3QUlnVGtVQnZ6VjNBd1NnQkJibUN0VUktLV95b3QwQVJrU3FnNkc?oc=5"
             }
           ]
         }
@@ -61,10 +67,25 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "烟雾探测器评测与假冒烟雾报警器警告受到关注，摄像头及辅助技术用于野火监测。",
+      "market_overview": "烟雾报警器市场关注度提升，消费者评测与假冒烟雾报警器警告并存，固定式火气探测系统市场报告涵盖火焰探测产品。",
       "policies": [],
       "market_data": [],
-      "products": []
+      "products": [
+        {
+          "brand": "未指明品牌",
+          "region": "国外",
+          "items": [
+            {
+              "text": "The Best Smoke Detectors of 2026, Tested and Reviewed",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RVlRwMlZHTnlPMmtzdC02ZUIwN3FJNHh5Tlhzci1yYW1mai1EaFZpcWpyWkxSWWhaNEc4RUVSMjYyOFlNTmFSTVJuUEV5NkttNmcwejhFZ3J6cHhKM05zR255NA?oc=5"
+            },
+            {
+              "text": "A New Warning About Counterfeit Smoke Alarms",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN2hXN1VSYkNMaDNYTU9lUkVGQU9XMjhtYTlsYk9pTkdadzRldnF6bXJlQjVmdklyVTA4d2RaaWNCLVJoZjRoLXQzd1VmeGwtdG15M3dLWnE2WEI5WDdJb1Y2WEFPX01YSTlsSkx1MnF0cFpQMUdLV3BIYmRpMmNlbw?oc=5"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "垂直领域",
@@ -74,9 +95,8 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "印度提出120亿卢比绿氢生产激励方案",
-            "印度首列氢动力列车推进绿色铁路交通",
-            "西班牙200MW电解槽项目选定EH2技术"
+            "塔吉克斯坦古利斯坦变电站40兆伏安变压器投运，储能与电网基础设施持续建设。",
+            "西班牙200 MW电解槽项目选定EH2，氢能储能规模扩大。"
           ]
         },
         {
@@ -84,7 +104,7 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "数据中心网络安全需纳入运营技术（OT）防护"
+            "Honeywell强调数据中心网络安全必须涵盖运营技术（OT），安全监测需求上升。"
           ]
         },
         {
@@ -92,7 +112,7 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO要求变化推动船舶气体检测升级"
+            "IMO要求变化推动船用气体探测系统升级，Cyprus Shipping News分析其对海事气体探测的影响。"
           ]
         },
         {
@@ -100,22 +120,32 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "韩国纳米技术院公布京畿道量子-半导体融合项目成果"
+            "韩国纳米技术院公布京畿道“量子-半导体融合项目”成果，半导体融合技术持续推进。"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器行业到2035年将达37.8亿美元；膜分离技术用于丙烯回收与碳捕集；聚合物膜反应器提升CO2制甲醇产率74%。",
+      "market_overview": "气体传感器向互联监测与预测性维护演进，Teledyne FLIR将在IMC 2026展示互联状态监测方案；膜分离与气体传感材料研究持续活跃。",
       "policies": [],
-      "market_data": [
+      "market_data": [],
+      "products": [
         {
-          "value": "$3.78 billion",
-          "label": "气体传感器行业2035年市场规模"
+          "brand": "Teledyne FLIR",
+          "region": "国外",
+          "items": [
+            {
+              "text": "FLIR to Showcase Connected Condition Monitoring Solutions at IMC 2026 From: Teledyne FLIR",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLTlObVkxVVN5SFZjRkxxa3BVWGJCdHJuaUl2MTZBamowbnJGYlh6SS1USGlLclZSd004V0tEa2ExTUUxOEUxaVZPekZrbk1OMkJhaDNYWnM3ejN5MkhsSzNJTzFLbjNxTW10TVhjajhNR0JRZHROZy13REU0bVlUWGl4LUY4STdkS2FlMFY2YlFYcUpreVhNRE1rLWpxTFJJLWZMUC1kQy15UE80OGkxM3otd0p4R0NrQk0wVW43MGtYU0VQU1NTeXB0NjJLQQ?oc=5"
+            },
+            {
+              "text": "FLIR to showcase monitoring solutions at IMC 2026",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcldqenkzS3pyT1ZVeEo4aElmcU9ZZTZ4b0dHOEVsMUNCV2ZZSmRudFhJcG5YcWlTVUdJaTZ5ZmJwaEpNV0RlTGdtWVJMcjlvZm9uTkh2bmppVjlhdzRncEYyS2sxRUl6WmI3Smp0WUtueGc2aE1rQg?oc=5"
+            }
+          ]
         }
-      ],
-      "products": []
+      ]
     }
   ]
 }
