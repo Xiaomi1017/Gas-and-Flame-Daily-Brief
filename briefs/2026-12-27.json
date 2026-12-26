@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-27",
+  "daily_summary": "气体探测市场持续增长，固定式火气系统与海上气体探测需求旺盛；储能项目全球推进，船舶IMO新规驱动气体检测升级；气体传感器市场预计2035年达37.8亿美元。",
+  "categories": [
+    {
+      "name": "气体探测",
+      "market_overview": "固定式火气探测系统市场2026-2031年报告发布，海上气体探测系统市场预计达39.431亿美元，气体传感器行业2035年价值37.8亿美元；新一代气体探测器支持热插拔与App管理，降低TCO；IMO新规推动船舶气体检测升级。",
+      "policies": [],
+      "market_data": [
+        {
+          "value": "3.78 billion",
+          "label": "Gas Sensor Industry worth by 2035"
+        },
+        {
+          "value": "USD 3,943.1",
+          "label": "Offshore Gas Detection System Market to Reach"
+        }
+      ],
+      "products": [
+        {
+          "brand": "Consilium Safety Group",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Consilium Safety Group - Fire and Gas Detection",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1meXF6VGEyaXNzMjZlTlJmZkQwNmxzU0U1VUw4RDFLcmRiREZ1c25DdUhobDFZTWxHVEpURFpHSTZFU3RNZWFpYncyTWlaVTl6R1ZzSA?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Honeywell",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "火焰探测",
+      "market_overview": "烟雾探测器评测与假冒烟雾报警器警告受到关注，电池火灾风险宣传加强。",
+      "policies": [],
+      "market_data": [],
+      "products": []
+    },
+    {
+      "name": "垂直领域",
+      "segments": [
+        {
+          "title": "储能行业",
+          "icon": "🔋",
+          "color": "green",
+          "points": [
+            "中国能建承建蒙古国50兆瓦/200兆瓦时储能电站投运",
+            "意大利GreenGo获219.5 MW电池储能项目授标"
+          ]
+        },
+        {
+          "title": "数据中心",
+          "icon": "🖥️",
+          "color": "orange",
+          "points": []
+        },
+        {
+          "title": "船舶行业",
+          "icon": "🚢",
+          "color": "blue",
+          "points": [
+            "IMO要求变化对船舶气体检测的影响"
+          ]
+        },
+        {
+          "title": "半导体行业",
+          "icon": "💻",
+          "color": "purple",
+          "points": [
+            "韩国纳米技术院公布京畿道量子-半导体融合项目成果"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "气体及火焰传感器",
+      "market_overview": "气体传感器行业预计2035年达37.8亿美元；膜基气体分离在丙烯回收与碳捕集方面得到演示；空气质量监测系统市场2026-2031年报告发布。",
+      "policies": [],
+      "market_data": [
+        {
+          "value": "3.78 billion",
+          "label": "Gas Sensor Industry worth by 2035"
+        }
+      ],
+      "products": [
+        {
+          "brand": "汉威",
+          "region": "国内",
+          "items": [
+            {
+              "text": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
