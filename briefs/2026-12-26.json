@@ -1,24 +1,38 @@
 {
   "date": "2026-12-26",
-  "daily_summary": "气体探测市场持续增长，气体传感器行业预计2035年达37.8亿美元，固定式火气探测系统与海上气体探测系统受关注；火焰探测领域烟雾报警器评测与假冒警告并存；垂直领域储能、数据中心、船舶、半导体均有动态；气体及火焰传感器方面汉威科技强调科技创新，国际巨头霍尼韦尔推进低碳技术。",
+  "daily_summary": "气体探测市场持续增长，固定式火气系统与海上气体探测需求旺盛；IMO新规推动船舶气体检测升级；火焰探测领域AI-IoT探测器获认可，假冒烟雾报警器引发警示。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "气体探测市场保持增长态势，固定式火气探测系统、海上气体探测系统及空气质量监测系统均有新报告发布；新一代气体探测器强调热插拔、低总拥有成本及App管理；IMO新规对船用气体探测提出更高要求。",
+      "market_overview": "全球气体传感器市场预计2035年达37.8亿美元，固定式火气探测系统、海上气体探测系统及空气质量监测系统均呈现增长态势；新一代气体探测器强调热插拔、低总拥有成本及App管理；IMO要求变化推动船舶气体检测升级。",
       "policies": [
         {
           "standard": "IMO requirements",
           "status": "更新中",
-          "content": "国际海事组织（IMO）要求变化对船用气体探测的影响，涉及船舶气体检测系统的合规性调整。"
+          "content": "国际海事组织（IMO）要求变化对船舶气体检测提出新要求，影响船用气体探测设备的设计与部署。"
         }
       ],
       "market_data": [
         {
-          "value": "USD 3,943.1",
-          "label": "海上气体探测系统市场规模（单位未明确，可能为百万美元）"
+          "value": "$3.78 billion by 2035",
+          "label": "Gas Sensor Industry market size"
+        },
+        {
+          "value": "USD 3,943.1 (million)",
+          "label": "Offshore Gas Detection System Market"
         }
       ],
       "products": [
+        {
+          "brand": "Honeywell",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
+            }
+          ]
+        },
         {
           "brand": "Consilium Safety Group",
           "region": "国外",
@@ -26,6 +40,16 @@
             {
               "text": "Consilium Safety Group - Fire and Gas Detection",
               "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1meXF6VGEyaXNzMjZlTlJmZkQwNmxzU0U1VUw4RDFLcmRiREZ1c25DdUhobDFZTWxHVEpURFpHSTZFU3RNZWFpYncyTWlaVTl6R1ZzSA?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Microwatt Controls",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Microwatt Controls: Connecting Industrial Innovation With Safer, Smarter Field Operations",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVVliZi1kTHR6MXJROTE4S1NXaFc1RW55c1JLejNhaDhId0UzUmI5c2FxWWNNbWtXd1RreUNnVzdXTEhyWXdKUEplWkNxZlZ1YmhRbVRuVXktWjNZZ256eC1PLWdzZWRaRzFUOHVhcXNhNWktRWJwZHZRU3hNeWdqdGRwUVMtdmNpMFlHMkIwUFFHbnd3a08wakFNV1ktNWNhM2RTVWxuaWFFWGYyN2RobmhDUU5Hc0Zo?oc=5"
             }
           ]
         },
@@ -38,15 +62,36 @@
               "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Hc0gtTzJlTWdmTmVZbUswRV9KQVhGcjk0allwcExCanBxa25SVDFpVkF5UVVPOHpVaHE1Q2JteHo?oc=5"
             }
           ]
+        },
+        {
+          "brand": "汉威科技",
+          "region": "国内",
+          "items": [
+            {
+              "text": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
+            }
+          ]
         }
       ]
     },
     {
       "name": "火焰探测",
-      "market_overview": "火焰探测领域关注烟雾报警器产品评测与假冒产品警告，消费者安全意识提升；固定式火气探测系统市场报告涵盖火焰探测部分。",
+      "market_overview": "AI-IoT火焰探测器获得韩国消防厅长官奖，显示智能化火焰探测技术受认可；同时假冒烟雾报警器问题引发警示，市场对产品认证与质量关注度提升。",
       "policies": [],
       "market_data": [],
-      "products": []
+      "products": [
+        {
+          "brand": "Roze AI Korea",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Roze AI Korea Receives Commissioner of the National Fire Agency Award for AI-IoT Fire Detector",
+              "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORGI4cUVtcGtNcHRDbDRRMjJNVFBGLUI5dF9fVG5INGRydnZLWmFkTmxwdkRuYThfRUZFQWh0d2VCMjMtUHVadGZlZlV0amVqbWthNmI1TnAtT3p6UUlYZWVwWEhKTkJtLTdoa0ZVeTdERzBrS0NqM1lWVTQ5ZERzOEdkbGR6eFlWZm53Mk9yQWJibTZydWNfb2FLZnVHY0dXankyZGxFVU9sN0NuR2ZDa19EUUpVRFREaFhLWEpxZnEtMlh5dVFjR185eV9FbzR4WG9lUzl2TXkwNTdqZ0E2V1JycmZFZUh3ME5IeC1jWVk2TEV1My1fbVRn?oc=5"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "垂直领域",
@@ -56,8 +101,8 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "塔吉克斯坦古利斯坦变电站40兆伏安变压器投运，储能基础设施持续建设。",
-            "西班牙Reolum选择EH2为200 MW电解槽项目，氢能储能领域动态。"
+            "塔吉克斯坦古利斯坦变电站40兆伏安变压器投运，储能与电力基础设施持续建设。",
+            "西班牙Reolum选择EH2为200 MW电解槽项目，氢能储能相关气体检测需求潜在增长。"
           ]
         },
         {
@@ -65,8 +110,7 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "霍尼韦尔连接自动化正在重新定义机场运营，数据中心自动化趋势类似。",
-            "智能传感贴片与人工智能结合开启食品质量监测新时代，传感技术在数据中心环境监测有潜在应用。"
+            "工业感知传感器（含MEMS）作为智能制造基础，为数据中心基础设施安全监测提供支撑。"
           ]
         },
         {
@@ -74,8 +118,8 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO要求变化对船用气体探测提出新要求，船舶安全检测市场受关注。",
-            "海上气体探测系统市场预计达到39.431亿美元（或百万美元），船舶行业需求推动。"
+            "IMO要求变化对船用气体检测提出新要求，推动船舶行业气体探测系统升级。",
+            "海上气体探测系统市场规模预计达39.431亿美元，船舶与海工领域需求旺盛。"
           ]
         },
         {
@@ -83,20 +127,19 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "韩国纳米技术院公布京畿道“量子-半导体融合项目”成果，半导体技术研发持续推进。",
-            "气体传感器在半导体制造环境监测中具有应用潜力。"
+            "韩国纳米技术院公布京畿道“量子-半导体融合项目”成果，半导体制造环境气体监测需求持续。"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器行业预计2035年达到37.8亿美元，市场持续增长；汉威科技强调科技创新抢占赛道；霍尼韦尔推出新一代吸附剂用于低碳沼气升级，并推进生物原油升级模块技术。",
+      "market_overview": "气体传感器市场预计2035年达37.8亿美元；空气质量监测系统市场2026-2031年报告发布；新一代气体探测器支持热插拔与App管理，降低总拥有成本；膜分离技术用于丙烯回收与碳捕集取得进展。",
       "policies": [],
       "market_data": [
         {
-          "value": "3.78 billion",
-          "label": "气体传感器行业市场规模（2035年，美元）"
+          "value": "$3.78 billion by 2035",
+          "label": "Gas Sensor Industry market size"
         }
       ],
       "products": [
@@ -107,20 +150,6 @@
             {
               "text": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
               "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "Honeywell",
-          "region": "国外",
-          "items": [
-            {
-              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
-              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
-            },
-            {
-              "text": "Honeywell Technologies and Abundia Advance Innovative Biocrude Upgrading Modular Technology to Produce Low-Carbon Fuels from Biomass",
-              "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNNzZsVTVkTjFBYUNIVklmQVZjM3JnTVN0bHRHamVxSTFMVl95cnY1YkNVaUxPX1JDWHZoTWNIOTFKZkF4bmhuTFRQcUc5ajFaSy03N0lpcW9naU1kMnRhc2xyUnM5TEFKY0YxNi1GRDd4eE1LRU5GeEdHMEhvZWRJUkNUM2dvVUlRcVBFQ1pyb2huNWdSYlJjeTNsQTBYQ0YwUDgwcFduUm5jNU9mY011dlZZc0VzYTQydDNVSW9rdW9UcUNXblZGVjVkN1NrRHV2TEVNQVY1dlZzVjRDZmt5OTE2OEtkMGhJTWRiVVBTZ2dOYzk2LWJ1Ym1SVHlNY1lvNEZVUVRBSjlROWpWa0R3bW4wb2FhZFV6UmwzWQ?oc=5"
             }
           ]
         }
