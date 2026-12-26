@@ -1,6 +1,6 @@
 {
   "date": "本周要闻汇总",
-  "daily_summary": "本周气体检测与传感器行业呈现市场增长预期强劲、技术向低碳与智能化演进、政策标准驱动升级的趋势。",
+  "daily_summary": "本周传感器与检测行业呈现政策标准趋严、市场持续增长、技术向低碳与智能化演进，大厂聚焦低碳燃料与并购整合，下周关注IMO新规落地与气体传感器市场机遇。",
   "categories": [
     {
       "name": "一、宏观趋势与政策风向",
@@ -10,7 +10,7 @@
           "items": [
             {
               "headline": "IMO新规对船用气体检测的影响",
-              "detail": "Cyprus Shipping News报道，国际海事组织（IMO）不断变化的要求正在影响船用气体检测系统的标准与部署，推动行业向更严格的安全与环保规范演进。",
+              "detail": "国际海事组织（IMO）要求变化对船用气体检测系统提出新要求，涉及检测精度、响应时间及合规性，船用气体检测市场面临升级需求。",
               "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUh3RzB5MEhrQUlwOXpDODVzZ0NNX3l3N3R6eng2azVOUDlTTkJBYVJlYk1uRlBtczZFcHJPdWtfMjQ5R3NGVkQ4SlptbFNNMVJrbjZlamVHa1k3bElxck5DTzc4N0FuVlZ1dk16ZHNzWGQ3YXB4dktKMG02YmstM1h5UXVOSE1HdG9Ba0ZzLTlJMnc1RHRYdnU0RTRXNmFLTXdfd2x3?oc=5"
             }
           ]
@@ -20,28 +20,28 @@
           "items": [
             {
               "headline": "气体传感器行业2035年将达37.8亿美元",
-              "detail": "MarketsandMarkets报告预测，全球气体传感器行业到2035年市场规模将达到37.8亿美元，显示该领域持续增长潜力。",
+              "detail": "MarketsandMarkets报告预测全球气体传感器市场到2035年达37.8亿美元，受工业安全、环境监测和智慧城市需求驱动。",
               "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xR1ZqcUtBV1FfTTVrbE1Kd01wWEpWY1JNMWpHUTdJUFhhWlpaQnFUMnk5emFyT2lLWjhPSmJlN2d0RWhncjlfNlJ0NlhvTWN5UnUzNmRtbGdrRU52bUw5cWJHa0E4Wk9jR2hfQThkMA?oc=5"
             },
             {
-              "headline": "固定式火焰与气体检测系统市场报告2026-2031",
-              "detail": "MarketsandMarkets发布固定式火焰与气体检测系统市场报告，涵盖产品、地域和技术维度，为行业提供未来五年市场洞察。",
+              "headline": "固定式火灾与气体检测系统市场报告2026-2031",
+              "detail": "MarketsandMarkets发布固定式火灾与气体检测系统市场报告，涵盖产品、地域和技术维度，预计市场持续增长。",
               "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTGNXRVZjYS1EQkx4ZTExTVNsUHZiZWQwUkxDZVZHTWVYcHhnZzFPOF8zZk5aVkYtY21CUDdldTRXcGREaUpWbkJBNDBjYUZSbVpFdUxwRTNONkpEdWpYSjltVjMwNUNOckNLeVdkTmVzM0lvRVFHMTZDMG55c1hRRDdwZVRnNGtpUVZfT2tPQ29lQ2M1Y2ZHZ0xQVjh3ckJfMWdJd3ZXOENfZw?oc=5"
             },
             {
+              "headline": "空气质量监测系统市场报告2026-2031",
+              "detail": "MarketsandMarkets发布空气质量监测系统市场报告，按产品、污染物和地域细分，市场受环保政策推动。",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNmVzV0dCb1gzU1MxV3VwTE9weTlMTlFMU09Ed1hXa3M3Sms1aDZBRWx0enlKVjh5Mzl1RThRQmNPZ2pTRWs3Zl9EM3ltaEJFeGlIdWNhNVVtTVNvZEgyYzQxMm5uQ3Itd2s2V1RhZTBBM0ZYU1VvM1pvVllJQlNERlNpcnhPZThMOHcxZEwwMmpXYnc2UWVjVG1FTWxqZWVFMU05RzJR?oc=5"
+            },
+            {
               "headline": "海上气体检测系统市场将达39.431亿美元",
-              "detail": "openPR报道，海上气体检测系统市场预计将达到39.431亿美元，受海上油气作业安全需求驱动。",
+              "detail": "openPR报告显示海上气体检测系统市场预计达到39.431亿美元，受海上油气安全和环保法规驱动。",
               "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSXVoVFV6S2w1R2EwY2VSa0g4MFYyUy0tRlpnSkdlcDdVT3VLNVF3SG5xR1ZWMzliVjZOUWpRMnpuSVUzT2Q3Qk9na3JpdmlwWnlDbWpoWnluanlSVnZhZzh6Y2Y1akVJMWZCMUNaYU9nb1NOMGtwTm5nNWJncHR6VHRBcVpoUXFvbjRDUHVoSjFDT0JkZVFTaw?oc=5"
             },
             {
-              "headline": "温室气体监测市场增长至2034年",
-              "detail": "Fortune Business Insights发布温室气体监测市场规模、份额及增长报告，预测至2034年的市场趋势。",
+              "headline": "温室气体监测市场规模与增长[2034]",
+              "detail": "Fortune Business Insights发布温室气体监测市场规模、份额及增长报告，预测至2034年，受碳中和目标推动。",
               "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGRiOWdoaU10VDZZbk00Q0d0bE5hajQ0QVpUTUlHQXZpbjBIRWhueVE1cUhIcWZlQ0Y0SGFQZ0xSQ0pnRkVYTC1iZ1pPQTF1SmNrNW52VVhCaURoUUl4YVhybGt1Y0xWWTRvd0FneFpGelhCNHNmT1hFenJ2dFIwaTUzejNmQQ?oc=5"
-            },
-            {
-              "headline": "空气质量监测系统市场报告2026-2031",
-              "detail": "MarketsandMarkets发布空气质量监测系统市场报告，按产品、污染物和地域细分，提供2026-2031年市场预测。",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNmVzV0dCb1gzU1MxV3VwTE9weTlMTlFMU09Ed1hXa3M3Sms1aDZBRWx0enlKVjh5Mzl1RThRQmNPZ2pTRWs3Zl9EM3ltaEJFeGlIdWNhNVVtTVNvZEgyYzQxMm5uQ3Itd2s2V1RhZTBBM0ZYU1VvM1pvVllJQlNERlNpcnhPZThMOHcxZEwwMmpXYnc2UWVjVG1FTWxqZWVFMU05RzJR?oc=5"
             }
           ]
         }
@@ -54,24 +54,34 @@
           "title": "核心大厂大动作",
           "items": [
             {
+              "headline": "汉威科技熊巍：以科技创新抢占赛道，服务河南发展大局",
+              "detail": "汉威科技强调通过科技创新抢占传感器赛道，服务河南发展大局，体现本土传感器龙头战略布局。",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
+            },
+            {
               "headline": "霍尼韦尔推出新一代吸附剂用于低碳沼气升级",
               "detail": "霍尼韦尔技术公司推出专为低碳沼气升级设计的新一代吸附剂，助力生物甲烷生产。",
               "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
             },
             {
-              "headline": "霍尼韦尔与Abundia推进生物原油升级模块化技术",
-              "detail": "霍尼韦尔与Abundia合作推进创新生物原油升级模块化技术，从生物质生产低碳燃料。",
+              "headline": "霍尼韦尔与Abundia推进生物原油升级模块化技术生产低碳燃料",
+              "detail": "霍尼韦尔与Abundia合作推进生物原油升级模块化技术，从生物质生产低碳燃料。",
               "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNNzZsVTVkTjFBYUNIVklmQVZjM3JnTVN0bHRHamVxSTFMVl95cnY1YkNVaUxPX1JDWHZoTWNIOTFKZkF4bmhuTFRQcUc5ajFaSy03N0lpcW9naU1kMnRhc2xyUnM5TEFKY0YxNi1GRDd4eE1LRU5GeEdHMEhvZWRJUkNUM2dvVUlRcVBFQ1pyb2huNWdSYlJjeTNsQTBYQ0YwUDgwcFduUm5jNU9mY011dlZZc0VzYTQydDNVSW9rdW9UcUNXblZGVjVkN1NrRHV2TEVNQVY1dlZzVjRDZmt5OTE2OEtkMGhJTWRiVVBTZ2dOYzk2LWJ1Ym1SVHlNY1lvNEZVUVRBSjlROWpWa0R3bW4wb2FhZFV6UmwzWQ?oc=5"
             },
             {
               "headline": "霍尼韦尔任命Udit Batra为董事会成员",
-              "detail": "霍尼韦尔技术公司宣布任命Udit Batra加入董事会，增强公司治理与战略指导。",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYW02NkN6OXhZVzdOTmdnR1dYMHpKNkgtYmk5azlmZEZndzU5U0dPb1lwV25BbHQ2RkxkODFlNC1TQTlxd0liNFVHWEZWMEZ1c3BoMDNpMWx4TXhBdzJLUUwzODVrOWlSLTJSckRkWGt5bEZiOV8xR3VobTV1ZXN2YUFRd01lR2x4cW1neWxvYi11R3FFMUhuWjl0ek9EcFhEWllqZ3BlSVc0eThNcUhJYXZQVTR0LVlaVGwybHVrb2YwQQ?oc=5"
+              "detail": "霍尼韦尔技术公司任命Udit Batra加入董事会，可能影响公司战略方向。",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYW02NkN6OXhZVzdOTmdnR1dYMHpKNkgtYmk5azlmZEZndzU5U0dPb1lwV25BbHQ2RkxkODFlNC1TQTlxd0liNFVHWEZWMEZ1c3BoMDNpMWx4TXhBdzJLUUwzODVrOWxSLTJSckRkWGt5bEZiOV8xR3VobTV1ZXN2YUFRd01lR2x4cW1neWxvYi11R3FFMUhuWjl0ek9EcFhEWllqZ3BlSVc0eThNcUhJYXZQVTR0LVlaVGwybHVrb2YwQQ?oc=5"
             },
             {
-              "headline": "霍尼韦尔探讨欧洲工业加热灵活性趋势",
-              "detail": "霍尼韦尔发布文章分析欧洲工业加热领域为何灵活性正在取代单一燃料方法，反映能源转型趋势。",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaDRRYlYxbmoyampJWWJLeldab1k3MGc3dXRfN1hxRjNleUlBMXBfbk03NjBiRzZxNDkxSm1ET0tkaV9ySXNhN1hDRExJUDJOMjZrMkxEM2hMUmc3WjVqX2J1Mk1ZbnFrNVE0QzlmeFp6emNqeGUwSEFmNjN3QmtBQ2xSejVOZkROTFhEZUhn?oc=5"
+              "headline": "霍尼韦尔：从Rosie到AI，STEM领域变与不变",
+              "detail": "霍尼韦尔探讨AI对STEM领域的影响，强调技术传承与创新。",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN3hzR2M0eUZjd0hralpRSmFFQUlpb3kyWDVRXzFCbEtwbHlBOEJoRjJERlJZb1ZtLU9VbUFsVHRwYjJSaGY3RFZkT1o0NUlxN0hJc0d6dmpLd29vOUVvczFXS1pNOXMxS041TXhhS2pvYXdnMjRlQUZTOUV0UUlLVDNQZF8xQ2VHX0dQd21IOVo3dWdSTXB4TDFtNHUwdHZfd241OGRTb2Z2NWJwUTI4?oc=5"
+            },
+            {
+              "headline": "互联自动化正在重新定义机场运营",
+              "detail": "霍尼韦尔阐述互联自动化如何提升机场运营效率与安全性。",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZC1xaVpoRjhmNkNVMHBCQUpab2g0T1lFZlRDNnZNT1NuSk9WTUlCTUJJTjhncHhxSmFuVlFtd3hjQlFIV2dMTUdGbGt5VVF6WmlrR2hlZTg4MFVmaW16NWJNZ3FBN2RfZnItSTU3MDh2R3E0czZWZ0QyUXNBcEgxS3lLLW16cVN3VzE4N3dDd1VhT0JVVXZub0RTWWZFczlOYW56MU5R?oc=5"
             }
           ]
         },
@@ -79,24 +89,29 @@
           "title": "传感器巨头动态",
           "items": [
             {
-              "headline": "新一代气体检测器提供热插拔功能与更低TCO",
-              "detail": "AZoSensors报道，新一代气体检测器具备热插拔能力、更低总拥有成本（TCO）及通过App进行指尖管理，提升用户体验。",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
-            },
-            {
-              "headline": "Consilium Safety Group展示火焰与气体检测方案",
-              "detail": "Consilium Safety Group在yespress.io上展示其火焰与气体检测产品与解决方案。",
+              "headline": "Consilium安全集团-火灾与气体检测",
+              "detail": "Consilium安全集团展示火灾与气体检测解决方案，可能涉及新产品或市场拓展。",
               "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1meXF6VGEyaXNzMjZlTlJmZkQwNmxzU0U1VUw4RDFLcmRiREZ1c25DdUhobDFZTWxHVEpURFpHSTZFU3RNZWFpYncyTWlaVTl6R1ZzSA?oc=5"
             },
             {
-              "headline": "LIFECOM提供工业呼吸空气支持",
-              "detail": "LIFECOM在yespress.io上展示其工业呼吸空气支持产品，专注于工作场所安全。",
+              "headline": "LIFECOM-工业呼吸空气支持",
+              "detail": "LIFECOM提供工业呼吸空气支持方案，涉及安全检测设备。",
               "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Hc0gtTzJlTWdmTmVZbUswRV9KQVhGcjk0allwcExCanBxa25SVDFpVkF5UVVPOHpVaHE1Q2JteHo?oc=5"
             },
             {
-              "headline": "本地企业将气体检测技术直接带给一线工人",
-              "detail": "Hemel Today报道，一家本地企业将气体检测技术直接推广至一线工作人员，提升安全防护可及性。",
+              "headline": "新一代气体检测器提供热插拔功能、更低总拥有成本（TCO）和通过App指尖管理",
+              "detail": "AZoSensors报道新一代气体检测器具备热插拔、低TCO和App管理功能，提升用户体验。",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTjBvOWV6c1Z3cy1UcHdXemRLdnRXV0lLa2ZsX2IxWGhNY2liRG9TN2JNejdiNHRjT2JTd2VmQ3QwTC1aOEZYci1IU0RLSU1XRXdjdlZ2M2NRdFpGZkE?oc=5"
+            },
+            {
+              "headline": "本地企业将气体检测技术直接带到一线工人",
+              "detail": "Hemel Today报道本地企业将气体检测技术直接推广至一线工人，强调实用性与可及性。",
               "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGJ3UGVGbHRmQmRHSHVEWUU3bmprNngxNHdXSi1jVVpPazJQUi1lcWx3dTE2YnBiV1RWcjRXWEJXbEhoR2tnajd6TTBZT0lYUmZGblA1bjhMS3ZjTTl3VVU2QmpfV0I1VnNIQkxackxzb3VrZm4zejVJdlNUckY5OXFLR05vMjV6X1NFekZDQXJvdU9qUC1hekg3QUlnVGtVQnZ6VjNBd1NnQkJibUN0VUktLV95b3QwQVJrU3FnNkc?oc=5"
+            },
+            {
+              "headline": "日历比销售员卖出更多传感器",
+              "detail": "Quantisnow文章讨论传感器销售策略，强调日历（可能指定期维护或订阅模式）对销售的影响。",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbGpTNUxNR2hySDNvVzQyNDVNNHoyTUU4UWhnTUl4WVR2RHJubzZvSzRYSWRCZDZNY0ZxNUVRVi1mWUhUWURjWkdQUzlIOGRVS2lsYzRET1hKeVV3MXo0NlZ0NUhwcGkzajZTOTR4dVFMRjFlTE95VENDVnRMNk5WS2w5MURGdkNPTnZ2NUpxeGpXQ1JMSG5mTE94NGVWZWV0T09KU0RBc2MyUHJlYll2MzhFcnBYcVlzNXhmcQ?oc=5"
             }
           ]
         }
@@ -109,24 +124,34 @@
           "title": "下周市场机遇预测",
           "items": [
             {
-              "headline": " polymeric membrane reactor boosts CO2-to-methanol productivity by 74%",
-              "detail": "AZoM报道，聚合物膜反应器将CO2制甲醇的生产率提高了74%，为碳捕集与利用技术带来突破。",
+              "headline": "智能传感贴片+人工智能开启食品质量监测新时代",
+              "detail": "智能传感贴片结合AI用于食品质量监测，可能成为下周技术热点，关注相关传感器需求。",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5QTZDajYySGJITmRBRU5XSHpXZ0swYXplbWhyM1R0Y1YyRDZ4WE5TRnJ4bHhEYUd6bl9TQzN3NUF3Y09JVVhxLW5zT2pOdDctcmNqOXgyY3ZHQXJnUHFoSTBB?oc=5"
+            },
+            {
+              "headline": "聚合物膜反应器将CO2制甲醇生产率提高74%",
+              "detail": "AZoM报道聚合物膜反应器提升CO2制甲醇效率74%，可能推动碳捕集与利用相关传感器需求。",
               "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xcHRvUFY5ZHlCX1BabEtzLXNuLXROVEVmWVA5Z05jWWtjc1VIdUgwWks5UzEzZ2VkUFFNNlFUSUJPbnVpc3NGVnVBOWY2TG51M0M3Nkdn?oc=5"
             },
             {
               "headline": "膜法气体分离用于丙烯回收和碳捕集",
-              "detail": "ChemEngOnline报道，膜基气体分离技术已证明可用于丙烯回收和碳捕集，展示工业应用潜力。",
+              "detail": "ChemEngOnline报道膜法气体分离技术用于丙烯回收和碳捕集，可能带动气体传感器在工业过程监测中的应用。",
               "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazdoQlFwVjEzM1E3T09hNEJxSWRBM1NxOWRoRHZldVJscEVVcHpLX0JYeGY0YVhpcDYxTGx4blk2NjEtcDhpeUptQUpYN0lHMm9qX05YU0pIQ29WOTdORFR2UllIUXRkdWpINTRLMG9Za3J5YlVpWEdhdTVET3l5aFB1ZXNET1VBbnNHTTN5djEzaWRiUnMwMGxWVjlENjh5Z3ZuN1RYaTRNcEJ5MEw0MnYzeTNmWHJVX05mZnZoaWlCSklPMEE?oc=5"
             },
             {
               "headline": "印度首列氢动力列车推进绿色铁路交通",
-              "detail": "印度新闻信息局报道，印度首列氢动力列车亮相，推动绿色铁路交通发展，为氢能应用开辟新场景。",
+              "detail": "印度推出首列氢动力列车，推动绿色铁路，可能增加氢能检测与安全传感器需求。",
               "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RUmxVYno5QmJWSTNGMWZkX0k5cUp3UGFhUWRDeXVhekhnTDBPbkVPREU3OGlXS1Y2NV9VaUZNYWtJcVVZN0lhbVVuWWZ0TFBDa09WbmRkNkpSUk1TS2pITU9xV2ZoMnJCczJhZlVzWkR1WFJKMVR1YQ?oc=5"
             },
             {
-              "headline": "西班牙200MW电解槽项目选定EH2技术",
-              "detail": "pv magazine India报道，Reolum选择EH2技术用于西班牙200MW电解槽项目，推动绿氢规模化。",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2pYN0NWOTh4djBwTXRheEVTdmR6dE9XNHZUWXBTTHg1N1U4eVVLaDVTbnRoc3AwRXp3bnVQbFl1MThtYXhkSnJmemg5Y05BZldUc2JmUVMxTkhWRjNwdzZ5eGRjdkhrOW80Ym8tbWRxc1UyMi1JbWd6dDRYdVNTMExkc1JjQ2xCREJUSVhnejRKanZQN09ONVo4bmo0bWNRV0QtVEZBbVBWdFFGdjZSbmVzYWhkczNR?oc=5"
+              "headline": "2026年最佳烟雾探测器测试与评测",
+              "detail": "BobVila.com发布2026年最佳烟雾探测器评测，可能影响消费级烟雾报警器市场关注度。",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RVlRwMlZHTnlPMmtzdC02ZUIwN3FJNHh5Tlhzci1yYW1mai1EaFZpcWpyWkxSWWhaNEc4RUVSMjYyOFlNTmFSTVJuUEV5NkttNmcwejhFZ3J6cHhKM05zR255NA?oc=5"
+            },
+            {
+              "headline": "关于假冒烟雾报警器的新警告",
+              "detail": "WSTM报道假冒烟雾报警器警告，可能引发对认证检测和传感器质量关注。",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN2hXN1VSYkNMaDNYTU9lUkVGQU9XMjhtYTlsYk9pTkdadzRldnF6bXJlQjVmdklyVTA4d2RaaWNCLVJoZjRoLXQzd1VmeGwtdG15M3dLWnE2WEI5WDdJb1Y2WEFPX01YSTlsSkx1MnF0cFpQMUdLV3BIYmRpMmNlbw?oc=5"
             }
           ]
         }

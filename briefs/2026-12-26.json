@@ -1,21 +1,21 @@
 {
   "date": "2026-12-26",
-  "daily_summary": "气体探测市场持续增长，固定式火气系统与海上气体探测需求旺盛；IMO新规推动船舶气体探测升级；气体传感器行业预计2035年达37.8亿美元；火焰探测领域关注烟雾报警器质量与标准。",
+  "daily_summary": "气体探测市场持续增长，气体传感器行业预计2035年达37.8亿美元，固定式火气探测系统与海上气体探测系统受关注；火焰探测领域烟雾报警器评测与假冒警告并存；垂直领域储能、数据中心、船舶、半导体均有动态；气体及火焰传感器方面汉威科技强调科技创新，国际巨头霍尼韦尔推进低碳技术。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "全球气体探测市场保持增长态势，固定式火气检测系统、海上气体检测系统及空气质量监测系统均呈现积极前景；IMO新规对船舶气体检测提出更高要求；新一代气体探测器强调热插拔、低总拥有成本及App管理。",
+      "market_overview": "气体探测市场保持增长态势，固定式火气探测系统、海上气体探测系统及空气质量监测系统均有新报告发布；新一代气体探测器强调热插拔、低总拥有成本及App管理；IMO新规对船用气体探测提出更高要求。",
       "policies": [
         {
           "standard": "IMO requirements",
           "status": "更新中",
-          "content": "国际海事组织（IMO）对船舶气体检测的要求发生变化，影响船用气体探测系统的设计与应用。"
+          "content": "国际海事组织（IMO）要求变化对船用气体探测的影响，涉及船舶气体检测系统的合规性调整。"
         }
       ],
       "market_data": [
         {
-          "value": "USD 3,943.1 million",
-          "label": "海上气体检测系统市场规模（预测）"
+          "value": "USD 3,943.1",
+          "label": "海上气体探测系统市场规模（单位未明确，可能为百万美元）"
         }
       ],
       "products": [
@@ -43,7 +43,7 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "火焰探测领域关注烟雾报警器产品质量与标准，2026年最佳烟雾探测器评测发布，同时出现假冒烟雾报警器警告，提示市场需加强质量监管。",
+      "market_overview": "火焰探测领域关注烟雾报警器产品评测与假冒产品警告，消费者安全意识提升；固定式火气探测系统市场报告涵盖火焰探测部分。",
       "policies": [],
       "market_data": [],
       "products": []
@@ -56,8 +56,8 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "塔吉克斯坦古利斯坦变电站40兆伏安变压器投运，储能与电网基础设施持续建设。",
-            "西班牙200 MW电解槽项目选定EH2，氢能储能规模扩大。"
+            "塔吉克斯坦古利斯坦变电站40兆伏安变压器投运，储能基础设施持续建设。",
+            "西班牙Reolum选择EH2为200 MW电解槽项目，氢能储能领域动态。"
           ]
         },
         {
@@ -65,7 +65,8 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "韩国纳米技术院公布京畿道“量子-半导体融合项目”成果，数据中心相关半导体技术受关注。"
+            "霍尼韦尔连接自动化正在重新定义机场运营，数据中心自动化趋势类似。",
+            "智能传感贴片与人工智能结合开启食品质量监测新时代，传感技术在数据中心环境监测有潜在应用。"
           ]
         },
         {
@@ -73,7 +74,8 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO requirements变化对船用气体检测提出新要求，推动船舶安全监测升级。"
+            "IMO要求变化对船用气体探测提出新要求，船舶安全检测市场受关注。",
+            "海上气体探测系统市场预计达到39.431亿美元（或百万美元），船舶行业需求推动。"
           ]
         },
         {
@@ -81,22 +83,33 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "韩国量子-半导体融合项目成果公布，半导体技术创新持续推进。"
+            "韩国纳米技术院公布京畿道“量子-半导体融合项目”成果，半导体技术研发持续推进。",
+            "气体传感器在半导体制造环境监测中具有应用潜力。"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器行业预计2035年达到37.8亿美元，市场持续增长；新一代气体探测器具备热插拔、低TCO和App管理功能；膜分离技术用于丙烯回收和碳捕集取得进展。",
+      "market_overview": "气体传感器行业预计2035年达到37.8亿美元，市场持续增长；汉威科技强调科技创新抢占赛道；霍尼韦尔推出新一代吸附剂用于低碳沼气升级，并推进生物原油升级模块技术。",
       "policies": [],
       "market_data": [
         {
-          "value": "USD 3.78 billion",
-          "label": "气体传感器行业市场规模（2035年预测）"
+          "value": "3.78 billion",
+          "label": "气体传感器行业市场规模（2035年，美元）"
         }
       ],
       "products": [
+        {
+          "brand": "汉威",
+          "region": "国内",
+          "items": [
+            {
+              "text": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
+            }
+          ]
+        },
         {
           "brand": "Honeywell",
           "region": "国外",
@@ -104,6 +117,10 @@
             {
               "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
               "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
+            },
+            {
+              "text": "Honeywell Technologies and Abundia Advance Innovative Biocrude Upgrading Modular Technology to Produce Low-Carbon Fuels from Biomass",
+              "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNNzZsVTVkTjFBYUNIVklmQVZjM3JnTVN0bHRHamVxSTFMVl95cnY1YkNVaUxPX1JDWHZoTWNIOTFKZkF4bmhuTFRQcUc5ajFaSy03N0lpcW9naU1kMnRhc2xyUnM5TEFKY0YxNi1GRDd4eE1LRU5GeEdHMEhvZWRJUkNUM2dvVUlRcVBFQ1pyb2huNWdSYlJjeTNsQTBYQ0YwUDgwcFduUm5jNU9mY011dlZZc0VzYTQydDNVSW9rdW9UcUNXblZGVjVkN1NrRHV2TEVNQVY1dlZzVjRDZmt5OTE2OEtkMGhJTWRiVVBTZ2dOYzk2LWJ1Ym1SVHlNY1lvNEZVUVRBSjlROWpWa0R3bW4wb2FhZFV6UmwzWQ?oc=5"
             }
           ]
         }
