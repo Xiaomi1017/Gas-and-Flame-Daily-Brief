@@ -1,15 +1,15 @@
 {
   "date": "2026-12-27",
-  "daily_summary": "气体探测市场持续增长，固定式火气系统与海上气体探测需求旺盛；储能项目全球推进，船舶IMO新规驱动气体检测升级；气体传感器市场预计2035年达37.8亿美元。",
+  "daily_summary": "气体探测市场持续增长，固定式火灾与气体检测系统及气体传感器行业报告发布；火焰探测领域关注烟雾报警器质量与电池安全；储能、数据中心、船舶、半导体等垂直领域动态活跃；气体传感器技术向低功耗、智能化演进。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "固定式火气探测系统市场2026-2031年报告发布，海上气体探测系统市场预计达39.431亿美元，气体传感器行业2035年价值37.8亿美元；新一代气体探测器支持热插拔与App管理，降低TCO；IMO新规推动船舶气体检测升级。",
+      "market_overview": "气体探测市场保持增长态势，固定式火灾与气体检测系统、海上气体检测系统以及空气质量监测系统均发布最新市场报告，行业规模持续扩大。新一代气体探测器强调热插拔、低总拥有成本及App管理功能。IMO法规变化对船用气体检测提出新要求。",
       "policies": [],
       "market_data": [
         {
-          "value": "3.78 billion",
-          "label": "Gas Sensor Industry worth by 2035"
+          "value": "$3.78 billion by 2035",
+          "label": "Gas Sensor Industry worth"
         },
         {
           "value": "USD 3,943.1",
@@ -28,12 +28,12 @@
           ]
         },
         {
-          "brand": "Honeywell",
+          "brand": "Microwatt Controls",
           "region": "国外",
           "items": [
             {
-              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
-              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
+              "text": "Microwatt Controls: Connecting Industrial Innovation With Safer, Smarter Field Operations",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVVliZi1kTHR6MXJROTE4S1NXaFc1RW55c1JLejNhaDhId0UzUmI5c2FxWWNNbWtXd1RreUNnVzdXTEhyWXdKUEplWkNxZlZ1YmhRbVRuVXktWjNZZ256eC1PLWdzZWRaRzFUOHVhcXNhNWktRWJwZHZRU3hNeWdqdGRwUVMtdmNpMFlHMkIwUFFHbnd3a08wakFNV1ktNWNhM2RTVWxuaWFFWGYyN2RobmhDUU5Hc0Zo?oc=5"
             }
           ]
         }
@@ -41,7 +41,7 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "烟雾探测器评测与假冒烟雾报警器警告受到关注，电池火灾风险宣传加强。",
+      "market_overview": "火焰探测领域关注烟雾报警器产品质量与安全，2026年最佳烟雾探测器评测发布，同时出现假冒烟雾报警器警告以及电池危险警示广告。",
       "policies": [],
       "market_data": [],
       "products": []
@@ -69,7 +69,7 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO要求变化对船舶气体检测的影响"
+            "IMO要求变化对船用气体检测的影响"
           ]
         },
         {
@@ -77,19 +77,19 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "韩国纳米技术院公布京畿道量子-半导体融合项目成果"
+            "韩国纳米技术院公布京畿道“量子-半导体融合项目”成果"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器行业预计2035年达37.8亿美元；膜基气体分离在丙烯回收与碳捕集方面得到演示；空气质量监测系统市场2026-2031年报告发布。",
+      "market_overview": "气体传感器行业预计2035年达到37.8亿美元，膜基气体分离技术在丙烯回收和碳捕获方面取得演示进展，传感器营销策略受到关注。",
       "policies": [],
       "market_data": [
         {
-          "value": "3.78 billion",
-          "label": "Gas Sensor Industry worth by 2035"
+          "value": "$3.78 billion by 2035",
+          "label": "Gas Sensor Industry worth"
         }
       ],
       "products": [
