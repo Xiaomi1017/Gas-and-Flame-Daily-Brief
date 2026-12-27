@@ -1,16 +1,12 @@
 {
   "date": "2026-12-27",
-  "daily_summary": "气体探测市场持续增长，固定式火灾与气体检测系统及气体传感器行业报告发布；火焰探测领域关注烟雾报警器质量与电池安全；储能、数据中心、船舶、半导体等垂直领域动态活跃；气体传感器技术向低功耗、智能化演进。",
+  "daily_summary": "气体探测市场报告发布，海上气体探测系统市场预计达39.431亿美元；火焰探测领域关注AI烟雾相机与假冒烟雾报警器；储能、数据中心、船舶、半导体垂直领域动态活跃；气体传感器技术进展包括膜分离和金属介导膜张力传感器。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "气体探测市场保持增长态势，固定式火灾与气体检测系统、海上气体检测系统以及空气质量监测系统均发布最新市场报告，行业规模持续扩大。新一代气体探测器强调热插拔、低总拥有成本及App管理功能。IMO法规变化对船用气体检测提出新要求。",
+      "market_overview": "固定式火灾和气体探测系统市场报告发布，海上气体探测系统市场预计增长至39.431亿美元，温室气体监测和空气质量监测市场也受到关注。IMO要求变化对船用气体探测产生影响。",
       "policies": [],
       "market_data": [
-        {
-          "value": "$3.78 billion by 2035",
-          "label": "Gas Sensor Industry worth"
-        },
         {
           "value": "USD 3,943.1",
           "label": "Offshore Gas Detection System Market to Reach"
@@ -26,22 +22,12 @@
               "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1meXF6VGEyaXNzMjZlTlJmZkQwNmxzU0U1VUw4RDFLcmRiREZ1c25DdUhobDFZTWxHVEpURFpHSTZFU3RNZWFpYncyTWlaVTl6R1ZzSA?oc=5"
             }
           ]
-        },
-        {
-          "brand": "Microwatt Controls",
-          "region": "国外",
-          "items": [
-            {
-              "text": "Microwatt Controls: Connecting Industrial Innovation With Safer, Smarter Field Operations",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVVliZi1kTHR6MXJROTE4S1NXaFc1RW55c1JLejNhaDhId0UzUmI5c2FxWWNNbWtXd1RreUNnVzdXTEhyWXdKUEplWkNxZlZ1YmhRbVRuVXktWjNZZ256eC1PLWdzZWRaRzFUOHVhcXNhNWktRWJwZHZRU3hNeWdqdGRwUVMtdmNpMFlHMkIwUFFHbnd3a08wakFNV1ktNWNhM2RTVWxuaWFFWGYyN2RobmhDUU5Hc0Zo?oc=5"
-            }
-          ]
         }
       ]
     },
     {
       "name": "火焰探测",
-      "market_overview": "火焰探测领域关注烟雾报警器产品质量与安全，2026年最佳烟雾探测器评测发布，同时出现假冒烟雾报警器警告以及电池危险警示广告。",
+      "market_overview": "AI烟雾相机在试验中不会取代现有火灾探测，同时出现假冒烟雾报警器警告和电池危险广告，烟雾探测器产品评测受到关注。",
       "policies": [],
       "market_data": [],
       "products": []
@@ -69,7 +55,7 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO要求变化对船用气体检测的影响"
+            "IMO要求变化对船用气体探测的影响"
           ]
         },
         {
@@ -84,22 +70,17 @@
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器行业预计2035年达到37.8亿美元，膜基气体分离技术在丙烯回收和碳捕获方面取得演示进展，传感器营销策略受到关注。",
+      "market_overview": "膜基气体分离技术用于丙烯回收和碳捕获，金属介导膜张力传感器研究取得进展，传感器销售策略受到关注。",
       "policies": [],
-      "market_data": [
-        {
-          "value": "$3.78 billion by 2035",
-          "label": "Gas Sensor Industry worth"
-        }
-      ],
+      "market_data": [],
       "products": [
         {
-          "brand": "汉威",
-          "region": "国内",
+          "brand": "Membrane",
+          "region": "国外",
           "items": [
             {
-              "text": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
+              "text": "Membrane-based gas separation demonstrated for propylene recovery and carbon capture",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazdoQlFwVjEzM1E3T09hNEJxSWRBM1NxOWRoRHZldVJscEVVcHpLX0JYeGY0YVhpcDYxTGx4blk2NjEtcDhpeUptQUpYN0lHMm9qX05YU0pIQ29WOTdORFR2UllIUXRkdWpINTRLMG9Za3J5YlVpWEdhdTVET3l5aFB1ZXNET1VBbnNHTTN5djEzaWRiUnMwMGxWVjlENjh5Z3ZuN1RYaTRNcEJ5MEw0MnYzeTNmWHJVX05mZnZoaWlCSklPMEE?oc=5"
             }
           ]
         }
