@@ -1,15 +1,15 @@
 {
   "date": "2026-12-28",
-  "daily_summary": "全球气体探测市场持续增长，海上气体探测系统预计达39.4亿美元，IMO新规推动船舶气体检测升级；火焰探测领域AI烟雾相机试验引发关注，但暂不替代现有火灾探测；储能、数据中心、船舶、半导体等垂直领域需求活跃。",
+  "daily_summary": "全球气体探测市场持续增长，海上气体探测系统预计达39.4亿美元；储能项目在蒙古和意大利推进；IMO新规影响船舶气体检测；气体传感器市场2025-2035年展望发布。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "气体探测市场保持增长态势，固定式火灾与气体探测系统、温室气体监测、空气质量监测等细分领域均发布新报告；海上气体探测系统市场规模预计达39.4亿美元；IMO新规对船舶气体检测提出更高要求；汉威科技等国内企业积极以科技创新抢占赛道。",
+      "market_overview": "气体探测市场保持增长态势，固定式火灾和气体探测系统、海上气体探测系统以及空气质量监测系统均有新报告发布，海上气体探测系统市场规模预计达39.4亿美元。IMO requirements变化对船舶气体检测提出新要求。",
       "policies": [],
       "market_data": [
         {
           "value": "USD 3,943.1",
-          "label": "Offshore Gas Detection System Market to Reach USD 3,943.1"
+          "label": "Offshore Gas Detection System Market to Reach"
         }
       ],
       "products": [
@@ -32,36 +32,15 @@
               "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1meXF6VGEyaXNzMjZlTlJmZkQwNmxzU0U1VUw4RDFLcmRiREZ1c25DdUhobDFZTWxHVEpURFpHSTZFU3RNZWFpYncyTWlaVTl6R1ZzSA?oc=5"
             }
           ]
-        },
-        {
-          "brand": "汉威科技",
-          "region": "国内",
-          "items": [
-            {
-              "text": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
-            }
-          ]
         }
       ]
     },
     {
       "name": "火焰探测",
-      "market_overview": "火焰探测领域，AI烟雾相机在澳大利亚新试验中显示不会替代现有火灾探测系统；假冒烟雾报警器引发安全警告；苏格兰消防与救援服务发布电池危险警告广告；2026年最佳烟雾探测器评测发布。",
+      "market_overview": "火焰探测领域关注烟雾报警器质量与新技术试验，包括假冒烟雾报警器警告、AI烟雾摄像头试验以及电池安全宣传。",
       "policies": [],
       "market_data": [],
-      "products": [
-        {
-          "brand": "FLIR Systems",
-          "region": "国外",
-          "items": [
-            {
-              "text": "FLIR Systems",
-              "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1aTVBJTUpPVnBISEFqYm9uVzNHOEpDSl96VG1idzEtNXVWd05oUHJYSjZKZ29yYS1DVXF0UA?oc=5"
-            }
-          ]
-        }
-      ]
+      "products": []
     },
     {
       "name": "垂直领域",
@@ -102,17 +81,17 @@
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场发布2025-2035年规模、份额及增长分析报告；膜基气体分离技术在丙烯回收和碳捕集方面得到演示；金属介导的膜张力传感器研究发表于Nature。",
+      "market_overview": "气体传感器市场2025-2035年增长分析发布，温室气体监测市场也有规模报告。汉威科技强调科技创新抢占赛道。",
       "policies": [],
       "market_data": [],
       "products": [
         {
-          "brand": "Membrane",
-          "region": "国外",
+          "brand": "汉威",
+          "region": "国内",
           "items": [
             {
-              "text": "Membrane-based gas separation demonstrated for propylene recovery and carbon capture",
-              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazdoQlFwVjEzM1E3T09hNEJxSWRBM1NxOWRoRHZldVJscEVVcHpLX0JYeGY0YVhpcDYxTGx4blk2NjEtcDhpeUptQUpYN0lHMm9qX05YU0pIQ29WOTdORFR2UllIUXRkdWpINTRLMG9Za3J5YlVpWEdhdTVET3l5aFB1ZXNET1VBbnNHTTN5djEzaWRiUnMwMGxWVjlENjh5Z3ZuN1RYaTRNcEJ5MEw0MnYzeTNmWHJVX05mZnZoaWlCSklPMEE?oc=5"
+              "text": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
             }
           ]
         }
