@@ -1,11 +1,17 @@
 {
   "date": "2026-12-29",
-  "daily_summary": "今日气体探测与火焰探测市场关注国际标准合规与技术创新，储能、数据中心、船舶及半导体领域需求持续增长，气体传感器市场预计2025-2035年保持增长。",
+  "daily_summary": "气体探测市场受IMO新规和海上需求推动，火焰探测标准国际化，传感器市场持续增长，垂直领域如半导体特气、船舶安全等受关注。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "气体探测市场受工业安全、环境监测及新能源需求驱动， offshore 和绿色能源应用成为增长点，国际标准（如IMO）更新推动技术升级。",
-      "policies": [],
+      "market_overview": "气体探测市场在海上油气、工业安全和环境监测需求驱动下持续增长，IMO新规对船舶气体检测提出更高要求，固定式火气系统市场预计2026-2031年稳步扩张。",
+      "policies": [
+        {
+          "standard": "IMO requirements",
+          "status": "更新中",
+          "content": "国际海事组织（IMO）对船舶气体检测的要求发生变化，影响海上气体检测系统的设计与合规。"
+        }
+      ],
       "market_data": [
         {
           "value": "USD 3,943.1",
@@ -13,16 +19,6 @@
         }
       ],
       "products": [
-        {
-          "brand": "Honeywell",
-          "region": "国外",
-          "items": [
-            {
-              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
-              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
-            }
-          ]
-        },
         {
           "brand": "Consilium Safety Group",
           "region": "国外",
@@ -33,6 +29,30 @@
             }
           ]
         },
+        {
+          "brand": "Honeywell",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "火焰探测",
+      "market_overview": "火焰探测市场关注国际标准合规和产品可靠性，烟雾报警器存在假冒产品警告，固定式火气系统市场报告涵盖火焰探测部分。",
+      "policies": [
+        {
+          "standard": "国际火焰探测标准",
+          "status": "现行",
+          "content": "国际火焰探测标准合规性指南，涉及不同地区的认证要求。"
+        }
+      ],
+      "market_data": [],
+      "products": [
         {
           "brand": "FLIR Systems",
           "region": "国外",
@@ -46,13 +66,6 @@
       ]
     },
     {
-      "name": "火焰探测",
-      "market_overview": "火焰探测市场注重国际标准合规与产品可靠性，烟雾报警器评测与假冒产品警告反映市场关注质量安全。",
-      "policies": [],
-      "market_data": [],
-      "products": []
-    },
-    {
       "name": "垂直领域",
       "segments": [
         {
@@ -60,8 +73,8 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "中国能建承建蒙古国50兆瓦/200兆瓦时储能电站投运，储能项目国际化推进。",
-            "新疆10万吨绿氢制60万吨绿氨项目PC招标，绿氢储能联动发展。"
+            "韩国南部发电投运19座高速公路光伏电站，推动储能配套需求。",
+            "新疆10万吨绿氢制60万吨绿氨项目PC招标，涉及储能与氢能结合。"
           ]
         },
         {
@@ -69,7 +82,7 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "Honeywell与宾汉姆顿大学合作开展数据中心相关研究，关注能效与安全。"
+            "无直接相关新闻。"
           ]
         },
         {
@@ -77,7 +90,7 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO要求变化影响船用气体探测，推动船舶安全设备升级。"
+            "IMO requirements变化对船舶气体检测提出新要求，影响船舶安全系统。"
           ]
         },
         {
@@ -85,15 +98,15 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "电子特气用量是光刻胶的两倍以上，半导体材料需求突出。",
-            "韩国纳米技术院公布京畿道量子-半导体融合项目成果，促进技术融合。"
+            "特气用量是光刻胶的两倍还多，电子特气在半导体材料中地位凸显。",
+            "韩国纳米技术院公布京畿道“量子-半导体融合项目”成果。"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场预计2025-2035年持续增长，应用领域扩展至空气质量监测、温室气体监测等，技术创新活跃。",
+      "market_overview": "气体传感器市场2025-2035年预计持续增长，空气质量监测系统市场2026-2031年扩张，膜分离技术用于丙烯回收和碳捕集。",
       "policies": [],
       "market_data": [],
       "products": [
