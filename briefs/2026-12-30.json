@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-30",
+  "daily_summary": "气体探测市场持续增长，海上气体探测系统预计达39.4亿美元，IMO新规推动船舶气体检测升级；火焰探测领域烟雾报警器质量与假冒问题受关注；半导体特气用量突出，绿氢绿氨项目推进。",
+  "categories": [
+    {
+      "name": "气体探测",
+      "market_overview": "气体探测市场保持增长态势，固定式火灾与气体探测系统、温室气体监测、空气质量监测系统等细分领域均有新报告发布；海上气体探测系统市场规模预计达39.4亿美元；IMO新规对船舶气体检测提出更高要求；燃气安全在小区庭院场景受到重视。",
+      "policies": [
+        {
+          "standard": "IMO requirements",
+          "status": "更新中",
+          "content": "国际海事组织（IMO）要求变化对船舶气体检测的影响，推动船用气体探测系统升级。"
+        }
+      ],
+      "market_data": [
+        {
+          "value": "USD 3,943.1",
+          "label": "海上气体探测系统市场规模（百万美元）"
+        }
+      ],
+      "products": [
+        {
+          "brand": "Consilium Safety Group",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Consilium Safety Group - Fire and Gas Detection",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1meXF6VGEyaXNzMjZlTlJmZkQwNmxzU0U1VUw4RDFLcmRiREZ1c25DdUhobDFZTWxHVEpURFpHSTZFU3RNZWFpYncyTWlaVTl6R1ZzSA?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Honeywell",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "火焰探测",
+      "market_overview": "火焰探测领域关注烟雾报警器产品质量与假冒问题，2026年最佳烟雾探测器评测发布，同时提醒消费者警惕假冒烟雾报警器；冬季取暖设备安全也受到关注。",
+      "policies": [],
+      "market_data": [],
+      "products": [
+        {
+          "brand": "FLIR Systems",
+          "region": "国外",
+          "items": [
+            {
+              "text": "FLIR Systems",
+              "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1aTVBJTUpPVnBISEFqYm9uVzNHOEpDSl96VG1idzEtNXVWd05oUHJYSjZKZ29yYS1DVXF0UA?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "垂直领域",
+      "segments": [
+        {
+          "title": "储能行业",
+          "icon": "🔋",
+          "color": "green",
+          "points": [
+            "新疆10万吨绿氢制60万吨绿氨项目第三标段PC招标，绿氢绿氨储能相关项目推进。",
+            "西班牙Reolum选择EH2为200MW电解槽项目，绿氢储能需求增长。"
+          ]
+        },
+        {
+          "title": "数据中心",
+          "icon": "🖥️",
+          "color": "orange",
+          "points": [
+            "本日素材中未涉及数据中心相关新闻。"
+          ]
+        },
+        {
+          "title": "船舶行业",
+          "icon": "🚢",
+          "color": "blue",
+          "points": [
+            "IMO要求变化对船舶气体检测提出新要求，推动船用气体探测系统升级。",
+            "印度首列氢动力列车推进绿色铁路交通，氢能船舶与轨道交通应用受关注。"
+          ]
+        },
+        {
+          "title": "半导体行业",
+          "icon": "💻",
+          "color": "purple",
+          "points": [
+            "电子特气用量是光刻胶的两倍还多，半导体材料中电子特气需求突出。",
+            "韩国纳米技术院公布京畿道“量子-半导体融合项目”成果，半导体技术研发持续推进。"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "气体及火焰传感器",
+      "market_overview": "气体传感器市场2025-2035年增长分析报告发布，传感器销售策略受关注；膜法气体分离在丙烯回收和碳捕获中展示应用；单次使用通气过滤器市场受生物工艺推动增长。",
+      "policies": [],
+      "market_data": [],
+      "products": [
+        {
+          "brand": "汉威",
+          "region": "国内",
+          "items": [
+            {
+              "text": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
