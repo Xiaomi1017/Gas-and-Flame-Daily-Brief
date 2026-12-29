@@ -1,6 +1,6 @@
 {
   "date": "本周要闻汇总",
-  "daily_summary": "本周传感器与检测领域呈现政策标准趋严、绿氢与光伏项目加速落地、大厂在气体检测与能效产品上持续创新的趋势。",
+  "daily_summary": "本周全球能源转型与低碳技术投资持续活跃，气体检测与传感器市场在政策与安全需求驱动下稳步增长，大厂在低碳燃料与暖通领域推出新品，传感器巨头汉威科技强调科技创新。",
   "categories": [
     {
       "name": "一、宏观趋势与政策风向",
@@ -9,13 +9,8 @@
           "title": "核心政策与标准变化",
           "items": [
             {
-              "headline": "Fire detection standards: navigating international compliance",
-              "detail": "国际消防检测标准合规性解读，涉及全球市场准入要求。",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2MWI0SlgzWS1NUGszblhxNEFTbFdmSTN4ejFxS0QwT3M5RDI2ZXFabE5kZFhCS2JiSDhYVS14SXJSRVJ3d2NnREVMY3FjZmh6bS1sM1plMlJPVEIzT21ESVVwd01vR0c5dlZRQXI0QjV3cWxiOGxJU3IzNA?oc=5"
-            },
-            {
-              "headline": "What changing IMO requirements mean for marine gas detection",
-              "detail": "国际海事组织（IMO）新规对船舶气体检测设备的影响分析。",
+              "headline": "IMO requirements changing for marine gas detection",
+              "detail": "国际海事组织（IMO）新规对船舶气体检测提出更高要求，推动海事安全监测市场升级。",
               "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUh3RzB5MEhrQUlwOXpDODVzZ0NNX3l3N3R6eng2azVOUDlTTkJBYVJlYk1uRlBtczZFcHJPdWtfMjQ5R3NGVkQ4SlptbFNNMVJrbjZlamVHa1k3bElxck5DTzc4N0FuVlZ1dk16ZHNzWGQ3YXB4dktKMG02YmstM1h5UXVOSE1HdG9Ba0ZzLTlJMnc1RHRYdnU0RTRXNmFLTXdfd2x3?oc=5"
             }
           ]
@@ -25,27 +20,27 @@
           "items": [
             {
               "headline": "韩国南部发电投运19座高速公路光伏电站",
-              "detail": "韩国南部发电在高速公路沿线投运19座光伏电站，推动交通能源融合。",
+              "detail": "韩国南部发电公司在高速公路沿线投运19座光伏电站，探索交通能源融合新模式。",
               "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBocWk5X2RKSTVrWjlQUnQwbHpZbHg1OUljb1dzRHF5ZmFpUTl1a3JLVGZVODJnc09vTldQS2U1ZFJUUkhaRTlRamFPSlpXcGVnQU5sZWFpNUU?oc=5"
             },
             {
-              "headline": "新疆10万吨绿氢制60万吨绿氨项目第三标段 PC 招标",
-              "detail": "新疆大型绿氢制绿氨项目启动第三标段PC招标，绿氢产业链持续扩张。",
+              "headline": "新疆10万吨绿氢制60万吨绿氨项目第三标段PC招标",
+              "detail": "新疆大型绿氢制绿氨项目进入第三标段采购施工招标阶段，绿氢产业链加速落地。",
               "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TaHBVQ05hZVdCMTk0d1poc0FHb3hoNFdSUWUyQUhaeEo0cmU2M25kVE93Q1NBR0pJaU9YRDdYZFZ2c0VfVTZyai1wdTJmYnJacXEtNA?oc=5"
             },
             {
-              "headline": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
-              "detail": "西班牙Reolum选择EH2公司200MW电解槽，欧洲绿氢项目加速。",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUpGamN6NS01bUxVemZ0YVBreEptYmI4N2tNbzVtX1BJbENiMzJ3RU9TaWI1ZUlRZk1aRUx4ZWRBbnhxdk1qaU84UzB1Rm55ZVBJdjd2RkFac2RPTGtDN01tc2VCVHVQWE9tSENQb1l2em9TaE4xb0xJU0N6SnJkZUhHYTViVGE4RFR5NThDemUxaUctLXpWeGw2dXo4bEs0VUVaVFQ1akctc0cxOUN0RQ?oc=5"
-            },
-            {
               "headline": "India's First Hydrogen-Powered Train: Advancing Green Rail Mobility",
-              "detail": "印度首列氢动力列车推进绿色铁路交通。",
+              "detail": "印度首列氢动力列车推进绿色铁路交通，氢能应用场景向轨道交通延伸。",
               "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RUmxVYno5QmJWSTNGMWZkX0k5cUp3UGFhUWRDeXVhekhnTDBPbkVPREU3OGlXS1Y2NV9VaUZNYWtJcVVZN0lhbVVuWWZ0TFBDa09WbmRkNkpSUk1TS2pITU9xV2ZoMnJCczJhZlVzWkR1WFJKMVR1YQ?oc=5"
             },
             {
+              "headline": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
+              "detail": "西班牙200MW电解槽项目选定EH2技术，欧洲绿氢产能建设持续推进。",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUpGamN6NS01bUxVemZ0YVBreEptYmI4N2tNbzVtX1BJbENiMzJ3RU9TaWI1ZUlRZk1aRUx4ZWRBbnhxdk1qaU84UzB1Rm55ZVBJdjd2RkFac2RPTGtDN01tc2VCVHVQWE9tSENQb1l2em9TaE4xb0xJU0N6SnJkZUhHYTViVGE4RFR5NThDemUxaUctLXpWeGw2dXo4bEs0VUVaVFQ1akctc0cxOUN0RQ?oc=5"
+            },
+            {
               "headline": "Membrane-based gas separation demonstrated for propylene recovery and carbon capture",
-              "detail": "膜法气体分离技术在丙烯回收和碳捕集方面得到验证。",
+              "detail": "膜法气体分离技术在丙烯回收和碳捕集领域得到验证，工业气体处理技术取得进展。",
               "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazdoQlFwVjEzM1E3T09hNEJxSWRBM1NxOWRoRHZldVJscEVVcHpLX0JYeGY0YVhpcDYxTGx4blk2NjEtcDhpeUptQUpYN0lHMm9qX05YU0pIQ29WOTdORFR2UllIUXRkdWpINTRLMG9Za3J5YlVpWEdhdTVET3l5aFB1ZXNET1VBbnNHTTN5djEzaWRiUnMwMGxWVjlENjh5Z3ZuN1RYaTRNcEJ5MEw0MnYzeTNmWHJVX05mZnZoaWlCSklPMEE?oc=5"
             }
           ]
@@ -60,23 +55,18 @@
           "items": [
             {
               "headline": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
-              "detail": "霍尼韦尔推出新一代吸附剂，专用于低碳沼气提纯。",
+              "detail": "霍尼韦尔推出新一代吸附剂，专用于低碳沼气提纯，强化其在清洁能源技术领域的布局。",
               "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
             },
             {
-              "headline": "Honeywell Technologies appoints Udit Batra to board of directors",
-              "detail": "霍尼韦尔任命Udit Batra为董事会成员。",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYW02NkN6OXhZVzdOTmdnR1dYMHpKNkgtYmk5azlmZEZndzU5U0dPb1lwV25BbHQ2RkxkODFlNC1TQTlxd0liNFVHWEZWMEZ1c3BoMDNpMWx4TXhBdzJLUUwzODVrOWxSLTJSckRkWGt5bEZiOV8xR3VobTV1ZXN2YUFRd01lR2x4cW1neWxvYi11R3FFMUhuWjl0ek9EcFhEWllqZ3BlSVc0eThNcUhJYXZQVTR0LVlaVGwybHVrb2YwQQ?oc=5"
+              "headline": "Honeywell Technologies and Abundia Advance Innovative Biocrude Upgrading Modular Technology to Produce Low-Carbon Fuels from Biomass",
+              "detail": "霍尼韦尔与Abundia合作推进生物原油升级模块化技术，利用生物质生产低碳燃料。",
+              "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNNzZsVTVkTjFBYUNIVklmQVZjM3JnTVN0bHRHamVxSTFMVl95cnY1YkNVaUxPX1JDWHZoTWNIOTFKZkF4bmhuTFRQcUc5ajFaSy03N0lpcW9naU1kMnRhc2xyUnM5TEFKY0YxNi1GRDd4eE1LRU5GeEdHMEhvZWRJUkNUM2dvVUlRcVBFQ1pyb2huNWdSYlJjeTNsQTBYQ0YwUDgwcFduUm5jNU9mY011dlZZc0VzYTQydDNVSW9rdW9UcUNXblZGVjVkN1NrRHV2TEVNQVY1dlZzVjRDZmt5OTE2OEtkMGhJTWRiVVBTZ2dOYzk2LWJ1Ym1SVHlNY1lvNEZVUVRBSjlROWpWa0R3bW4wb2FhZFV6UmwzWQ?oc=5"
             },
             {
               "headline": "Bosch launches standard-efficiency HVAC lineup in North America",
-              "detail": "博世在北美推出标准能效HVAC产品线。",
+              "detail": "博世在北美推出标准能效暖通空调产品线，扩展其建筑技术业务。",
               "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSENsb20ybFBlREsxbWUyc1AxYXA0MGtKcHZtRm9nX3BicFB5S2laV1BZX2prTlBzSXNVdjNRbHh5MG9tV25ia1RGbEQ3NEVtRzMzUHRyRzVXdzBRSGZUM0tMR3M5NjB6cml3QjBVODJJRkNnenA1UkhBN2pYYTlha05mZkhGVl9LWk5PRU80dm1YTWh1YTE1U0YwYU5aUQ?oc=5"
-            },
-            {
-              "headline": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
-              "detail": "汉威科技强调科技创新，布局传感器赛道。",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
             }
           ]
         },
@@ -84,54 +74,9 @@
           "title": "传感器巨头动态",
           "items": [
             {
-              "headline": "Fixed Fire and Gas Detection Systems Market Report 2026-2031, by Product, Geo, Tech",
-              "detail": "固定式火灾与气体检测系统市场报告发布，涵盖产品、区域与技术。",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTGNXRVZjYS1EQkx4ZTExTVNsUHZiZWQwUkxDZVZHTWVYcHhnZzFPOF8zZk5aVkYtY21CUDdldTRXcGREaUpWbkJBNDBjYUZSbVpFdUxwRTNONkpEdWpYSjltVjMwNUNOckNLeVdkTmVzM0lvRVFHMTZDMG55c1hRRDdwZVRnNGtpUVZfT2tPQ29lQ2M1Y2ZHZ0xQVjh3ckJfMWdJd3ZXOENfZw?oc=5"
-            },
-            {
-              "headline": "Gas Sensor Market Size, Share, Latest Trends & Growth Analysis, 2025-2035",
-              "detail": "气体传感器市场趋势与增长分析报告。",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVExcXlZUV9LRnh3c1AzVGpiQ0NwcnJuMlp2R0p4ZXViQjhWY2dsdTllX0FJMktCbTlqQnZnRFp3NE93WWQ5dndJWXdYVEFnajVGYThiVFY3azRuRTFSUUs3N1YxNno3Uk9PaXlxTmtHY0R6THhYNUx2SWFxWHg3OGdUU3htbnpS?oc=5"
-            },
-            {
-              "headline": "Air Quality Monitoring System Market Report 2026-2031, By Product, Pollutant, and Geo",
-              "detail": "空气质量监测系统市场报告。",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNmVzV0dCb1gzU1MxV3VwTE9weTlMTlFMU09Ed1hXa3M3Sms1aDZBRWx0enlKVjh5Mzl1RThRQmNPZ2pTRWs3Zl9EM3ltaEJFeGlIdWNhNVVtTVNvZEgyYzQxMm5uQ3Itd2s2V1RhZTBBM0ZYU1VvM1pvVllJQlNERlNpcnhPZThMOHcxZEwwMmpXYnc2UWVjVG1FTWxqZWVFMU05RzJR?oc=5"
-            },
-            {
-              "headline": "Offshore Gas Detection System Market to Reach USD 3,943.1",
-              "detail": "海上气体检测系统市场规模预计达39.431亿美元。",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSXVoVFV6S2w1R2EwY2VSa0g4MFYyUy0tRlpnSkdlcDdVT3VLNVF3SG5xR1ZWMzliVjZOUWpRMnpuSVUzT2Q3Qk9na3JpdmlwWnlDbWpoWnluanlSVnZhZzh6Y2Y1akVJMWZCMUNaYU9nb1NOMGtwTm5nNWJncHR6VHRBcVpoUXFvbjRDUHVoSjFDT0JkZVFTaw?oc=5"
-            },
-            {
-              "headline": "Greenhouse Gas Monitoring Market Size, Share | Growth [2034]",
-              "detail": "温室气体监测市场增长预测。",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGRiOWdoaU10VDZZbk00Q0d0bE5hajQ0QVpUTUlHQXZpbjBIRWhueVE1cUhIcWZlQ0Y0SGFQZ0xSQ0pnRkVYTC1iZ1pPQTF1SmNrNW52VVhCaURoUUl4YVhybGt1Y0xWWTRvd0FneFpGelhCNHNmT1hFenJ2dFIwaTUzejNmQQ?oc=5"
-            },
-            {
-              "headline": "The Best Smoke Detectors of 2026, Tested and Reviewed",
-              "detail": "2026年最佳烟雾探测器评测。",
-              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RVlRwMlZHTnlPMmtzdC02ZUIwN3FJNHh5Tlhzci1yYW1mai1EaFZpcWpyWkxSWWhaNEc4RUVSMjYyOFlNTmFSTVJuUEV5NkttNmcwejhFZ3J6cHhKM05zR255NA?oc=5"
-            },
-            {
-              "headline": "A New Warning About Counterfeit Smoke Alarms",
-              "detail": "假冒烟雾报警器警告。",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN2hXN1VSYkNMaDNYTU9lUkVGQU9XMjhtYTlsYk9pTkdadzRldnF6bXJlQjVmdklyVTA4d2RaaWNCLVJoZjRoLXQzd1VmeGwtdG15M3dLWnE2WEI5WDdJb1Y2WEFPX01YSTlsSkx1MnF0cFpQMUdLV3BIYmRpMmNlbw?oc=5"
-            },
-            {
-              "headline": "ADT vs Bay Alarm Comparison",
-              "detail": "ADT与Bay Alarm安防系统对比。",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mUkNHYmZvbmRvMkhrLXQ1TENDSTZ1SS1iN0ttXzZVNzkzaVU2Xy14WWEta1otY0M5TXVYR0ZVb1NYSlhmbUtyMHp0aGJMTHlvdGxCbDgxWHFaM2owRmNnQVd2WVhkTC1sWkdVbUdZazlrZw?oc=5"
-            },
-            {
-              "headline": "Consilium Safety Group - Fire and Gas Detection",
-              "detail": "Consilium安全集团火灾与气体检测动态。",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1meXF6VGEyaXNzMjZlTlJmZkQwNmxzU0U1VUw4RDFLcmRiREZ1c25DdUhobDFZTWxHVEpURFpHSTZFU3RNZWFpYncyTWlaVTl6R1ZzSA?oc=5"
-            },
-            {
-              "headline": "FLIR Systems - yespress.io",
-              "detail": "FLIR Systems相关动态。",
-              "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1aTVBJTUpPVnBISEFqYm9uVzNHOEpDSl96VG1idzEtNXVWd05oUHJYSjZKZ29yYS1DVXF0UA?oc=5"
+              "headline": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
+              "detail": "汉威科技高管强调以科技创新抢占传感器赛道，服务地方发展大局。",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
             }
           ]
         }
@@ -142,7 +87,33 @@
       "sections": [
         {
           "title": "下周市场机遇预测",
-          "items": []
+          "items": [
+            {
+              "headline": "Gas Sensor Market Size, Share, Latest Trends & Growth Analysis, 2025-2035",
+              "detail": "气体传感器市场报告预测2025-2035年增长趋势，显示市场持续扩张。",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVExcXlZUV9LRnh3c1AzVGpiQ0NwcnJuMlp2R0p4ZXViQjhWY2dsdTllX0FJMktCbTlqQnZnRFp3NE93WWQ5dndJWXdYVEFnajVGYThiVFY3azRuRTFSUUs3N1YxNno3Uk9PaXlxTmtHY0R6THhYNUx2SWFxWHg3OGdUU3htbnpS?oc=5"
+            },
+            {
+              "headline": "Fixed Fire and Gas Detection Systems Market Report 2026-2031",
+              "detail": "固定式火灾与气体检测系统市场报告发布，涵盖产品、地域和技术维度。",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTGNXRVZjYS1EQkx4ZTExTVNsUHZiZWQwUkxDZVZHTWVYcHhnZzFPOF8zZk5aVkYtY21CUDdldTRXcGREaUpWbkJBNDBjYUZSbVpFdUxwRTNONkpEdWpYSjltVjMwNUNOckNLeVdkTmVzM0lvRVFHMTZDMG55c1hRRDdwZVRnNGtpUVZfT2tPQ29lQ2M1Y2ZHZ0xQVjh3ckJfMWdJd3ZXOENfZw?oc=5"
+            },
+            {
+              "headline": "Offshore Gas Detection System Market to Reach USD 3,943.1",
+              "detail": "海上气体检测系统市场预计达到39.431亿美元，海洋安全需求推动增长。",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSXVoVFV6S2w1R2EwY2VSa0g4MFYyUy0tRlpnSkdlcDdVT3VLNVF3SG5xR1ZWMzliVjZOUWpRMnpuSVUzT2Q3Qk9na3JpdmlwWnlDbWpoWnluanlSVnZhZzh6Y2Y1akVJMWZCMUNaYU9nb1NOMGtwTm5nNWJncHR6VHRBcVpoUXFvbjRDUHVoSjFDT0JkZVFTaw?oc=5"
+            },
+            {
+              "headline": "Air Quality Monitoring System Market Report 2026-2031",
+              "detail": "空气质量监测系统市场报告发布，涵盖产品、污染物和地域分析。",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNmVzV0dCb1gzU1MxV3VwTE9weTlMTlFMU09Ed1hXa3M3Sms1aDZBRWx0enlKVjh5Mzl1RThRQmNPZ2pTRWs3Zl9EM3ltaEJFeGlIdWNhNVVtTVNvZEgyYzQxMm5uQ3Itd2s2V1RhZTBBM0ZYU1VvM1pvVllJQlNERlNpcnhPZThMOHcxZEwwMmpXYnc2UWVjVG1FTWxqZWVFMU05RzJR?oc=5"
+            },
+            {
+              "headline": "Greenhouse Gas Monitoring Market Size, Share | Growth [2034]",
+              "detail": "温室气体监测市场报告预测至2034年增长，碳减排政策驱动需求。",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGRiOWdoaU10VDZZbk00Q0d0bE5hajQ0QVpUTUlHQXZpbjBIRWhueVE1cUhIcWZlQ0Y0SGFQZ0xSQ0pnRkVYTC1iZ1pPQTF1SmNrNW52VVhCaURoUUl4YVhybGt1Y0xWWTRvd0FneFpGelhCNHNmT1hFenJ2dFIwaTUzejNmQQ?oc=5"
+            }
+          ]
         }
       ]
     }
