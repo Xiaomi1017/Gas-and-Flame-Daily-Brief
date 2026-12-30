@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-31",
+  "daily_summary": "气体探测市场持续增长，固定式火灾与气体检测系统、海上气体检测系统及空气质量监测系统均呈现扩张态势；火焰探测领域AI烟雾摄像头试验显示其尚不能替代现有火灾探测；垂直领域储能、数据中心、船舶和半导体行业对气体及火焰检测需求旺盛；气体传感器市场预计2025-2035年保持增长。",
+  "categories": [
+    {
+      "name": "气体探测",
+      "market_overview": "全球气体探测市场保持增长，固定式火灾与气体检测系统、海上气体检测系统、空气质量监测系统等细分领域均发布最新市场报告，预计至2031年或2034年持续扩张；IMO要求变化对船舶气体检测提出新要求；荷兰气体检测培训模拟器市场亦获关注。",
+      "policies": [
+        {
+          "standard": "IMO requirements",
+          "status": "更新中",
+          "content": "国际海事组织（IMO）要求变化对船舶气体检测产生影响，涉及海上气体检测系统的合规性调整。"
+        }
+      ],
+      "market_data": [
+        {
+          "value": "USD 3,943.1",
+          "label": "海上气体检测系统市场规模（单位未明确，可能为百万美元）"
+        }
+      ],
+      "products": [
+        {
+          "brand": "Consilium Safety Group",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Consilium Safety Group - Fire and Gas Detection",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1meXF6VGEyaXNzMjZlTlJmZkQwNmxzU0U1VUw4RDFLcmRiREZ1c25DdUhobDFZTWxHVEpURFpHSTZFU3RNZWFpYncyTWlaVTl6R1ZzSA?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Honeywell",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "火焰探测",
+      "market_overview": "火焰探测领域，AI烟雾摄像头在澳大利亚新试验中显示尚不能替代现有火灾探测系统；2026年最佳烟雾探测器评测发布，消费级产品持续迭代。",
+      "policies": [],
+      "market_data": [],
+      "products": [
+        {
+          "brand": "FLIR Systems",
+          "region": "国外",
+          "items": [
+            {
+              "text": "FLIR Systems",
+              "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1aTVBJTUpPVnBISEFqYm9uVzNHOEpDSl96VG1idzEtNXVWd05oUHJYSjZKZ29yYS1DVXF0UA?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "垂直领域",
+      "segments": [
+        {
+          "title": "储能行业",
+          "icon": "🔋",
+          "color": "green",
+          "points": [
+            "Top 10 EV Battery Safety and Monitoring Technology Companies 榜单发布，电池安全与监测技术受关注。",
+            "电动汽车电池安全监测技术公司排名显示行业对热失控预警和气体检测的需求增长。"
+          ]
+        },
+        {
+          "title": "数据中心",
+          "icon": "🖥️",
+          "color": "orange",
+          "points": [
+            "本日素材中未涉及数据中心相关气体或火焰探测新闻。"
+          ]
+        },
+        {
+          "title": "船舶行业",
+          "icon": "🚢",
+          "color": "blue",
+          "points": [
+            "IMO要求变化对船舶气体检测提出新要求，海上气体检测系统市场预计达到39.431亿美元。",
+            "Consilium Safety Group 提供火灾与气体探测解决方案，服务船舶安全。"
+          ]
+        },
+        {
+          "title": "半导体行业",
+          "icon": "💻",
+          "color": "purple",
+          "points": [
+            "半导体材料领域电子特气用量是光刻胶的两倍还多，MATCH法案影响电子特气供应链。",
+            "电子特气需求增长带动气体检测与监测需求。"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "气体及火焰传感器",
+      "market_overview": "气体传感器市场2025-2035年保持增长，温室气体监测市场至2034年扩张；传感器销售策略强调日历效应；膜法气体分离技术用于丙烯回收和碳捕集取得演示进展。",
+      "policies": [],
+      "market_data": [],
+      "products": [
+        {
+          "brand": "汉威",
+          "region": "国内",
+          "items": [
+            {
+              "text": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
