@@ -1,15 +1,21 @@
 {
   "date": "2026-12-31",
-  "daily_summary": "气体探测市场持续增长，固定式火灾与气体检测系统、海上气体检测系统及温室气体监测成为热点；火焰探测领域关注建筑火灾责任与家用烟雾探测器；垂直领域聚焦绿氢、电子特气、船舶IMO新规及半导体特气需求；气体传感器市场报告更新，汉威科技强调科技创新。",
+  "daily_summary": "气体探测市场受海上油气与IMO新规驱动增长，新能源消防标准趋严推动技术分化，半导体特气需求旺盛，汉威科技等国内企业强化创新布局。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "气体探测市场保持增长态势，固定式火灾与气体检测系统、海上气体检测系统以及温室气体监测成为主要增长点；IMO新规推动船舶气体检测需求，荷兰气体检测培训模拟器市场受到关注。",
-      "policies": [],
+      "market_overview": "海上气体探测系统市场预计达39.431亿美元，固定式火气探测系统报告覆盖2026-2031年；IMO新规对船用气体探测提出更高要求，小区庭院燃气安全关注度提升。",
+      "policies": [
+        {
+          "standard": "IMO requirements",
+          "status": "更新中",
+          "content": "国际海事组织（IMO）对船用气体探测的要求发生变化，影响海上气体检测系统的设计与部署。"
+        }
+      ],
       "market_data": [
         {
           "value": "USD 3,943.1",
-          "label": "海上气体检测系统市场规模（单位未明确，可能为百万美元）"
+          "label": "Offshore Gas Detection System Market to Reach (单位未明确，可能为百万美元)"
         }
       ],
       "products": [
@@ -24,12 +30,12 @@
           ]
         },
         {
-          "brand": "Honeywell",
+          "brand": "未具名本地企业",
           "region": "国外",
           "items": [
             {
-              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
-              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
+              "text": "Local business takes gas detection technology directly to frontline workers",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGJ3UGVGbHRmQmRHSHVEWUU3bmprNngxNHdXSi1jVVpPazJQUi1lcWx3dTE2YnBiV1RWcjRXWEJXbEhoR2tnajd6TTBZT0lYUmZGblA1bjhMS3ZjTTl3VVU2QmpfV0I1VnNIQkxackxzb3VrZm4zejVJdlNUckY5OXFLR05vMjV6X1NFekZDQXJvdU9qUC1hekg3QUlnVGtVQnZ6VjNBd1NnQkJibUN0VUktLV95b3QwQVJrU3FnNkc?oc=5"
             }
           ]
         }
@@ -37,10 +43,21 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "火焰探测领域关注建筑火灾责任与家用烟雾探测器产品评测，韩国最高法院要求重新审查建筑经理火灾过失案，2026年最佳烟雾探测器评测发布。",
+      "market_overview": "固定式火气探测系统市场报告涵盖2026-2031年，新能源场站消防系统标准趋严推动技术分化。",
       "policies": [],
       "market_data": [],
-      "products": []
+      "products": [
+        {
+          "brand": "FLIR Systems",
+          "region": "国外",
+          "items": [
+            {
+              "text": "FLIR Systems",
+              "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1aTVBJTUpPVnBISEFqYm9uVzNHOEpDSl96VG1idzEtNXVWd05oUHJYSjZKZ29yYS1DVXF0UA?oc=5"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "垂直领域",
@@ -50,9 +67,7 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "新疆10万吨绿氢制60万吨绿氨项目第三标段PC招标",
-            "印度首列氢动力列车推进绿色铁路交通",
-            "西班牙Reolum选择EH2为200MW电解槽项目"
+            "2026年新能源场站消防系统行业观察：标准趋严下的技术分化，推动储能消防探测需求升级。"
           ]
         },
         {
@@ -66,7 +81,7 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO要求变化对船用气体检测的影响"
+            "IMO requirements变化影响船用气体探测系统，海上气体探测系统市场预计达39.431亿美元。"
           ]
         },
         {
@@ -74,14 +89,14 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "电子特气用量是光刻胶的两倍还多，MATCH法案受关注"
+            "特气用量是光刻胶的两倍还多，半导体材料与电子特气需求旺盛，带动气体探测应用。"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场持续增长，2025-2035年市场报告发布；汉威科技强调以科技创新抢占赛道；传感器销售策略与日历效应受到关注。",
+      "market_overview": "气体传感器市场2025-2035年增长分析发布，温室气体监测市场至2034年增长可期；汉威科技以科技创新抢占赛道。",
       "policies": [],
       "market_data": [],
       "products": [
