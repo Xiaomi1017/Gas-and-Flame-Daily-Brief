@@ -1,20 +1,61 @@
 {
   "date": "2027-01-01",
-  "daily_summary": "今日无相关新闻素材，各领域暂无更新。",
+  "daily_summary": "气体探测市场持续增长，海上气体检测系统预计达39.4亿美元，催化燃烧传感器2026年达3.41亿美元；火焰探测领域AI-IoT探测器获认可；数据中心传感器开发合作活跃；IMO新规影响船舶气体检测。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "暂无市场动态。",
+      "market_overview": "气体探测市场保持增长态势，海上气体检测系统市场规模预计达39.4亿美元，催化燃烧气体传感器2026年达3.41亿美元，低功耗和抗中毒成为竞争焦点。温室气体监测市场也呈现增长趋势。",
       "policies": [],
-      "market_data": [],
-      "products": []
+      "market_data": [
+        {
+          "value": "USD 3,943.1 million",
+          "label": "海上气体检测系统市场规模"
+        },
+        {
+          "value": "$341 Million",
+          "label": "催化燃烧气体传感器市场规模（2026年）"
+        }
+      ],
+      "products": [
+        {
+          "brand": "Honeywell",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Honeywell Technologies and Binghamton University to team on sensor development for data centers",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTQ4TDlIRmRHQmYyZ0hEbmt5XzJlYkc2YXVVdDUyS3FVRDl4blVKak9vTDdmSktVdnZxSXlJN3BIcHpVUnVFSWhKTF9oZXVVWmg5SUtxbkZTNUtsdFRWTnFUY3hiaTU2Z0oyellZblQ4X2VRWlNFMFVjUXJVVTJPZ2U0NU1ZYnhvWEpXUlJGZXowQ3lZbTVuWFBrVC05VC0tMjRqSUhoX29UZDlhVW93WHF1MlhBQlhManI3cUJHODZoYWNvOEwtaWcwSFM0WXIyREV5NDdoX0dtcHJjdWxzMEdsLUEtcExyQkh3?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "FLIR Systems",
+          "region": "国外",
+          "items": [
+            {
+              "text": "FLIR Systems",
+              "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1aTVBJTUpPVnBISEFqYm9uVzNHOEpDSl96VG1idzEtNXVWd05oUHJYSjZKZ29yYS1DVXF0UA?oc=5"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "火焰探测",
-      "market_overview": "暂无市场动态。",
+      "market_overview": "火焰探测领域，AI-IoT火灾探测器获得行业认可，Roze AI Korea荣获韩国国家消防厅长官奖，显示智能火灾探测技术正受到重视。",
       "policies": [],
       "market_data": [],
-      "products": []
+      "products": [
+        {
+          "brand": "Roze AI Korea",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Roze AI Korea Receives Commissioner of the National Fire Agency Award for AI-IoT Fire Detector",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSzJTczdJbW9FdjFDM0ZWWnlrMFhPZWtfY2RwRVBJNG43M2NPQV9PTV9ZSkFwLThrZHhRSl9XLVNEMnd3YmU3bXV0MkxkMGUtcExZeS13QXh4M0JiNGREaExVTWdKay1pbWFqVkdCSXc3MzZaU0JHbUpVZTFzSHlQdmlOSHI0TjVWeHE1c2JkTUp3QkpxTDU5S3NLMlNxVXZ5?oc=5"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "垂直领域",
@@ -23,34 +64,69 @@
           "title": "储能行业",
           "icon": "🔋",
           "color": "green",
-          "points": []
+          "points": [
+            "新疆10万吨绿氢制60万吨绿氨项目第三标段PC招标，推动绿氢绿氨产业发展。",
+            "印度首列氢动力列车推进绿色铁路交通，氢能应用领域扩展。"
+          ]
         },
         {
           "title": "数据中心",
           "icon": "🖥️",
           "color": "orange",
-          "points": []
+          "points": [
+            "Honeywell与宾汉姆顿大学合作开发数据中心传感器，提升数据中心监测能力。"
+          ]
         },
         {
           "title": "船舶行业",
           "icon": "🚢",
           "color": "blue",
-          "points": []
+          "points": [
+            "IMO要求变化影响船舶气体检测，需关注新规对检测设备的要求。"
+          ]
         },
         {
           "title": "半导体行业",
           "icon": "💻",
           "color": "purple",
-          "points": []
+          "points": [
+            "电子特气用量是光刻胶的两倍还多，半导体材料中电子特气需求突出。"
+          ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "暂无市场动态。",
+      "market_overview": "气体传感器市场持续增长，催化燃烧传感器市场聚焦低功耗和抗中毒，MEMS压力传感器技术突破，传感器销售策略强调日历营销。",
       "policies": [],
-      "market_data": [],
-      "products": []
+      "market_data": [
+        {
+          "value": "$341 Million",
+          "label": "催化燃烧气体传感器市场规模（2026年）"
+        }
+      ],
+      "products": [
+        {
+          "brand": "金天弘科技",
+          "region": "国内",
+          "items": [
+            {
+              "text": "金天弘科技——千亿订单困于MFC：破解压力感知自主卡点",
+              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5DRWVVOG9HdUwxb1l3aGVYU0gyLVloX3JzdGVzVmFaTTR6dmhwMVcwRWpDRDVnTU5RcWNVcUFPV2ZKNDBqM3NTWmpR?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "汉威科技",
+          "region": "国内",
+          "items": [
+            {
+              "text": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
