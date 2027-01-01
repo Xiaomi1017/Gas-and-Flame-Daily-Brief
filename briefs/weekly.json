@@ -1,44 +1,17 @@
 {
   "date": "本周要闻汇总",
-  "daily_summary": "本周传感器与检测领域呈现政策标准趋严、大厂合作加速、新能源与氢能应用拓展的趋势。",
+  "daily_summary": "本周无重大要闻，市场趋势平稳。",
   "categories": [
     {
       "name": "一、宏观趋势与政策风向",
       "sections": [
         {
           "title": "核心政策与标准变化",
-          "items": [
-            {
-              "headline": "2026年新能源场站消防系统行业观察：标准趋严下的技术分化",
-              "detail": "新能源场站消防系统标准趋严，推动技术分化。",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb0dxcWRaVmFBTF8xLUVpcjJrejduQUNzVHoteE9BM1JDOGw5M001NWFiNVI3eEpsS0xuTUpUR29Ra2Z3ZWZUekUybEZQUnJORTg0N2NMUVJGLXkzbFh0cXlmd3JuUm9YYWJfTVVyUzFfbzVhbFY5bDA0V3dhYURfanRwaw?oc=5"
-            },
-            {
-              "headline": "What changing IMO requirements mean for marine gas detection",
-              "detail": "IMO要求变化对船用气体检测的影响。",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUh3RzB5MEhrQUlwOXpDODVzZ0NNX3l3N3R6eng2azVOUDlTTkJBYVJlYk1uRlBtczZFcHJPdWtfMjQ5R3NGVkQ4SlptbFNNMVJrbjZlamVHa1k3bElxck5DTzc4N0FuVlZ1dk16ZHNzWGQ3YXB4dktKMG02YmstM1h5UXVOSE1HdG9Ba0ZzLTlJMnc1RHRYdnU0RTRXNmFLTXdfd2x3?oc=5"
-            }
-          ]
+          "items": []
         },
         {
           "title": "高潜领域掘金",
-          "items": [
-            {
-              "headline": "新疆10万吨绿氢制60万吨绿氨项目第三标段 PC 招标",
-              "detail": "绿氢绿氨项目招标，显示新能源领域投资活跃。",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TaHBVQ05hZVdCMTk0d1poc0FHb3hoNFdSUWUyQUhaeEo0cmU2M25kVE93Q1NBR0pJaU9YRDdYZFZ2c0VfVTZyai1wdTJmYnJacXEtNA?oc=5"
-            },
-            {
-              "headline": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
-              "detail": "西班牙200MW电解槽项目推进氢能应用。",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUpGamN6NS01bUxVemZ0YVBreEptYmI4N2tNbzVtX1BJbENiMzJ3RU9TaWI1ZUlRZk1aRUx4ZWRBbnhxdk1qaU84UzB1Rm55ZVBJdjd2RkFac2RPTGtDN01tc2VCVHVQWE9tSENQb1l2em9TaE4xb0xJU0N6SnJkZUhHYTViVGE4RFR5NThDemUxaUctLXpWeGw2dXo4bEs0VUVaVFQ1akctc0cxOUN0RQ?oc=5"
-            },
-            {
-              "headline": "India's First Hydrogen-Powered Train: Advancing Green Rail Mobility",
-              "detail": "印度首列氢动力列车推进绿色铁路交通。",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RUmxVYno5QmJWSTNGMWZkX0k5cUp3UGFhUWRDeXVhekhnTDBPbkVPREU3OGlXS1Y2NV9VaUZNYWtJcVVZN0lhbVVuWWZ0TFBDa09WbmRkNkpSUk1TS2pITU9xV2ZoMnJCczJhZlVzWkR1WFJKMVR1YQ?oc=5"
-            }
-          ]
+          "items": []
         }
       ]
     },
@@ -47,43 +20,11 @@
       "sections": [
         {
           "title": "核心大厂大动作",
-          "items": [
-            {
-              "headline": "Honeywell Technologies and Binghamton University to team on sensor development for data centers",
-              "detail": "霍尼韦尔与宾汉姆顿大学合作开发数据中心传感器。",
-              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTQ4TDlIRmRHQmYyZ0hEbmt5XzJlYkc2YXVVdDUyS3FVRDl4blVKak9vTDdmSktVdnZxSXlJN3BIcHpVUnVFSWhKTF9oZeVVWmg5SUtxbkZTNUtsdFRWTnFUY3hiaTU2Z0oyellZblQ4X2VRWlNFMFVjUXJVVTJPZ2U0NU1ZYnhvWEpXUlJGZXowQ3lZbTVuWFBrVC05VC0tMjRqSUhoX29UZDlhVW93WHF1MlhBQlhManI3cUJHODZoYWNvOEwtaWcwSFM0WXIyREV5NDdoX0dtcHJjdWxzMEdsLUEtcExyQkh3?oc=5"
-            },
-            {
-              "headline": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
-              "detail": "霍尼韦尔推出新一代吸附剂用于低碳沼气升级。",
-              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
-            },
-            {
-              "headline": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
-              "detail": "汉威科技强调科技创新，抢占传感器赛道。",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
-            }
-          ]
+          "items": []
         },
         {
           "title": "传感器巨头动态",
-          "items": [
-            {
-              "headline": "Honeywell partners with Binghamton University on data centers",
-              "detail": "霍尼韦尔与宾汉姆顿大学合作开发数据中心传感器。",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPXzREOTVDYW0yVFlrd3lPVXp2ZktndDJUa3A3MVpOd2JZOHpHamNWbU81Ul81WkY3NVhyRWYzWlBuRHpWNVFfbGhTa1lXZTRFRlRJTEFGcUpTWHR0cmNMUWpkNkE3V1ZRQnlBWnVRMTdVazlsNUhWbXpZUWZHSkhNUmpub2UzdEl4LWh5bUZiZkhrQzJZ?oc=5"
-            },
-            {
-              "headline": "FLIR Systems - yespress.io",
-              "detail": "FLIR Systems 相关动态。",
-              "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1aTVBJTUpPVnBISEFqYm9uVzNHOEpDSl96VG1idzEtNXVWd05oUHJYSjZKZ29yYS1DVXF0UA?oc=5"
-            },
-            {
-              "headline": "Consilium Safety Group - Fire and Gas Detection - yespress.io",
-              "detail": "Consilium Safety Group 火灾与气体检测动态。",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1meXF6VGEyaXNzMjZlTlJmZkQwNmxzU0U1VUw4RDFLcmRiREZ1c25DdUhobDFZTWxHVEpURFpHSTZFU3RNZWFpYncyTWlaVTl6R1ZzSA?oc=5"
-            }
-          ]
+          "items": []
         }
       ]
     },

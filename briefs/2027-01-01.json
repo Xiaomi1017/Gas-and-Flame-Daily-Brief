@@ -1,57 +1,20 @@
 {
   "date": "2027-01-01",
-  "daily_summary": "气体探测市场受新能源消防标准趋严和海上油气需求推动，火焰探测领域AI-IoT技术获奖，传感器市场持续增长，数据中心和船舶行业成为垂直领域热点。",
+  "daily_summary": "今日无相关新闻素材，各领域暂无更新。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "气体探测市场在新能源场站消防标准趋严、海上油气开发及燃气安全需求推动下持续增长，固定式火气探测系统和海上气体探测系统成为重点领域。",
+      "market_overview": "暂无市场动态。",
       "policies": [],
-      "market_data": [
-        {
-          "value": "USD 3,943.1",
-          "label": "Offshore Gas Detection System Market to Reach (单位未明确，原文如此)"
-        }
-      ],
-      "products": [
-        {
-          "brand": "Consilium Safety Group",
-          "region": "国外",
-          "items": [
-            {
-              "text": "Consilium Safety Group - Fire and Gas Detection",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1meXF6VGEyaXNzMjZlTlJmZkQwNmxzU0U1VUw4RDFLcmRiREZ1c25DdUhobDFZTWxHVEpURFpHSTZFU3RNZWFpYncyTWlaVTl6R1ZzSA?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "Honeywell",
-          "region": "国外",
-          "items": [
-            {
-              "text": "Honeywell Technologies and Binghamton University to team on sensor development for data centers",
-              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTQ4TDlIRmRHQmYyZ0hEbmt5XzJlYkc2YXVVdDUyS3FVRDl4blVKak9vTDdmSktVdnZxSXlJN3BIcHpVUnVFSWhKTF9oZXVVWmg5SUtxbkZTNUtsdFRWTnFUY3hiaTU2Z0oyellZblQ4X2VRWlNFMFVjUXJVVTJPZ2U0NU1ZYnhvWEpXUlJGZXowQ3lZbTVuWFBrVC05VC0tMjRqSUhoX29UZDlhVW93WHF1MlhBQlhManI3cUJHODZoYWNvOEwtaWcwSFM0WXIyREV5NDdoX0dtcHJjdWxzMEdsLUEtcExyQkh3?oc=5"
-            }
-          ]
-        }
-      ]
+      "market_data": [],
+      "products": []
     },
     {
       "name": "火焰探测",
-      "market_overview": "火焰探测领域AI-IoT技术应用获得认可，新能源场站消防系统标准趋严推动技术分化，烟雾探测器产品评测活跃。",
+      "market_overview": "暂无市场动态。",
       "policies": [],
       "market_data": [],
-      "products": [
-        {
-          "brand": "Roze AI Korea",
-          "region": "国外",
-          "items": [
-            {
-              "text": "Roze AI Korea Receives Commissioner of the National Fire Agency Award for AI-IoT Fire Detector",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSzJTczdJbW9FdjFDM0ZWWnlrMFhPZWtfY2RwRVBJNG43M2NPQV9PTV9ZSkFwLThrZHhRSl9XLVNEMnd3YmU3bXV0MkxkMGUtcExZeS13QXh4M0JiNGREaExVTWdKay1pbWFqVkdCSXc3MzZaU0JHbUpVZTFzSHlQdmlOSHI0TjVWeHE1c2JkTUp3QkpxTDU5S3NLMlNxVXZ5?oc=5"
-            }
-          ]
-        }
-      ]
+      "products": []
     },
     {
       "name": "垂直领域",
@@ -60,54 +23,34 @@
           "title": "储能行业",
           "icon": "🔋",
           "color": "green",
-          "points": [
-            "2026年新能源场站消防系统行业观察：标准趋严下的技术分化"
-          ]
+          "points": []
         },
         {
           "title": "数据中心",
           "icon": "🖥️",
           "color": "orange",
-          "points": [
-            "Honeywell Technologies and Binghamton University to team on sensor development for data centers",
-            "Honeywell partners with Binghamton University on data centers"
-          ]
+          "points": []
         },
         {
           "title": "船舶行业",
           "icon": "🚢",
           "color": "blue",
-          "points": [
-            "What changing IMO requirements mean for marine gas detection"
-          ]
+          "points": []
         },
         {
           "title": "半导体行业",
           "icon": "💻",
           "color": "purple",
-          "points": [
-            "特气用量是光刻胶的两倍还多#半导体材料#电子特气#match法案"
-          ]
+          "points": []
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场持续增长，2025-2035年趋势分析显示需求扩张，传感器销售策略和新技术开发活跃。",
+      "market_overview": "暂无市场动态。",
       "policies": [],
       "market_data": [],
-      "products": [
-        {
-          "brand": "Honeywell",
-          "region": "国外",
-          "items": [
-            {
-              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
-              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
-            }
-          ]
-        }
-      ]
+      "products": []
     }
   ]
 }
