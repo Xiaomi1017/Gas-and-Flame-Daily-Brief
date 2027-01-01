@@ -1,0 +1,131 @@
+{
+  "date": "2027-01-02",
+  "daily_summary": "气体探测市场受工业安全与新能源需求驱动，传感器技术向低功耗与抗中毒演进；火焰探测领域AI-IoT融合加速；储能、数据中心、船舶、半导体等垂直领域对安全监测提出更高要求。",
+  "categories": [
+    {
+      "name": "气体探测",
+      "market_overview": "工业安全与环保监测需求持续增长，催化燃烧式传感器市场预计2026年达3.41亿美元，低功耗与抗中毒成为竞争焦点；海上气体探测系统市场预计达39.431亿美元；IMO新规推动船舶气体探测升级；温室气体监测市场关注度提升。",
+      "policies": [
+        {
+          "standard": "IMO requirements",
+          "status": "更新中",
+          "content": "国际海事组织（IMO）对船舶气体探测提出新要求，影响船用气体检测设备配置与性能标准。"
+        }
+      ],
+      "market_data": [
+        {
+          "value": "$341 Million",
+          "label": "催化燃烧气体传感器市场规模（2026年）"
+        },
+        {
+          "value": "USD 3,943.1 Million",
+          "label": "海上气体探测系统市场规模"
+        }
+      ],
+      "products": [
+        {
+          "brand": "Honeywell",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Honeywell Technologies and Binghamton University to team on sensor development for data centers",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTQ4TDlIRmRHQmYyZ0hEbmt5XzJlYkc2YXVVdDUyS3FVRDl4blVKak9vTDdmSktVdnZxSXlJN3BIcHpVUnVFSWhKTF9oZXVVWmg5SUtxbkZTNUtsdFRWTnFUY3hiaTU2Z0oyellZblQ4X2VRWlNFMFVjUXJVVTJPZ2U0NU1ZYnhvWEpXUlJGZXowQ3lZbTVuWFBrVC05VC0tMjRqSUhoX29UZDlhVW93WHF1MlhBQlhManI3cUJHODZoYWNvOEwtaWcwSFM0WXIyREV5NDdoX0dtcHJjdWxzMEdsLUEtcExyQkh3?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "汉威科技",
+          "region": "国内",
+          "items": [
+            {
+              "text": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "火焰探测",
+      "market_overview": "新能源场站消防标准趋严推动技术分化，AI-IoT火焰探测器获行业认可，家用烟雾探测器评测活跃。",
+      "policies": [],
+      "market_data": [],
+      "products": [
+        {
+          "brand": "Roze AI Korea",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Roze AI Korea Receives Commissioner of the National Fire Agency Award for AI-IoT Fire Detector",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSzJTczdJbW9FdjFDM0ZWWnlrMFhPZWtfY2RwRVBJNG43M2NPQV9PTV9ZSkFwLThrZHhRSl9XLVNEMnd3YmU3bXV0MkxkMGUtcExZeS13QXh4M0JiNGREaExVTWdKay1pbWFqVkdCSXc3MzZaU0JHbUpVZTFzSHlQdmlOSHI0TjVWeHE1c2JkTUp3QkpxTDU5S3NLMlNxVXZ5?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "垂直领域",
+      "segments": [
+        {
+          "title": "储能行业",
+          "icon": "🔋",
+          "color": "green",
+          "points": [
+            "新能源场站消防系统标准趋严，技术分化加剧",
+            "新疆10万吨绿氢制60万吨绿氨项目PC招标，推动氢能安全监测需求"
+          ]
+        },
+        {
+          "title": "数据中心",
+          "icon": "🖥️",
+          "color": "orange",
+          "points": [
+            "Honeywell与宾汉姆顿大学合作开发数据中心传感器",
+            "数据中心气体与火焰探测需求随算力增长而提升"
+          ]
+        },
+        {
+          "title": "船舶行业",
+          "icon": "🚢",
+          "color": "blue",
+          "points": [
+            "IMO新规改变船用气体探测要求，推动设备升级",
+            "海上气体探测系统市场预计达39.431亿美元"
+          ]
+        },
+        {
+          "title": "半导体行业",
+          "icon": "💻",
+          "color": "purple",
+          "points": [
+            "半导体制造对气体纯度与安全监测要求极高",
+            "传感器技术向低功耗、高精度演进"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "气体及火焰传感器",
+      "market_overview": "气体传感器市场2025-2035年持续增长，催化燃烧式传感器聚焦低功耗与抗中毒；燃料电池传感器在废水监测中应用；MEMS压力传感器国产化突破。",
+      "policies": [],
+      "market_data": [
+        {
+          "value": "$341 Million",
+          "label": "催化燃烧气体传感器市场规模（2026年）"
+        }
+      ],
+      "products": [
+        {
+          "brand": "金天弘科技",
+          "region": "国内",
+          "items": [
+            {
+              "text": "金天弘科技——千亿订单困于MFC：破解压力感知自主卡点",
+              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5DRWVVOG9HdUwxb1l3aGVYU0gyLVloX3JzdGVzVmFaTTR6dmhwMVcwRWpDRDVnTU5RcWNVcUFPV2ZKNDBqM3NTWmpR?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

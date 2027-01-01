@@ -1,6 +1,6 @@
 {
   "date": "本周要闻汇总",
-  "daily_summary": "本周传感器与气体检测领域动态频繁，霍尼韦尔在数据中心传感器、沼气升级吸附剂和机场照明系统方面取得进展，同时气体传感器市场报告显示催化燃烧传感器和海上气体检测系统市场持续增长，政策与标准方面IMO要求变化影响海洋气体检测。",
+  "daily_summary": "本周传感器与工业安全领域政策标准趋严，大厂合作与市场扩张活跃，新能源与氢能应用加速落地。",
   "categories": [
     {
       "name": "一、宏观趋势与政策风向",
@@ -9,8 +9,13 @@
           "title": "核心政策与标准变化",
           "items": [
             {
+              "headline": "2026年新能源场站消防系统行业观察：标准趋严下的技术分化",
+              "detail": "新能源场站消防系统标准趋严，推动技术分化与升级。",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb0dxcWRaVmFBTF8xLUVpcjJrejduQUNzVHoteE9BM1JDOGw5M001NWFiNVI3eEpsS0xuTUpUR29Ra2Z3ZWZUekUybEZQUnJORTg0N2NMUVJGLXkzbFh0cXlmd3JuUm9YYWJfTVVyUzFfbzVhbFY5bDA0V3dhYURfanRwaw?oc=5"
+            },
+            {
               "headline": "What changing IMO requirements mean for marine gas detection",
-              "detail": "Cyprus Shipping News报道，国际海事组织（IMO）要求的变化对海洋气体检测产生影响，涉及船舶安全与排放监测。",
+              "detail": "IMO要求变化对船舶气体检测提出新要求，影响行业标准。",
               "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUh3RzB5MEhrQUlwOXpDODVzZ0NNX3l3N3R6eng2azVOUDlTTkJBYVJlYk1uRlBtczZFcHJPdWtfMjQ5R3NGVkQ4SlptbFNNMVJrbjZlamVHa1k3bElxck5DTzc4N0FuVlZ1dk16ZHNzWGQ3YXB4dktKMG02YmstM1h5UXVOSE1HdG9Ba0ZzLTlJMnc1RHRYdnU0RTRXNmFLTXdfd2x3?oc=5"
             }
           ]
@@ -20,17 +25,17 @@
           "items": [
             {
               "headline": "新疆10万吨绿氢制60万吨绿氨项目第三标段 PC 招标",
-              "detail": "世纪新能源网报道，新疆绿氢制绿氨项目进行PC招标，涉及绿氢和绿氨生产，可能带动气体检测需求。",
+              "detail": "绿氢制绿氨项目招标，显示新能源领域投资活跃。",
               "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TaHBVQ05hZVdCMTk0d1poc0FHb3hoNFdSUWUyQUhaeEo0cmU2M25kVE93Q1NBR0pJaU9YRDdYZFZ2c0VfVTZyai1wdTJmYnJacXEtNA?oc=5"
             },
             {
               "headline": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
-              "detail": "pv magazine Global报道，西班牙200MW电解槽项目选定EH2，绿氢发展可能推动气体传感器市场。",
+              "detail": "西班牙200MW电解槽项目推进，氢能产业持续发展。",
               "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUpGamN6NS01bUxVemZ0YVBreEptYmI4N2tNbzVtX1BJbENiMzJ3RU9TaWI1ZUlRZk1aRUx4ZWRBbnhxdk1qaU84UzB1Rm55ZVBJdjd2RkFac2RPTGtDN01tc2VCVHVQWE9tSENQb1l2em9TaE4xb0xJU0N6SnJkZUhHYTViVGE4RFR5NThDemUxaUctLXpWeGw2dXo4bEs0VUVaVFQ1akctc0cxOUN0RQ?oc=5"
             },
             {
               "headline": "India's First Hydrogen-Powered Train: Advancing Green Rail Mobility",
-              "detail": "印度新闻局报道，印度首列氢动力列车推进绿色铁路交通，氢能应用扩展可能增加气体检测需求。",
+              "detail": "印度首列氢动力列车推进，绿色轨道交通发展。",
               "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RUmxVYno5QmJWSTNGMWZkX0k5cUp3UGFhUWRDeXVhekhnTDBPbkVPREU3OGlXS1Y2NV9VaUZNYWtJcVVZN0lhbVVuWWZ0TFBDa09WbmRkNkpSUk1TS2pITU9xV2ZoMnJCczJhZlVzWkR1WFJKMVR1YQ?oc=5"
             }
           ]
@@ -45,22 +50,22 @@
           "items": [
             {
               "headline": "Honeywell Technologies and Binghamton University to team on sensor development for data centers",
-              "detail": "霍尼韦尔与宾汉姆顿大学合作开发数据中心传感器，旨在提升数据中心能效和安全性。",
-              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTQ4TDlIRmRHQmYyZ0hEbmt5XzJlYkc2YXVVdDUyS3FVRDl4blVKak9vTDdmSktVdnZxSXlJN3BIcHpVUnVFSWhKTF9oZeVVWmg5SUtxbkZTNUtsdFRWTnFUY3hiaTU2Z0oyellZblQ4X2VRWlNFMFVjUXJVVTJPZ2U0NU1ZYnhvWEpXUlJGZXowQ3lZbTVuWFBrVC05VC0tMjRqSUhoX29UZDlhVW93WHF1MlhBQlhManI3cUJHODZoYWNvOEwtaWcwSFM0WXIyREV5NDdoX0dtcHJjdWxzMEdsLUEtcExyQkh3?oc=5"
+              "detail": "霍尼韦尔与宾汉姆顿大学合作开发数据中心传感器。",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTQ4TDlIRmRHQmYyZ0hEbmt5XzJlYkc2YXVVdDUyS3FVRDl4blVKak9vTDdmSktVdnZxSXlJN3BIcHpVUnVFSWhKTF9oZXVVWmg5SUtxbkZTNUtsdFRWTnFUY3hiaTU2Z0oyellZblQ4X2VRWlNFMFVjUXJVVTJPZ2U0NU1ZYnhvWEpXUlJGZXowQ3lZbTVuWFBrVC05VC0tMjRqSUhoX29UZDlhVW93WHF1MlhBQlhManI3cUJHODZoYWNvOEwtaWcwSFM0WXIyREV5NDdoX0dtcHJjdWxzMEdsLUEtcExyQkh3?oc=5"
             },
             {
               "headline": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
-              "detail": "霍尼韦尔推出新一代吸附剂，专为低碳沼气升级设计，可能涉及气体分离和监测技术。",
+              "detail": "霍尼韦尔推出新一代吸附剂用于低碳沼气升级。",
               "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
             },
             {
               "headline": "Honeywell Technologies to deliver advanced airfield lighting systems across Muscat International Airport runways",
-              "detail": "霍尼韦尔将为马斯喀特国际机场跑道提供先进机场照明系统，可能集成传感器技术。",
+              "detail": "霍尼韦尔将为马斯喀特国际机场提供先进机场照明系统。",
               "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWGdYalJJTEJBRC1VY2VpU0ppTHB4UlpORzdiUnFVS1hBS0Y4VGI3Y1JRbkJnMEN3Z2tGd1UwYkNIUGZlLW9VUGgxV2FiSGQzU20yaTFjNkhoazNQRGQySjFyRGNOVDNkQ2NPdUJ5TUF4R0hoRDFXUThCdTBhWGNPX3hzcWZRMElLMU8xYUpHUm1zX3htMGZZSHhnNWJOR1RFWmJyUW9CTFVjSDR2VjVuUXYzc0tLS3BVcHpxcy1GVFF4dVhGS0RxTnhLa2pfV1hEalFoa3MtX1Z2N3R1dDN1RlNxbFlEX0NpcklQNmMyeDR4NXpsbm1NSFh2NF9JWmY0a0E?oc=5"
             },
             {
               "headline": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
-              "detail": "汉威科技表示将以科技创新抢占传感器赛道，服务河南发展，体现国内传感器企业战略布局。",
+              "detail": "汉威科技强调科技创新，抢占传感器赛道。",
               "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
             }
           ]
@@ -70,27 +75,22 @@
           "items": [
             {
               "headline": "Gas Sensor Market Size, Share, Latest Trends & Growth Analysis, 2025-2035",
-              "detail": "MarketsandMarkets发布气体传感器市场报告，涵盖2025-2035年市场规模、份额、趋势和增长分析。",
+              "detail": "气体传感器市场报告发布，分析趋势与增长。",
               "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVExcXlZUV9LRnh3c1AzVGpiQ0NwcnJuMlp2R0p4ZXViQjhWY2dsdTllX0FJMktCbTlqQnZnRFp3NE93WWQ5dndJWXdYVEFnajVGYThiVFY3azRuRTFSUUs3N1YxNno3Uk9PaXlxTmtHY0R6THhYNUx2SWFxWHg3OGdUU3htbnpS?oc=5"
             },
             {
               "headline": "Catalytic Combustion Gas Sensor Market to Reach $341 Million by 2026, with Low Power Consumption and Poison Resistance as Key Competitive Focuses｜QYResearch",
-              "detail": "QYResearch报告显示，催化燃烧气体传感器市场到2026年将达3.41亿美元，低功耗和抗中毒性是竞争焦点。",
+              "detail": "催化燃烧气体传感器市场预计2026年达3.41亿美元，低功耗和抗中毒是竞争焦点。",
               "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3N21IY2UyN1NMeHNTY3JmbWtvZFJLZ3Q0blh4MHE0amRnRDJOYnZsclBwVHZxU3RxVkJMVF82cWtKUEZaX2xmTjBXX3FBdGp5Q0Jtak51eEtFTmZwLTVN?oc=5"
             },
             {
               "headline": "Offshore Gas Detection System Market to Reach USD 3,943.1",
-              "detail": "openPR报道，海上气体检测系统市场预计将达到39.431亿美元，显示海上油气安全需求增长。",
+              "detail": "海上气体检测系统市场预计达39.431亿美元。",
               "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSXVoVFV6S2w1R2EwY2VSa0g4MFYyUy0tRlpnSkdlcDdVT3VLNVF3SG5xR1ZWMzliVjZOUWpRMnpuSVUzT2Q3Qk9na3JpdmlwWnlDbWpoWnluanlSVnZhZzh6Y2Y1akVJMWZCMUNaYU9nb1NOMGtwTm5nNWJncHR6VHRBcVpoUXFvbjRDUHVoSjFDT0JkZVFTaw?oc=5"
             },
             {
-              "headline": "Fixed Fire and Gas Detection Systems Market Report 2026-2031, by Product, Geo, Tech",
-              "detail": "MarketsandMarkets发布固定式火灾和气体检测系统市场报告，涵盖2026-2031年产品、地域和技术细分。",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTGNXRVZjYS1EQkx4ZTExTVNsUHZiZWQwUkxDZVZHTWVYcHhnZzFPOF8zZk5aVkYtY21CUDdldTRXcGREaUpWbkJBNDBjYUZSbVpFdUxwRTNONkpEdWpYSjltVjMwNUNOckNLeVdkTmVzM0lvRVFHMTZDMG55c1hRRDdwZVRnNGtpUVZfT2tPQ29lQ2M1Y2ZHZ0xQVjh3ckJfMWdJd3ZXOENfZw?oc=5"
-            },
-            {
               "headline": "Greenhouse Gas Monitoring Market Size, Share | Growth [2034]",
-              "detail": "Fortune Business Insights发布温室气体监测市场报告，预测到2034年市场规模和增长。",
+              "detail": "温室气体监测市场报告，预测增长。",
               "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGRiOWdoaU10VDZZbk00Q0d0bE5hajQ0QVpUTUlHQXZpbjBIRWhueVE1cUhIcWZlQ0Y0SGFQZ0xSQ0pnRkVYTC1iZ1pPQTF1SmNrNW52VVhCaURoUUl4YVhybGt1Y0xWWTRvd0FneFpGelhCNHNmT1hFenJ2dFIwaTUzejNmQQ?oc=5"
             }
           ]
