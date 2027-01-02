@@ -1,25 +1,25 @@
 {
   "date": "2027-01-02",
-  "daily_summary": "气体探测市场受工业安全与新能源需求驱动，传感器技术向低功耗与抗中毒演进；火焰探测领域AI-IoT融合加速；储能、数据中心、船舶、半导体等垂直领域对安全监测提出更高要求。",
+  "daily_summary": "气体探测市场受海上油气和IMO新规推动增长，火焰探测领域AI-IoT探测器获认可，数据中心传感器合作活跃，气体传感器市场持续扩大。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "工业安全与环保监测需求持续增长，催化燃烧式传感器市场预计2026年达3.41亿美元，低功耗与抗中毒成为竞争焦点；海上气体探测系统市场预计达39.431亿美元；IMO新规推动船舶气体探测升级；温室气体监测市场关注度提升。",
+      "market_overview": "海上气体探测系统市场预计达到39.431亿美元，催化燃烧式气体传感器市场2026年达3.41亿美元，低功耗和抗中毒成为竞争焦点；IMO新规推动船舶气体探测需求变化；温室气体监测市场持续增长。",
       "policies": [
         {
           "standard": "IMO requirements",
           "status": "更新中",
-          "content": "国际海事组织（IMO）对船舶气体探测提出新要求，影响船用气体检测设备配置与性能标准。"
+          "content": "国际海事组织（IMO）对船舶气体探测的要求发生变化，影响船用气体探测设备的设计与配置。"
         }
       ],
       "market_data": [
         {
-          "value": "$341 Million",
-          "label": "催化燃烧气体传感器市场规模（2026年）"
+          "value": "USD 3,943.1 million",
+          "label": "海上气体探测系统市场规模"
         },
         {
-          "value": "USD 3,943.1 Million",
-          "label": "海上气体探测系统市场规模"
+          "value": "$341 Million",
+          "label": "催化燃烧式气体传感器市场规模（2026年）"
         }
       ],
       "products": [
@@ -28,18 +28,8 @@
           "region": "国外",
           "items": [
             {
-              "text": "Honeywell Technologies and Binghamton University to team on sensor development for data centers",
-              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTQ4TDlIRmRHQmYyZ0hEbmt5XzJlYkc2YXVVdDUyS3FVRDl4blVKak9vTDdmSktVdnZxSXlJN3BIcHpVUnVFSWhKTF9oZXVVWmg5SUtxbkZTNUtsdFRWTnFUY3hiaTU2Z0oyellZblQ4X2VRWlNFMFVjUXJVVTJPZ2U0NU1ZYnhvWEpXUlJGZXowQ3lZbTVuWFBrVC05VC0tMjRqSUhoX29UZDlhVW93WHF1MlhBQlhManI3cUJHODZoYWNvOEwtaWcwSFM0WXIyREV5NDdoX0dtcHJjdWxzMEdsLUEtcExyQkh3?oc=5"
-            }
-          ]
-        },
-        {
-          "brand": "汉威科技",
-          "region": "国内",
-          "items": [
-            {
-              "text": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
+              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
             }
           ]
         }
@@ -47,7 +37,7 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "新能源场站消防标准趋严推动技术分化，AI-IoT火焰探测器获行业认可，家用烟雾探测器评测活跃。",
+      "market_overview": "AI-IoT火灾探测器获得韩国消防厅认可，烟雾探测器消费级产品评测活跃，新能源场站消防系统标准趋严推动技术分化。",
       "policies": [],
       "market_data": [],
       "products": [
@@ -71,8 +61,7 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "新能源场站消防系统标准趋严，技术分化加剧",
-            "新疆10万吨绿氢制60万吨绿氨项目PC招标，推动氢能安全监测需求"
+            "2026年新能源场站消防系统行业观察：标准趋严下的技术分化，储能消防标准提升推动气体探测与火焰探测技术升级。"
           ]
         },
         {
@@ -80,8 +69,7 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "Honeywell与宾汉姆顿大学合作开发数据中心传感器",
-            "数据中心气体与火焰探测需求随算力增长而提升"
+            "Honeywell与宾汉姆顿大学合作开发数据中心传感器，提升数据中心安全监测能力。"
           ]
         },
         {
@@ -89,8 +77,7 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO新规改变船用气体探测要求，推动设备升级",
-            "海上气体探测系统市场预计达39.431亿美元"
+            "IMO要求变化影响船用气体探测，海上气体探测系统市场预计达39.431亿美元。"
           ]
         },
         {
@@ -98,30 +85,29 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "半导体制造对气体纯度与安全监测要求极高",
-            "传感器技术向低功耗、高精度演进"
+            "金天弘科技破解压力感知MFC自主卡点，千亿订单困于MFC，半导体领域传感器自主化受关注。"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场2025-2035年持续增长，催化燃烧式传感器聚焦低功耗与抗中毒；燃料电池传感器在废水监测中应用；MEMS压力传感器国产化突破。",
+      "market_overview": "气体传感器市场2025-2035年持续增长，催化燃烧式气体传感器市场2026年达3.41亿美元，低功耗和抗中毒成为关键竞争点；燃料电池传感器用于废水监测等新应用。",
       "policies": [],
       "market_data": [
         {
           "value": "$341 Million",
-          "label": "催化燃烧气体传感器市场规模（2026年）"
+          "label": "催化燃烧式气体传感器市场规模（2026年）"
         }
       ],
       "products": [
         {
-          "brand": "金天弘科技",
-          "region": "国内",
+          "brand": "Teledyne FLIR",
+          "region": "国外",
           "items": [
             {
-              "text": "金天弘科技——千亿订单困于MFC：破解压力感知自主卡点",
-              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5DRWVVOG9HdUwxb1l3aGVYU0gyLVloX3JzdGVzVmFaTTR6dmhwMVcwRWpDRDVnTU5RcWNVcUFPV2ZKNDBqM3NTWmpR?oc=5"
+              "text": "Teledyne Flir launches new wide dynamic range infrared machine vision camera",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFZ1SF9JdmxNdXF0dTFxZHpBUzkzTVR0bEw0UDRaV2tVeEZ1SzhKSzRERW9aak53ODJXN2FZVGxnTDhCX0pmU0xnWmliaFNtRVVsYWlIbjE4R2kzal95a2EtX2lpblpuSGpkNGx3cWRXai1WbGJxaDBzc2RaUVRnRTZyZ2lyYWJqeFBXM0V3M3ZESHdkeUlCbER4RmJ1MUhycEV1VA?oc=5"
             }
           ]
         }

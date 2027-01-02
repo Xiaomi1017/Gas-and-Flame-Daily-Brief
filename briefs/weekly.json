@@ -1,6 +1,6 @@
 {
   "date": "本周要闻汇总",
-  "daily_summary": "本周传感器与工业安全领域政策标准趋严，大厂合作与市场扩张活跃，新能源与氢能应用加速落地。",
+  "daily_summary": "本周传感器与工业安全领域政策标准趋严，大厂合作与新品发布活跃，气体检测市场持续增长，AI与新能源应用成为热点。",
   "categories": [
     {
       "name": "一、宏观趋势与政策风向",
@@ -10,12 +10,12 @@
           "items": [
             {
               "headline": "2026年新能源场站消防系统行业观察：标准趋严下的技术分化",
-              "detail": "新能源场站消防系统标准趋严，推动技术分化与升级。",
+              "detail": "新能源场站消防系统标准趋严，推动技术分化，行业面临新规范。",
               "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb0dxcWRaVmFBTF8xLUVpcjJrejduQUNzVHoteE9BM1JDOGw5M001NWFiNVI3eEpsS0xuTUpUR29Ra2Z3ZWZUekUybEZQUnJORTg0N2NMUVJGLXkzbFh0cXlmd3JuUm9YYWJfTVVyUzFfbzVhbFY5bDA0V3dhYURfanRwaw?oc=5"
             },
             {
               "headline": "What changing IMO requirements mean for marine gas detection",
-              "detail": "IMO要求变化对船舶气体检测提出新要求，影响行业标准。",
+              "detail": "国际海事组织（IMO）要求变化对船舶气体检测产生影响，需关注合规性。",
               "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUh3RzB5MEhrQUlwOXpDODVzZ0NNX3l3N3R6eng2azVOUDlTTkJBYVJlYk1uRlBtczZFcHJPdWtfMjQ5R3NGVkQ4SlptbFNNMVJrbjZlamVHa1k3bElxck5DTzc4N0FuVlZ1dk16ZHNzWGQ3YXB4dktKMG02YmstM1h5UXVOSE1HdG9Ba0ZzLTlJMnc1RHRYdnU0RTRXNmFLTXdfd2x3?oc=5"
             }
           ]
@@ -24,19 +24,24 @@
           "title": "高潜领域掘金",
           "items": [
             {
-              "headline": "新疆10万吨绿氢制60万吨绿氨项目第三标段 PC 招标",
-              "detail": "绿氢制绿氨项目招标，显示新能源领域投资活跃。",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TaHBVQ05hZVdCMTk0d1poc0FHb3hoNFdSUWUyQUhaeEo0cmU2M25kVE93Q1NBR0pJaU9YRDdYZFZ2c0VfVTZyai1wdTJmYnJacXEtNA?oc=5"
+              "headline": "Gas Sensor Market Size, Share, Latest Trends & Growth Analysis, 2025-2035",
+              "detail": "气体传感器市场2025-2035年趋势与增长分析，显示市场潜力。",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVExcXlZUV9LRnh3c1AzVGpiQ0NwcnJuMlp2R0p4ZXViQjhWY2dsdTllX0FJMktCbTlqQnZnRFp3NE93WWQ5dndJWXdYVEFnajVGYThiVFY3azRuRTFSUUs3N1YxNno3Uk9PaXlxTmtHY0R6THhYNUx2SWFxWHg3OGdUU3htbnpS?oc=5"
             },
             {
-              "headline": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
-              "detail": "西班牙200MW电解槽项目推进，氢能产业持续发展。",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUpGamN6NS01bUxVemZ0YVBreEptYmI4N2tNbzVtX1BJbENiMzJ3RU9TaWI1ZUlRZk1aRUx4ZWRBbnhxdk1qaU84UzB1Rm55ZVBJdjd2RkFac2RPTGtDN01tc2VCVHVQWE9tSENQb1l2em9TaE4xb0xJU0N6SnJkZUhHYTViVGE4RFR5NThDemUxaUctLXpWeGw2dXo4bEs0VUVaVFQ1akctc0cxOUN0RQ?oc=5"
+              "headline": "Offshore Gas Detection System Market to Reach USD 3,943.1",
+              "detail": "海上气体检测系统市场预计达到39.431亿美元，增长显著。",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSXVoVFV6S2w1R2EwY2VSa0g4MFYyUy0tRlpnSkdlcDdVT3VLNVF3SG5xR1ZWMzliVjZOUWpRMnpuSVUzT2Q3Qk9na3JpdmlwWnlDbWpoWnluanlSVnZhZzh6Y2Y1akVJMWZCMUNaYU9nb1NOMGtwTm5nNWJncHR6VHRBcVpoUXFvbjRDUHVoSjFDT0JkZVFTaw?oc=5"
             },
             {
-              "headline": "India's First Hydrogen-Powered Train: Advancing Green Rail Mobility",
-              "detail": "印度首列氢动力列车推进，绿色轨道交通发展。",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RUmxVYno5QmJWSTNGMWZkX0k5cUp3UGFhUWRDeXVhekhnTDBPbkVPREU3OGlXS1Y2NV9VaUZNYWtJcVVZN0lhbVVuWWZ0TFBDa09WbmRkNkpSUk1TS2pITU9xV2ZoMnJCczJhZlVzWkR1WFJKMVR1YQ?oc=5"
+              "headline": "Greenhouse Gas Monitoring Market Size, Share | Growth [2034]",
+              "detail": "温室气体监测市场规模与增长预测至2034年。",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGRiOWdoaU10VDZZbk00Q0d0bE5hajQ0QVpUTUlHQXZpbjBIRWhueVE1cUhIcWZlQ0Y0SGFQZ0xSQ0pnRkVYTC1iZ1pPQTF1SmNrNW52VVhCaURoUUl4YVhybGt1Y0xWWTRvd0FneFpGelhCNHNmT1hFenJ2dFIwaTUzejNmQQ?oc=5"
+            },
+            {
+              "headline": "Catalytic Combustion Gas Sensor Market to Reach $341 Million by 2026",
+              "detail": "催化燃烧气体传感器市场2026年达3.41亿美元，低功耗和抗中毒为竞争焦点。",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3N21IY2UyN1NMeHNTY3JmbWtvZFJLZ3Q0blh4MHE0amRnRDJOYnZsclBwVHZxU3RxVkJMVF82cWtKUEZaX2xmTjBXX3FBdGp5Q0Jtak51eEtFTmZwLTVN?oc=5"
             }
           ]
         }
@@ -55,18 +60,13 @@
             },
             {
               "headline": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
-              "detail": "霍尼韦尔推出新一代吸附剂用于低碳沼气升级。",
+              "detail": "霍尼韦尔推出新一代吸附剂，用于低碳沼气升级。",
               "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
             },
             {
               "headline": "Honeywell Technologies to deliver advanced airfield lighting systems across Muscat International Airport runways",
-              "detail": "霍尼韦尔将为马斯喀特国际机场提供先进机场照明系统。",
+              "detail": "霍尼韦尔为马斯喀特国际机场跑道提供先进机场照明系统。",
               "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWGdYalJJTEJBRC1VY2VpU0ppTHB4UlpORzdiUnFVS1hBS0Y4VGI3Y1JRbkJnMEN3Z2tGd1UwYkNIUGZlLW9VUGgxV2FiSGQzU20yaTFjNkhoazNQRGQySjFyRGNOVDNkQ2NPdUJ5TUF4R0hoRDFXUThCdTBhWGNPX3hzcWZRMElLMU8xYUpHUm1zX3htMGZZSHhnNWJOR1RFWmJyUW9CTFVjSDR2VjVuUXYzc0tLS3BVcHpxcy1GVFF4dVhGS0RxTnhLa2pfV1hEalFoa3MtX1Z2N3R1dDN1RlNxbFlEX0NpcklQNmMyeDR4NXpsbm1NSFh2NF9JWmY0a0E?oc=5"
-            },
-            {
-              "headline": "汉威科技熊巍：将以科技创新抢占赛道，服务河南发展大局",
-              "detail": "汉威科技强调科技创新，抢占传感器赛道。",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yYld6UHk4R1hVWmVjNXR0V3lLa0tZNlFsT1hDai1XTmM5S2o5ZFNYelJZMHBjMXN5QUJORkNlWjUtY0lheGxvdmkzSTF2MzZHNW41MjZqeXFmQ3lfTVh5cE9xaDJWQQ?oc=5"
             }
           ]
         },
@@ -74,24 +74,14 @@
           "title": "传感器巨头动态",
           "items": [
             {
-              "headline": "Gas Sensor Market Size, Share, Latest Trends & Growth Analysis, 2025-2035",
-              "detail": "气体传感器市场报告发布，分析趋势与增长。",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVExcXlZUV9LRnh3c1AzVGpiQ0NwcnJuMlp2R0p4ZXViQjhWY2dsdTllX0FJMktCbTlqQnZnRFp3NE93WWQ5dndJWXdYVEFnajVGYThiVFY3azRuRTFSUUs3N1YxNno3Uk9PaXlxTmtHY0R6THhYNUx2SWFxWHg3OGdUU3htbnpS?oc=5"
+              "headline": "Teledyne Flir launches new wide dynamic range infrared machine vision camera",
+              "detail": "Teledyne Flir推出新型宽动态范围红外机器视觉相机。",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFZ1SF9JdmxNdXF0dTFxZHpBUzkzTVR0bEw0UDRaV2tVeEZ1SzhKSzRERW9aak53ODJXN2FZVGxnTDhCX0pmU0xnWmliaFNtRVVsYWlIbjE4R2kzal95a2EtX2lpblpuSGpkNGx3cWRXai1WbGJxaDBzc2RaUVRnRTZyZ2lyYWJqeFBXM0V3M3ZESHdkeUlCbER4RmJ1MUhycEV1VA?oc=5"
             },
             {
-              "headline": "Catalytic Combustion Gas Sensor Market to Reach $341 Million by 2026, with Low Power Consumption and Poison Resistance as Key Competitive Focuses｜QYResearch",
-              "detail": "催化燃烧气体传感器市场预计2026年达3.41亿美元，低功耗和抗中毒是竞争焦点。",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3N21IY2UyN1NMeHNTY3JmbWtvZFJLZ3Q0blh4MHE0amRnRDJOYnZsclBwVHZxU3RxVkJMVF82cWtKUEZaX2xmTjBXX3FBdGp5Q0Jtak51eEtFTmZwLTVN?oc=5"
-            },
-            {
-              "headline": "Offshore Gas Detection System Market to Reach USD 3,943.1",
-              "detail": "海上气体检测系统市场预计达39.431亿美元。",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSXVoVFV6S2w1R2EwY2VSa0g4MFYyUy0tRlpnSkdlcDdVT3VLNVF3SG5xR1ZWMzliVjZOUWpRMnpuSVUzT2Q3Qk9na3JpdmlwWnlDbWpoWnluanlSVnZhZzh6Y2Y1akVJMWZCMUNaYU9nb1NOMGtwTm5nNWJncHR6VHRBcVpoUXFvbjRDUHVoSjFDT0JkZVFTaw?oc=5"
-            },
-            {
-              "headline": "Greenhouse Gas Monitoring Market Size, Share | Growth [2034]",
-              "detail": "温室气体监测市场报告，预测增长。",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGRiOWdoaU10VDZZbk00Q0d0bE5hajQ0QVpUTUlHQXZpbjBIRWhueVE1cUhIcWZlQ0Y0SGFQZ0xSQ0pnRkVYTC1iZ1pPQTF1SmNrNW52VVhCaURoUUl4YVhybGt1Y0xWWTRvd0FneFpGelhCNHNmT1hFenJ2dFIwaTUzejNmQQ?oc=5"
+              "headline": "Teledyne Technologies (NYSE:TDY) Stock Forecast & Analyst Predictions",
+              "detail": "Teledyne Technologies股票预测与分析。",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pbHN6c2hFR1hfWFdsY0RTR0ZxUDZjQ0dlZUlDSlBmZ3hZNEtNam5SREEyQzh1MzZ1MXprNXpSMXhSQTlfOXdiVUdES296OW1OUXVhd0hFUU5CLS1IeVpZLUZWckRpQnRIa3AzRW1YMGNNSnAyeHpBVlljT0J1S1U?oc=5"
             }
           ]
         }
@@ -102,7 +92,23 @@
       "sections": [
         {
           "title": "下周市场机遇预测",
-          "items": []
+          "items": [
+            {
+              "headline": "跨界股拿下2026年涨幅榜冠军 AI赛道股成交最活跃",
+              "detail": "跨界股成为2026年涨幅榜冠军，AI赛道股成交活跃，显示市场热点。",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5scE45Rm11dkM3Mm5peVg5ZDl5NTZsd1ZWd3lLZGtzUGlaTTNwOHQySnBOcXpKT3hGeGFIdnJfWlh6TzJSSTExekpaczNSUWtzTDVLU2ltZ3ZnejlsTEVTZkRQb1k1cUFiYUlUZHJPbS03dw?oc=5"
+            },
+            {
+              "headline": "Are Brain Inspired Chips the Secret to Long Lasting Wearables?",
+              "detail": "脑启发芯片可能成为长续航可穿戴设备的关键，值得关注。",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkc3RtNzF2MjBFbjFuelFOeVpVWE0tdlFGMnVXcDNWcHZlejNFX2xTc3dqdUgxNTdXVHVHTFhHbHRVQ2lJOE5CM3B3T2ZkZnV4ZFBweFpPZGJvdw?oc=5"
+            },
+            {
+              "headline": "India's First Hydrogen-Powered Train: Advancing Green Rail Mobility",
+              "detail": "印度首列氢动力火车推进绿色铁路交通，氢能应用扩展。",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RUmxVYno5QmJWSTNGMWZkX0k5cUp3UGFhUWRDeXVhekhnTDBPbkVPREU3OGlXS1Y2NV9VaUZNYWtJcVVZN0lhbVVuWWZ0TFBDa09WbmRkNkpSUk1TS2pITU9xV2ZoMnJCczJhZlVzWkR1WFJKMVR1YQ?oc=5"
+            }
+          ]
         }
       ]
     }
