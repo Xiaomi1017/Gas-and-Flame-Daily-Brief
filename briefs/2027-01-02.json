@@ -1,15 +1,15 @@
 {
   "date": "2027-01-02",
-  "daily_summary": "气体探测市场受海上油气和IMO新规推动增长，火焰探测领域AI-IoT探测器获认可，数据中心传感器合作活跃，气体传感器市场持续扩大。",
+  "daily_summary": "气体探测市场受海上油气和IMO新规驱动增长，火焰探测在新能源消防标准趋严下技术分化，数据中心传感器合作活跃，气体传感器市场持续扩大。",
   "categories": [
     {
       "name": "气体探测",
-      "market_overview": "海上气体探测系统市场预计达到39.431亿美元，催化燃烧式气体传感器市场2026年达3.41亿美元，低功耗和抗中毒成为竞争焦点；IMO新规推动船舶气体探测需求变化；温室气体监测市场持续增长。",
+      "market_overview": "海上气体探测系统市场预计达39.431亿美元，催化燃烧式气体传感器市场2026年达3.41亿美元，低功耗和抗中毒成为竞争焦点；IMO新规推动船舶气体探测需求，工业安全设备在印度等市场受关注。",
       "policies": [
         {
           "standard": "IMO requirements",
           "status": "更新中",
-          "content": "国际海事组织（IMO）对船舶气体探测的要求发生变化，影响船用气体探测设备的设计与配置。"
+          "content": "国际海事组织（IMO）对船舶气体探测提出新要求，影响船用气体检测设备配置。"
         }
       ],
       "market_data": [
@@ -28,8 +28,32 @@
           "region": "国外",
           "items": [
             {
-              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
-              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
+              "text": "Honeywell Technologies and Binghamton University to team on sensor development for data centers",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTQ4TDlIRmRHQmYyZ0hEbmt5XzJlYkc2YXVVdDUyS3FVRDl4blVKak9vTDdmSktVdnZxSXlJN3BIcHpVUnVFSWhKTF9oZXVVWmg5SUtxbkZTNUtsdFRWTnFUY3hiaTU2Z0oyellZblQ4X2VRWlNFMFVjUXJVVTJPZ2U0NU1ZYnhvWEpXUlJGZXowQ3lZbTVuWFBrVC05VC0tMjRqSUhoX29UZDlhVW93WHF1MlhBQlhManI3cUJHODZoYWNvOEwtaWcwSFM0WXIyREV5NDdoX0dtcHJjdWxzMEdsLUEtcExyQkh3?oc=5"
+            },
+            {
+              "text": "WEBINAR RECAP | Honeywell Technologies targets predictive maintenance alert overload with agentic AI",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOalZUcmIxSmZSbjVaWlJIWFpacER3NllJbm05Mm5od3lCVXZEODIzSkNvV2JDSk9QSlhWcXRxSElVVzVGYTJ5YkNFQkdickxOd2ZVTW5NWU81QTZtSDdMa0dBekpnMVVRQ29wS21pMjVlNjFHejU0UHl3WmtoZTNLeW53MA?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "Teledyne",
+          "region": "国外",
+          "items": [
+            {
+              "text": "Teledyne Technologies (NYSE:TDY) Stock Forecast & Analyst Predictions",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pbHN6c2hFR1hfWFdsY0RTR0ZxUDZjQ0dlZUlDSlBmZ3hZNEtNam5SREEyQzh1MzZ1MXprNXpSMXhSQTlfOXdiVUdES296OW1OUXVhd0hFUU5CLS1IeVpZLUZWckRpQnRIa3AzRW1YMGNNSnAyeHpBVlljT0J1S1U?oc=5"
+            }
+          ]
+        },
+        {
+          "brand": "FLIR Systems",
+          "region": "国外",
+          "items": [
+            {
+              "text": "FLIR Systems",
+              "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1aTVBJTUpPVnBISEFqYm9uVzNHOEpDSl96VG1idzEtNXVWd05oUHJYSjZKZ29yYS1DVXF0UA?oc=5"
             }
           ]
         }
@@ -37,7 +61,7 @@
     },
     {
       "name": "火焰探测",
-      "market_overview": "AI-IoT火灾探测器获得韩国消防厅认可，烟雾探测器消费级产品评测活跃，新能源场站消防系统标准趋严推动技术分化。",
+      "market_overview": "新能源场站消防系统标准趋严，技术分化明显；AI-IoT火灾探测器获韩国消防厅奖项，家用烟雾探测器评测活跃。",
       "policies": [],
       "market_data": [],
       "products": [
@@ -61,7 +85,7 @@
           "icon": "🔋",
           "color": "green",
           "points": [
-            "2026年新能源场站消防系统行业观察：标准趋严下的技术分化，储能消防标准提升推动气体探测与火焰探测技术升级。"
+            "新能源场站消防系统标准趋严，技术分化明显，储能消防需求提升。"
           ]
         },
         {
@@ -69,7 +93,8 @@
           "icon": "🖥️",
           "color": "orange",
           "points": [
-            "Honeywell与宾汉姆顿大学合作开发数据中心传感器，提升数据中心安全监测能力。"
+            "Honeywell与宾汉姆顿大学合作开发数据中心传感器。",
+            "数据中心传感器需求增长，推动技术创新。"
           ]
         },
         {
@@ -77,7 +102,7 @@
           "icon": "🚢",
           "color": "blue",
           "points": [
-            "IMO要求变化影响船用气体探测，海上气体探测系统市场预计达39.431亿美元。"
+            "IMO新规变化影响船用气体探测要求，市场关注度提升。"
           ]
         },
         {
@@ -85,29 +110,33 @@
           "icon": "💻",
           "color": "purple",
           "points": [
-            "金天弘科技破解压力感知MFC自主卡点，千亿订单困于MFC，半导体领域传感器自主化受关注。"
+            "半导体行业气体探测需求稳定，但无直接新闻。"
           ]
         }
       ]
     },
     {
       "name": "气体及火焰传感器",
-      "market_overview": "气体传感器市场2025-2035年持续增长，催化燃烧式气体传感器市场2026年达3.41亿美元，低功耗和抗中毒成为关键竞争点；燃料电池传感器用于废水监测等新应用。",
+      "market_overview": "气体传感器市场2025-2035年持续增长，温室气体监测市场扩大，催化燃烧式传感器聚焦低功耗和抗中毒，燃料电池传感器在废水监测中应用。",
       "policies": [],
       "market_data": [
         {
-          "value": "$341 Million",
-          "label": "催化燃烧式气体传感器市场规模（2026年）"
+          "value": "2025-2035",
+          "label": "气体传感器市场预测期"
+        },
+        {
+          "value": "2034",
+          "label": "温室气体监测市场预测期"
         }
       ],
       "products": [
         {
-          "brand": "Teledyne FLIR",
+          "brand": "Honeywell",
           "region": "国外",
           "items": [
             {
-              "text": "Teledyne Flir launches new wide dynamic range infrared machine vision camera",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFZ1SF9JdmxNdXF0dTFxZHpBUzkzTVR0bEw0UDRaV2tVeEZ1SzhKSzRERW9aak53ODJXN2FZVGxnTDhCX0pmU0xnWmliaFNtRVVsYWlIbjE4R2kzal95a2EtX2lpblpuSGpkNGx3cWRXai1WbGJxaDBzc2RaUVRnRTZyZ2lyYWJqeFBXM0V3M3ZESHdkeUlCbER4RmJ1MUhycEV1VA?oc=5"
+              "text": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5"
             }
           ]
         }
